@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jack Fox, the brother who went to New York</title>
+<meta name="description" content="Jack Fox was born Jacob Gourovitz in London’s East End in 1905. He boxed as the Fox, jumped ship in San Francisco, settled in New York and found his lost family again in 1960.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,700;1,8..60,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171b);--card:light-dark(#f7f6f3,#1d2026);--ink:light-dark(#1b1c20,#ebe8e2);--mut:light-dark(#5d5f66,#a4a6ad);--line:light-dark(#cfd1d6,#3b3f47);--h:light-dark(#1d4f91,#86b4ee);--m:light-dark(#11726a,#6fd0c4);--t:light-dark(#a8441f,#ef9a74);--deep:#1c2a3f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.q{font-family:"Source Serif 4",Georgia,serif}
+h1{font-size:clamp(34px,5.6vw,56px);line-height:1.04;letter-spacing:-.015em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:clamp(26px,3.3vw,34px);line-height:1.12;margin:0 0 14px;text-wrap:balance}
+h3{font-size:20px;margin:22px 0 6px;line-height:1.25}
+a{color:var(--h)}
+p{margin:0 0 13px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.hero{position:relative;background:var(--deep);color:#f1efe9}
+.hero img{display:block;width:100%;height:min(58vh,520px);object-fit:cover;object-position:50% 45%;filter:grayscale(1) brightness(.8)}
+.hero .txt{padding:30px 22px 34px}
+.hero a{color:#b9d3f5}
+.hero figcaption{font-size:13px;color:#b8bcc6;padding:6px 22px 0;max-width:1140px;margin:0 auto}
+.lede{font-size:19px;max-width:64ch}
+.nav{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15px;margin-top:16px}
+section{padding:46px 0;border-top:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:start}
+.prose{max-width:66ch}
+.who{display:inline-block;font-weight:700;font-size:15px;color:#fff;background:var(--c);border-radius:4px;padding:2px 10px;margin:0 0 12px}
+.q{font-size:clamp(20px,2.4vw,25px);line-height:1.35;font-weight:500;font-style:italic;border-left:4px solid var(--c,var(--t));padding:2px 0 2px 18px;margin:18px 0;max-width:44ch}
+.q cite{display:block;font:400 15px "Source Sans 3",sans-serif;font-style:normal;color:var(--mut);margin-top:6px}
+aside .q{margin-top:0}
+figure{margin:0 0 22px}
+figure img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line);filter:grayscale(.2)}
+figcaption{font-size:14px;color:var(--mut);margin-top:6px;line-height:1.4}
+.note{font-size:15px;color:var(--mut);border:1px dashed var(--line);border-radius:8px;padding:10px 14px;margin:16px 0}
+.tl{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.tl li{border:1px solid var(--line);border-top:4px solid var(--c);border-radius:8px;padding:11px 13px;background:var(--card)}
+.tl .y{font:700 21px "Source Serif 4",Georgia,serif;display:block;line-height:1.1}
+.tl small{color:var(--mut);font-size:14.5px;line-height:1.4;display:block;margin-top:3px}
+.steps{list-style:none;padding:0;margin:18px 0;display:grid;gap:10px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px;align-items:start}
+.steps li::before{counter-increment:s;content:counter(s);font:700 18px "Source Serif 4",serif;width:1.9em;height:1.9em;border-radius:50%;display:grid;place-items:center;background:var(--t);color:#fff}
+.end{background:var(--deep);color:#f1efe9;border-top:0}
+.end .q{border-color:#ef9a74}
+.end .q cite{color:#b8bcc6}
+.end a{color:#b9d3f5}
+.cred{font-size:14px;color:var(--mut);padding-left:18px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut);font-size:14px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr);gap:20px}.hero img{height:40vh}}
+.nav a[aria-current]{font-weight:700;text-decoration:none}
+.band{background:var(--c);color:#fff;padding:54px 0 40px}.band .q{color:#fff;border-color:#fff;font-size:clamp(24px,3.4vw,36px);max-width:30ch}.band .q cite{color:#e6f1ef}.band a{color:#fff}
+.past{background:var(--card)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px;margin-top:20px}
+.gal figure{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.gal figure img{border:0;border-radius:0;aspect-ratio:4/3;object-fit:cover;filter:none}
+.gal figure.tall img{aspect-ratio:3/4}
+.gal figcaption{padding:10px 14px 14px;margin:0;font-size:14.5px;color:var(--ink)}
+.gal figcaption b{display:block;font:700 17px "Source Serif 4",Georgia,serif;margin-bottom:3px}
+.gal figcaption small{display:block;color:var(--mut);font-size:13px;margin-top:6px}
+.gal .txtcard{padding:16px 16px 18px;border-top:4px solid var(--c,var(--t))}
+.gal .txtcard ul{margin:8px 0 0;padding-left:18px}
+.gal .txtcard li{margin-bottom:6px}
+</style>
+<style>.sitebar{background:#142842;color:#fff;font:600 15px/1.3 "Source Sans 3",system-ui,sans-serif;padding:0 max(5vw,14px);display:flex;gap:14px;align-items:center;min-height:44px}.sitebar a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.sitebar a:hover{text-decoration:underline}.sitebar span{opacity:.7;font-weight:400;margin-left:auto}</style><link rel="stylesheet" href="../theme.css"><style id="snav-css">
+html{scroll-padding-top:60px}
+body{padding-top:52px!important}
+.sn{position:fixed;top:0;left:0;right:0;z-index:2000;background:#2a1218;border-bottom:3px double #b08d3c;font:600 15px/1.2 "Source Sans 3",system-ui,sans-serif;margin:0;letter-spacing:0}
+.sn,.sn *{box-sizing:border-box;white-space:nowrap}.sn-bar{display:flex;max-width:760px;margin:0 auto;height:49px}
+.sn-bar>a,.sn summary{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:49px;color:#fff!important;text-decoration:none;cursor:pointer;list-style:none;padding:0 6px;text-align:center;border-right:1px solid rgba(255,255,255,.15);background:none}
+.sn summary::-webkit-details-marker{display:none}
+.sn details{flex:1;display:flex;border:0}
+.sn details>summary{flex:1;border-right:0}
+.sn a[aria-current=page]{background:rgba(176,141,60,.4)}
+.sn-bar>a.sn-tree{background:#1f4a3a}
+.sn-bar>a.sn-tree[aria-current=page]{background:#2d6b55}
+.sn details[open]>summary{background:rgba(176,141,60,.4)}
+.sn-panel{position:absolute;left:0;right:0;top:100%;max-height:calc(100vh - 56px);overflow:auto;background:#2a1218;border-bottom:3px double #b08d3c;padding:4px 0 12px}
+.sn-panel>div{max-width:760px;margin:0 auto;padding:0 12px}
+.sn-panel h4{margin:12px 0 2px;color:#b08d3c;font:700 13px "Source Sans 3",sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.sn-panel a{white-space:normal;display:block;color:#fff!important;text-decoration:none;padding:12px 6px;min-height:44px;border-bottom:1px solid rgba(255,255,255,.12);font-weight:600;background:none}
+.sn-panel a[aria-current=page]{color:#f0d58a!important}
+.clip-fix{}
+</style><style>
+.jh{background:var(--deep);color:#f1efe9;border-bottom:4px double var(--gold);padding:38px 0}
+.jh .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:44px;align-items:center}
+.jh a{color:#b9d3f5}
+.jh figure{margin:0}.jh figure img{border:6px solid #faf4e4;border-radius:2px}
+.jh figcaption{color:#c9ccd4}
+.suits{background:var(--card);padding:46px 0}
+.tl li em{display:block;font-size:13px;color:var(--mut);margin-top:6px}
+.portrait{max-width:420px}
+@media(max-width:820px){.jh .wrap{grid-template-columns:minmax(0,1fr);gap:24px}.jh figure{max-width:340px}}
+</style></head>
+<body><nav class="sn" aria-label="Site"><div class="sn-bar"><a href="../home/index.html">&#8962; Home</a><a class="sn-tree" href="../tree/index.html">&#10049; Family tree</a><details><summary>&#9776; Menu</summary><div class="sn-panel"><div><h4>Start here</h4><a href="../home/index.html">Home page</a><a href="../tree/index.html">Family tree</a><a href="../clippings/index.html">Records and clippings</a><h4>Harry and Marie</h4><a href="../harry/index.html">Harry’s story</a><a href="../marie/index.html">Marie’s story</a><a href="../how-they-met/index.html">How they met</a><a href="../jack/index.html" aria-current="page">Jack Fox, Harry’s brother</a><a href="../boxers/index.html">Harry and the boxers</a><a href="../marie-shows/index.html">Marie’s nights out</a><h4>London then</h4><a href="../east-end/index.html">Their East End</a><a href="../london-walk/index.html">A walk through Harry’s London</a><a href="../scatter-map/index.html">How the family scattered</a><h4>Further back</h4><a href="../joseph/index.html">Joseph Sackshiver</a><a href="../mlawa/index.html">Jewish life around Mława</a></div></div></details></div></nav>
+<header class="jh">
+ <div class="wrap">
+  <div>
+   <h1>Jack Fox, the brother who went to New York</h1>
+   <p class="lede">Harry’s eldest brother was born Jacob Gourovitz in London’s East End in 1905. He slept rough, boxed as “the Fox”, walked off a ship in San Francisco and made a new life in New York. For years he believed his family was lost to him. In 1960 he went back to look for them.</p>
+   <p>This page follows <i>Lost and Found</i>, the account his daughter Phyllis Schaer wrote in 2018. The words in quotation marks are Phyllis’s unless another name is given.</p>
+   <div class="nav"><a href="../harry/index.html">Harry’s story</a><a href="../tree/index.html">Family tree</a><a href="../boxers/index.html">The boxers</a><a href="../scatter-map/index.html">How the family scattered</a></div>
+  </div>
+  <figure><img src="img/jack-1944-portrait.jpg" alt="Head and shoulders photograph of Jack Fox in a sailor’s uniform" width="1146" height="990"><figcaption>Jack in his sailor’s uniform, from his American citizenship certificate, October 1944.</figcaption></figure>
+ </div>
+</header>
+
+<section style="--c:var(--h)">
+ <div class="wrap two">
+  <div class="prose">
+   <h2>The eldest of five</h2>
+   <p>Jack was born on 5 February 1905, the first of Barnett and Miriam’s five children. After him came Harry, Golda, Mark and baby Alfred. Their mother worked in a fur factory and caught tuberculosis. She died in March 1916, when Jack had just turned 11 and Alfred was about six months old.</p>
+   <p>Barnett did not keep the children. Alfred was adopted by a family in the neighbourhood. The other four were sent to a home run by the Church of England, which Phyllis calls the Mile End Home for Scattered Children. It was harsh, but Jack said life with their father was harsher: when the home sent them back to him, they begged to stay.</p>
+   <p>Jack remembered Barnett as a talented, frustrated musician with a violent temper, who once chased him through the streets with a carving knife. Harry, who was younger, spoke of the same man as <a href="../harry/index.html">sad, hard-working and lonely</a>.</p>
+   <h3>The bagel lady</h3>
+   <p>At about 14 Jack left the home, and perhaps ran away. He worked now and then for his father, who would not let him sleep under his roof, so he slept in the streets under cardboard and newspaper. A woman who sold bagels on the corner kept him from starving. She always insisted she was only giving him the stale ones. He never forgot her.</p>
+   <p>He learned card tricks and how to pick pockets. When Phyllis asked what his childhood had been like, he had her read <i>Oliver Twist</i>, then told her his own life had been much worse.</p>
+  </div>
+  <aside>
+   <figure><img src="img/c1905-miriam-and-jack.jpg" alt="Studio photograph of Miriam in a lace blouse, with baby Jack beside her" loading="lazy" width="900" height="1250"><figcaption>Miriam with baby Jack, about 1905. It is the only known picture of her. Family photograph kept by Phyllis Schaer.</figcaption></figure>
+  </aside>
+ </div>
+</section>
+
+<section style="--c:var(--t)">
+ <div class="wrap two">
+  <div class="prose">
+   <h2>“The Fox”</h2>
+   <p>For a while Jack earned money as a boxer. He fought as “the Fox” and, he said, always won by a knockout. He later took Fox as his surname. Then he refused to throw a fixed fight, and joined the British merchant navy “to save his life”.</p>
+   <p>Harry looked up to his big brother “very, very much”, and boxed too. There is <a href="../boxers/index.html">one possible trace of Jack in the boxing registers</a>, a “Kid Fox” of Mile End with two fights in 1920 and 1921, but nothing yet proves it was him.</p>
+  </div>
+  <aside>
+   <figure><img src="img/petticoat-lane-1920s.jpg" alt="Crowds at the Petticoat Lane street market in the 1920s" loading="lazy"><figcaption>Petticoat Lane in the 1920s, in the part of London Jack left behind. From “Wonderful London” (1927), CC0.</figcaption></figure>
+  </aside>
+ </div>
+</section>
+
+<section class="suits" style="--c:var(--t)">
+ <div class="wrap">
+  <h2>Eight suits in San Francisco</h2>
+  <div class="prose">
+   <p>Jack’s ship came at last to San Francisco, and he made up his mind to stay in America. This is how he told it to his daughters.</p>
+   <ol class="steps">
+    <li><span>The day before the crew’s stay ended, a Chinese tailor came aboard, offering suits made to measure within 24 hours.</span></li>
+    <li><span>Jack guessed that nobody could fill a big order that fast. He ordered eight.</span></li>
+    <li><span>The next day the ship was nearly ready to sail and the tailor had not come back. Jack took his eight receipts to the captain and asked for an hour ashore, to fetch his suits or his money.</span></li>
+    <li><span>He added a sad story about needing the suits to get a good job one day. The captain let him go, and warned him that the ship would sail without him if he was not back by 12 bells.</span></li>
+   </ol>
+   <p class="q">“He gratefully left the ship, never looked back and caught the next train to NY!”<cite>Phyllis Schaer, <i>Lost and Found</i></cite></p>
+   <p>Phyllis doesn’t give the year or the name of the ship.</p>
+  </div>
+ </div>
+</section>
+
+<section style="--c:var(--h)">
+ <div class="wrap two">
+  <div class="prose">
+   <h2>The dapper Englishman</h2>
+   <p>Jack found work in the Catskill Mountains, with a kosher butcher who supplied the big summer resorts. There he met Sylvia Mann, who was born and raised in New York. She noticed a dapper Englishman who brought his own tea and English muffins to the local diner and had them made up for his breakfast. They shared one of those breakfasts, and that was that.</p>
+   <p>They married on Sunday 22 March 1942. Their marriage certificate gives the address as 1085 Willmohr Street, which is in Brooklyn.</p>
+   <h3>The US Navy, and a new country</h3>
+   <p>Jack enlisted in the US Navy during the Second World War, and his service brought him American citizenship. The certificate was issued in Philadelphia on 26 October 1944 in the name of John Fox. It describes a man of 39, 5 feet 5 inches tall and 145 pounds, with brown eyes, dark brown hair, a ruddy complexion and a tattoo on his right forearm. His home at the time was Lakewood, New Jersey.</p>
+   <p>Jack and Sylvia had four daughters: Phyllis, Marcia, Ila and Flora. Phyllis remembers a cheerful man with a quick mind and a wonderful sense of humour, who could play many instruments by ear. He also had flashes of temper that baffled his girls, and terrible nightmares all his life.</p>
+   <p><a href="../clippings/index.html">See the marriage and citizenship certificates in full</a>.</p>
+  </div>
+  <aside>
+   <figure><img src="img/jack-fox-sailor-with-children.jpg" alt="Jack Fox in a sailor’s uniform, holding a small child, with an older girl standing in front of him" loading="lazy" width="900" height="1350"><figcaption>Jack in his sailor’s uniform. We don’t know who the two children are, or when it was taken. If you do, please tell us. Family photograph, restored from a faded copy.</figcaption></figure>
+   <figure><img src="img/1942-ketubah.jpg" alt="Marriage certificate of Jack Fox and Sylvia Mann, dated 22 March 1942" loading="lazy"><figcaption>Jack and Sylvia’s marriage certificate, 22 March 1942.</figcaption></figure>
+  </aside>
+ </div>
+</section>
+
+<section class="past" style="--c:var(--h)">
+ <div class="wrap">
+  <div class="prose">
+   <h2>“I think they are lost to me”</h2>
+   <p>When his daughters asked whether they had any family in England, a sad look came over his face. “Gone,” he would say. He had written many times to the only addresses he remembered, on Brick Lane. The letters came back, or were never answered. Sylvia told him not to give up.</p>
+   <h3>1960: back to London</h3>
+   <p>In 1960 he sailed to England on the Queen Mary. Brick Lane had been bombed in the war. The bagel lady was long gone, and he could find no one from his family.</p>
+   <p>Then he remembered childhood visits to relatives in Brighton and Hove for the Jewish holidays, and the big pier where he used to practise on the punching bag. He went down to Brighton and wandered into the synagogue. The rabbi saw that he looked lost and asked if he needed help. As Jack explained, it came out that the synagogue’s president was his own cousin.</p>
+   <p>One phone call later he was with his mother’s sisters: Annie, and Mary, also called Malka, who was Miriam’s twin. Neither knew where his brothers and sister were, though they thought two of them had gone to Australia. So the family placed a newspaper advertisement, asking for anyone who knew the family of Barnett Gorovitch, formerly of the East End.</p>
+   <h3>The call from Australia</h3>
+   <p>Jack went home to New York. About four months later his cousin rang from England. Harry and Golda had answered the advertisement. Jack flew to Australia straight away.</p>
+   <p class="q">“We thought this was a miracle unfolding.”<cite>Phyllis Schaer, <i>Lost and Found</i></cite></p>
+   <p>They told him that Mark was still in England. The next year he went back, this time with Phyllis and Phyllis’s husband, and met Mark and Mark’s wife Rose for lunch in Brighton. It was hard for both brothers. Mark was reserved and tense, and Jack was full of nervous chatter: “so opposite and yet so similar”, Phyllis thought.</p>
+   <p>He walked Phyllis down Petticoat Lane and through Spitalfields Market and Hanbury Street, telling the old stories. At Bloom’s restaurant they looked up and saw a big poster of the bagel lady on the wall. And after a long search he found his mother’s forgotten grave, and gave it a headstone at last.</p>
+   <p>Only Alfred was never found, though Phyllis and Marcia later spent many days in London looking.</p>
+  </div>
+ </div>
+</section>
+
+<section style="--c:var(--t)">
+ <div class="wrap">
+  <div class="tea">
+   <h3>Two brothers</h3>
+   <p>Jack died in 1988. In 2002 Phyllis travelled to Perth and met Harry, who was in his nineties. He showed off his prized roses, and over a good cup of tea he asked all about Jack’s life. He also wanted to know whether Jack had forgiven him for some small disagreement they’d had.</p>
+   <p>“He was so much like my Dad,” Phyllis wrote, “he could have been his clone.”</p>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>Jack’s life at a glance</h2>
+  <ul class="tl">
+   <li style="--c:var(--h)"><span class="y">1905</span>Born 5 February<small>In the East End of London.</small><em>Phyllis’s account</em></li>
+   <li style="--c:var(--h)"><span class="y">1916</span>His mother dies<small>Miriam, aged 29, on 11 March. The children are separated.</small><em>Death certificate</em></li>
+   <li style="--c:var(--h)"><span class="y">c. 1919</span>On his own<small>Leaves the home at about 14 and sleeps rough.</small><em>Phyllis’s account</em></li>
+   <li style="--c:var(--t)"><span class="y">Year unknown</span>San Francisco<small>Leaves his ship and takes the train to New York.</small><em>Phyllis’s account</em></li>
+   <li style="--c:var(--t)"><span class="y">1942</span>Marries Sylvia Mann<small>In Brooklyn, on 22 March.</small><em>Marriage certificate</em></li>
+   <li style="--c:var(--t)"><span class="y">1944</span>Becomes an American<small>In Philadelphia, on 26 October, as John Fox.</small><em>Citizenship certificate</em></li>
+   <li style="--c:var(--m)"><span class="y">1960</span>Goes to find his family<small>London, Brighton, and then Harry and Golda in Australia.</small><em>Phyllis’s account</em></li>
+   <li style="--c:var(--m)"><span class="y">1988</span>Dies<small>Aged 82 or 83.</small><em>Phyllis’s account</em></li>
+  </ul>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h3 style="margin-top:0">About this page</h3>
+  <p class="prose">The story comes from “Lost and Found” by Phyllis Schaer, copyright 2018, retold here with short quotations. It is a daughter’s memory of what Jack told the family, so most of it has not been checked against records. The dates marked with a certificate come from documents the family holds. Harry’s words are from the interviews Paul Stein recorded.</p>
+  <p class="prose">Do you know which ship Jack left in San Francisco, or who the children in the photograph are? Please write to Jay Stein at <a href="mailto:email.jstein@gmail.com">email.jstein@gmail.com</a>.</p>
+ </div>
+</section>
+<footer>
+ <div class="wrap">Part of the Barnett family history: <a href="../tree/index.html">family tree</a> · <a href="../harry/index.html">Harry’s story</a> · <a href="../boxers/index.html">Harry and the boxers</a> · <a href="../clippings/index.html">records and clippings</a></div>
+</footer>
+</body>
+</html>
