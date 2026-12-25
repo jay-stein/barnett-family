@@ -222,11 +222,11 @@ body{padding-top:52px!important}
  <div class="wrap">
   <h3 style="margin-top:0">About this page</h3>
   <p class="prose">The story comes from “Lost and Found” by Phyllis Schaer, copyright 2018, retold here with short quotations. It is a daughter’s memory of what Jack told the family, so most of it has not been checked against records. The dates marked with a certificate come from documents the family holds. Harry’s words are from the interviews Paul Stein recorded.</p>
-  <p class="prose">Do you know which ship Jack left in San Francisco, or who the children in the photograph are? Please write to Jay Stein at <a href="mailto:email.jstein@gmail.com">email.jstein@gmail.com</a>.</p>
+  <p class="prose">Do you know which ship Jack left in San Francisco, or who the children in the photograph are? Please write to Jay Stein at <a class="em" data-u="email.jstein" data-d="gmail.com" href="#">email.jstein [at] gmail.com</a>.</p>
  </div>
 </section>
 <footer>
  <div class="wrap">Part of the Barnett family history: <a href="../tree/index.html">family tree</a> · <a href="../harry/index.html">Harry’s story</a> · <a href="../boxers/index.html">Harry and the boxers</a> · <a href="../clippings/index.html">records and clippings</a></div>
 </footer>
-</body>
+<script>document.querySelectorAll("a.em").forEach(function(a){var m=a.dataset.u+"@"+a.dataset.d;a.href="mai"+"lto:"+m;a.textContent=m})</script></body>
 </html>
