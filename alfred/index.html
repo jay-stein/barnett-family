@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alfred, Harry’s lost brother: can you help?</title>
+<meta name="claude:search" content="An appeal for information about Alfred Gurowitz, the baby brother of Harry Barnett, born in Whitechapel, London in 1915, whose mother died in 1916 and who was adopted by a family in the neighbourhood and never traced. What the family knows, the birth index entry, and how to help.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,700;1,8..60,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171b);--card:light-dark(#f7f6f3,#1d2026);--ink:light-dark(#1b1c20,#ebe8e2);--mut:light-dark(#5d5f66,#a4a6ad);--line:light-dark(#cfd1d6,#3b3f47);--h:light-dark(#1d4f91,#86b4ee);--m:light-dark(#11726a,#6fd0c4);--t:light-dark(#a8441f,#ef9a74);--deep:#1c2a3f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.q{font-family:"Source Serif 4",Georgia,serif}
+h1{font-size:clamp(34px,5.6vw,56px);line-height:1.04;letter-spacing:-.015em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:clamp(26px,3.3vw,34px);line-height:1.12;margin:0 0 14px;text-wrap:balance}
+h3{font-size:20px;margin:22px 0 6px;line-height:1.25}
+a{color:var(--h)}
+p{margin:0 0 13px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.hero{position:relative;background:var(--deep);color:#f1efe9}
+.hero img{display:block;width:100%;height:min(58vh,520px);object-fit:cover;object-position:50% 45%;filter:grayscale(1) brightness(.8)}
+.hero .txt{padding:30px 22px 34px}
+.hero a{color:#b9d3f5}
+.hero figcaption{font-size:13px;color:#b8bcc6;padding:6px 22px 0;max-width:1140px;margin:0 auto}
+.lede{font-size:19px;max-width:64ch}
+.nav{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15px;margin-top:16px}
+section{padding:46px 0;border-top:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:start}
+.prose{max-width:66ch}
+.who{display:inline-block;font-weight:700;font-size:15px;color:#fff;background:var(--c);border-radius:4px;padding:2px 10px;margin:0 0 12px}
+.q{font-size:clamp(20px,2.4vw,25px);line-height:1.35;font-weight:500;font-style:italic;border-left:4px solid var(--c,var(--t));padding:2px 0 2px 18px;margin:18px 0;max-width:44ch}
+.q cite{display:block;font:400 15px "Source Sans 3",sans-serif;font-style:normal;color:var(--mut);margin-top:6px}
+aside .q{margin-top:0}
+figure{margin:0 0 22px}
+figure img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line);filter:grayscale(.2)}
+figcaption{font-size:14px;color:var(--mut);margin-top:6px;line-height:1.4}
+.note{font-size:15px;color:var(--mut);border:1px dashed var(--line);border-radius:8px;padding:10px 14px;margin:16px 0}
+.tl{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.tl li{border:1px solid var(--line);border-top:4px solid var(--c);border-radius:8px;padding:11px 13px;background:var(--card)}
+.tl .y{font:700 21px "Source Serif 4",Georgia,serif;display:block;line-height:1.1}
+.tl small{color:var(--mut);font-size:14.5px;line-height:1.4;display:block;margin-top:3px}
+.steps{list-style:none;padding:0;margin:18px 0;display:grid;gap:10px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px;align-items:start}
+.steps li::before{counter-increment:s;content:counter(s);font:700 18px "Source Serif 4",serif;width:1.9em;height:1.9em;border-radius:50%;display:grid;place-items:center;background:var(--t);color:#fff}
+.end{background:var(--deep);color:#f1efe9;border-top:0}
+.end .q{border-color:#ef9a74}
+.end .q cite{color:#b8bcc6}
+.end a{color:#b9d3f5}
+.cred{font-size:14px;color:var(--mut);padding-left:18px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut);font-size:14px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr);gap:20px}.hero img{height:40vh}}
+.nav a[aria-current]{font-weight:700;text-decoration:none}
+.band{background:var(--c);color:#fff;padding:54px 0 40px}.band .q{color:#fff;border-color:#fff;font-size:clamp(24px,3.4vw,36px);max-width:30ch}.band .q cite{color:#e6f1ef}.band a{color:#fff}
+.past{background:var(--card)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px;margin-top:20px}
+.gal figure{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.gal figure img{border:0;border-radius:0;aspect-ratio:4/3;object-fit:cover;filter:none}
+.gal figure.tall img{aspect-ratio:3/4}
+.gal figcaption{padding:10px 14px 14px;margin:0;font-size:14.5px;color:var(--ink)}
+.gal figcaption b{display:block;font:700 17px "Source Serif 4",Georgia,serif;margin-bottom:3px}
+.gal figcaption small{display:block;color:var(--mut);font-size:13px;margin-top:6px}
+.gal .txtcard{padding:16px 16px 18px;border-top:4px solid var(--c,var(--t))}
+.gal .txtcard ul{margin:8px 0 0;padding-left:18px}
+.gal .txtcard li{margin-bottom:6px}
+</style>
+<style>.sitebar{background:#142842;color:#fff;font:600 15px/1.3 "Source Sans 3",system-ui,sans-serif;padding:0 max(5vw,14px);display:flex;gap:14px;align-items:center;min-height:44px}.sitebar a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.sitebar a:hover{text-decoration:underline}.sitebar span{opacity:.7;font-weight:400;margin-left:auto}</style><link rel="stylesheet" href="../theme.css"><style id="snav-css">
+html{scroll-padding-top:60px}
+body{padding-top:52px!important}
+.sn{position:fixed;top:0;left:0;right:0;z-index:2000;background:#2a1218;border-bottom:3px double #b08d3c;font:600 15px/1.2 "Source Sans 3",system-ui,sans-serif;margin:0;letter-spacing:0}
+.sn,.sn *{box-sizing:border-box;white-space:nowrap}.sn-bar{display:flex;max-width:760px;margin:0 auto;height:49px}
+.sn-bar>a,.sn summary{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:49px;color:#fff!important;text-decoration:none;cursor:pointer;list-style:none;padding:0 6px;text-align:center;border-right:1px solid rgba(255,255,255,.15);background:none}
+.sn summary::-webkit-details-marker{display:none}
+.sn details{flex:1;display:flex;border:0}
+.sn details>summary{flex:1;border-right:0}
+.sn a[aria-current=page]{background:rgba(176,141,60,.4)}
+.sn-bar>a.sn-tree{background:#1f4a3a}
+.sn-bar>a.sn-tree[aria-current=page]{background:#2d6b55}
+.sn details[open]>summary{background:rgba(176,141,60,.4)}
+.sn-panel{position:absolute;left:0;right:0;top:100%;max-height:calc(100vh - 56px);overflow:auto;background:#2a1218;border-bottom:3px double #b08d3c;padding:4px 0 12px}
+.sn-panel>div{max-width:760px;margin:0 auto;padding:0 12px}
+.sn-panel h4{margin:12px 0 2px;color:#b08d3c;font:700 13px "Source Sans 3",sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.sn-panel a{white-space:normal;display:block;color:#fff!important;text-decoration:none;padding:12px 6px;min-height:44px;border-bottom:1px solid rgba(255,255,255,.12);font-weight:600;background:none}
+.sn-panel a[aria-current=page]{color:#f0d58a!important}
+.clip-fix{}
+</style></head><body><nav class="sn" aria-label="Site"><div class="sn-bar"><a href="../home/index.html">&#8962; Home</a><a class="sn-tree" href="../tree/index.html">&#10049; Family tree</a><details><summary>&#9776; Menu</summary><div class="sn-panel"><div><h4>Start here</h4><a href="../home/index.html">Home page</a><a href="../tree/index.html">Family tree</a><a href="../clippings/index.html">Records and clippings</a><h4>Harry and Marie</h4><a href="../harry/index.html">Harry’s story</a><a href="../marie/index.html">Marie’s story</a><a href="../how-they-met/index.html">How they met</a><a href="../jack/index.html">Jack Fox, Harry’s brother</a><a href="../alfred/index.html" aria-current="page">Alfred, the lost brother</a><a href="../boxers/index.html">Harry and the boxers</a><a href="../marie-shows/index.html">Marie’s nights out</a><h4>London then</h4><a href="../east-end/index.html">Their East End</a><a href="../london-walk/index.html">A walk through Harry’s London</a><a href="../scatter-map/index.html">How the family scattered</a><h4>Further back</h4><a href="../joseph/index.html">Joseph Sackshiver</a><a href="../mlawa/index.html">Jewish life around Mława</a></div></div></details></div></nav>
+<header class="hero" style="background:var(--deep)">
+ <div class="wrap txt">
+  <h1>Alfred, Harry’s lost brother</h1>
+  <p class="lede">Alfred was the youngest of Barnett and Miriam’s five children, a baby of about six months when his mother died in 1916. He was adopted by a family in the neighbourhood, and nobody in the family has ever found out what became of him. We think we have found his birth record. We would love to hear from anyone who can tell us more.</p>
+  <div class="nav"><a href="../harry/index.html">Harry’s story</a><a href="../jack/index.html">Jack Fox</a><a href="../tree/index.html">Family tree</a></div>
+ </div>
+</header>
+<section style="--c:var(--t)">
+ <div class="wrap prose">
+  <h2>What the family knows</h2>
+  <p>Harry’s mother Miriam died of tuberculosis on 11 March 1916. She left five children. Four of them were sent to a Church of England children’s home. The baby, Alfred, was taken in by another family nearby and was never traced. This comes from <i>Lost and Found</i> (2018), the book by Phyllis Schaer, daughter of Harry’s eldest brother Jack, who says he was about six months old.</p>
+  <p>Phyllis and her sister Marcia looked for him, and so did cousins. Nobody found a trace. We don’t know his adoptive family’s name, so we don’t know what he was called afterwards.</p>
+ </div>
+</section>
+<section class="past" style="--c:var(--h)">
+ <div class="wrap prose">
+  <h2>A birth record that looks right</h2>
+  <p>Earlier searches looked for the spellings the family used later: Gourovitz, Gourovitch and Gurevitch. This time we tried a spelling with a “w” in both names, and found one entry in the index of births registered in Whitechapel in the summer of 1915.</p>
+  <figure><img src="img/gro-index-1915-gurowitz-alfred.jpg" alt="A line of a typed birth index reading Gurowitz, Alfred, Koplowitch, Whitechapel, 1c, 338, beneath the page heading Births registered in July, August and September 1915" loading="lazy" style="width:100%;height:auto;border:1px solid var(--line);border-radius:4px"><figcaption>The General Register Office index of births registered in July, August and September 1915, page 138: “Gurowitz, Alfred, Koplowitch, Whitechapel, 1c, 338”. The heading and the entry are joined from one page. General Register Office index, seen through FreeBMD.</figcaption></figure>
+  <p>It is the only Alfred Gurowitz in the whole index. The mother’s maiden name, Koplowitch, is close to Miriam’s family name, which the family wrote as Kaplovitz, Kapelus, Kaplan and Caplin. The place fits, since Harry’s own birth was registered in Whitechapel, and the date fits a baby of about six months in March 1916.</p>
+  <p class="note"><b>This is a strong match, not proof.</b> The index gives no father’s name, address or exact birth date. Only the birth certificate will settle it, and we haven’t ordered it yet.</p>
+  <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:700">See the whole index page</summary><figure style="margin-top:10px"><img src="img/gro-index-1915-q3-page138.jpg" alt="A full page of the typed 1915 birth index, names beginning Gun to Guy" loading="lazy" style="width:100%;height:auto;border:1px solid var(--line)"><figcaption>Page 138 of the index, in full.</figcaption></figure></details>
+ </div>
+</section>
+<section style="--c:var(--m)">
+ <div class="wrap prose">
+  <h2>What we haven’t found</h2>
+  <p>No death and no marriage has been registered anywhere in England and Wales under the name Gurowitz between 1915 and 1990. So he either died young under another name, or grew up with his adoptive family’s surname. There was no legal adoption in England before 1927, so no record exists that names him with his new family.</p>
+  <h2>How you can help</h2>
+  <ul>
+   <li><b>A family story.</b> Do you know of an Alfred, born in Whitechapel in 1915, who was taken in as a baby in 1916 by a Jewish family in the East End? Any detail would help: a first name, a street, a trade, a cousin who mentioned it.</li>
+   <li><b>DNA.</b> If you have tested with AncestryDNA, MyHeritage, FTDNA or 23andMe, look for large matches you can’t place, with East End Jewish roots. We’d love to compare.</li>
+   <li><b>Records.</b> The 1921 census, poor law and children’s home registers, and the birth certificate are the next steps. If you have access to any of them, tell us what you find.</li>
+  </ul>
+  <p>Please write to Jay Stein at <a href="mailto:email.jstein@gmail.com">email.jstein@gmail.com</a>. Even a small clue is welcome.</p>
+ </div>
+</section>
+<section>
+ <div class="wrap">
+  <h3 style="margin-top:0">About this page</h3>
+  <p class="prose">Sources: the FreeBMD index of births (September quarter 1915, Whitechapel, volume 1c, page 338) and the General Register Office index page behind it; Phyllis Schaer, <i>Lost and Found</i> (2018). If Alfred had children or grandchildren they may be living, so we do not name or look for anyone on this site.</p>
+ </div>
+</section>
+<footer>
+ <div class="wrap">Part of the Barnett family history: <a href="../harry/index.html">Harry’s story</a> · <a href="../jack/index.html">Jack Fox</a> · <a href="../tree/index.html">family tree</a> · <a href="../home/index.html">home</a></div>
+</footer>
+</body>
+</html>
