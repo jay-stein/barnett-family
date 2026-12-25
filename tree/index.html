@@ -240,7 +240,10 @@ san:{n:"Sandra Barbara Barnett",d:"Harry and Marie's elder daughter",s:"x",st:"r
 car:{c:"Carol Barnett",n:"Carol Ann Barnett",d:"Jay's mother",s:"x",st:"r",life:"Harry and Marie's daughter, known as Carol (Ann is her middle name). On the 1957 Strathaden list with her parents and sister, bound for Fremantle. Married Paul Stein; mother of Jay and Romy.",src:"1957 Strathaden passenger list. Family knowledge (Jay)."},
 pau:{n:"Paul Stein",d:"Ralph and Eve's son",s:"x",st:"f",life:"Ralph Finkelstein and Eve Lederer's son; his own family is on Ralph Finkelstein's family tree page.",src:"Family knowledge (Jay)."},
 jay:{n:"Jay Stein",d:"Carol and Paul's child",s:"x",st:"f",life:"Gathered this family history.",src:"Family knowledge."},
-rom:{n:"Romy Stein",d:"Carol and Paul's child",s:"x",st:"f",life:"Jay's sister.",src:"Family knowledge (Jay)."}
+rom:{n:"Romy Stein",d:"Carol and Paul's child",s:"x",st:"f",life:"Jay's sister.",src:"Family knowledge (Jay)."},
+jam:{n:"James",d:"Sandra's child",s:"x",st:"f",life:"One of Sandra's three children.",src:"Family knowledge (Jay)."},
+jes:{n:"Jessica",d:"Sandra's child",s:"x",st:"f",life:"One of Sandra's three children.",src:"Family knowledge (Jay)."},
+han:{n:"Hannah",d:"Sandra's child",s:"x",st:"f",life:"One of Sandra's three children.",src:"Family knowledge (Jay)."}
 };
 const R={
 m1903:{t:"Marriage of Barnett Gurevitch and Mary Kapelus",y:"1903",img:["img/1903-barnett-mary-marriage.jpg"],lang:"English, handwritten",
@@ -338,7 +341,7 @@ jos:{h:"jos",w:"bet",m:"m. late 1906, Mile End",up:["sol","jcf"]},
 har:{h:"har",w:"mar",m:"m. May and 21 June 1934",up:["bar","jos"]}
 };
 const GEN=[["Great-great-grandparents","born c.1840s–1850s"],["Great-grandparents","born c.1877–1884"],["Harry and Marie","born 1908 and 1915"]];
-const LV={eli:2,eliw:2,aar:2,aarw:2,sol:2,bes:2,jcf:2,jcm:2,bar:1,mir:1,jos:1,bet:1,har:0,mar:0,san:-1,car:-1,pau:-1,jay:-2,rom:-2};
+const LV={eli:2,eliw:2,aar:2,aarw:2,sol:2,bes:2,jcf:2,jcm:2,bar:1,mir:1,jos:1,bet:1,har:0,mar:0,san:-1,car:-1,pau:-1,jay:-2,rom:-2,jam:-2,jes:-2,han:-2};
 const TOP=2;
 const STN={r:"Found in a record",u:"Uncertain reading or identity",f:"Family knowledge"};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -357,7 +360,7 @@ tw.innerHTML=
 `<div class="rul a">${GEN.map(g=>`<div class="rg"><b>${esc(g[0])}</b>${esc(g[1])}</div>`).join("")}</div>`+
 `<div class="tree">${node("har")}</div>`+
 `<div class="rul d"><div class="rg"><b>Their daughters</b>Sandra and Carol</div><div class="rg"><b>Grandchildren</b>Jay and Romy, James, Jessica and Hannah</div></div>`+
-`<div class="desc"><div class="stem"></div><div class="kids"><div class="k">${one("san")}<div class="gk">James, Jessica and Hannah</div></div><div class="k"><div class="c">${per("car")}${per("pau")}</div><div class="kids"><div class="k">${one("jay")}</div><div class="k">${one("rom")}</div></div></div></div></div>`;
+`<div class="desc"><div class="stem"></div><div class="kids"><div class="k">${one("san")}<div class="kids"><div class="k">${one("jam")}</div><div class="k">${one("jes")}</div><div class="k">${one("han")}</div></div></div><div class="k"><div class="c">${per("car")}${per("pau")}</div><div class="kids"><div class="k">${one("jay")}</div><div class="k">${one("rom")}</div></div></div></div></div>`;
 
 const ORDER=[2,1,0,-1,-2];
 const GL={"-1":"Harry and Marie's daughters","-2":"Grandchildren"};
