@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harry and Marie Barnett&#39;s family tree</title>
+<meta name="claude:search" content="A pedigree chart of a Jewish East End London couple who emigrated to Western Australia, back to their grandparents in Whitechapel and Mile End. Four colour-coded sides show which people are proven from records and which are uncertain. Tapping a name opens the original certificates, army papers and newspaper cuttings, boxed and transcribed. Below sit a register of every person, brothers and sisters, possible links with how strong each is, conflicts between records and next leads. Also known as an ancestor chart or family tree.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&display=swap" rel="stylesheet">
+<style>
+/* Same design as Ralph Finkelstein's family tree page: couple-card pedigree, four sides in four inks, record drill-down. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171b);--card:light-dark(#ffffff,#1d2026);--ink:light-dark(#1b1c20,#ebe8e2);--mut:light-dark(#5d5f66,#a4a6ad);--line:light-dark(#c9cbd1,#3b3f47);--wire:light-dark(#8c9098,#6c717b);--gv:light-dark(#1d4f91,#86b4ee);--kp:light-dark(#a8441f,#ef9a74);--sk:light-dark(#11726a,#6fd0c4);--jc:light-dark(#76449a,#c39ae2);--x:light-dark(#55585f,#b5b7bd)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.nm{font-family:"Source Serif 4",Georgia,serif}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+h2{font-size:clamp(24px,3vw,30px);line-height:1.1;margin:0 0 14px;letter-spacing:-.01em}
+h3{font-size:18px;margin:0 0 6px}
+a{color:var(--gv)}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:end}
+.lede{font-size:17px;max-width:62ch;margin:0}
+.key{display:grid;gap:8px;font-size:14px}
+.sides{display:flex;flex-wrap:wrap;gap:6px 14px}
+.sw{display:inline-flex;align-items:center;gap:6px}
+.sw i{width:14px;height:14px;border-radius:3px;background:var(--c)}
+.sts{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mut)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none;border:2px solid var(--c,var(--ink));background:var(--c,var(--ink))}
+.dot.u{background:transparent}
+.dot.f{background:transparent;border-style:dashed}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;margin-top:14px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.bar p{margin:0;color:var(--mut);font-size:14px}
+button.tg{font:600 15px "Source Sans 3",sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.tg:focus-visible,.p:focus-visible{outline:3px solid var(--gv);outline-offset:2px}
+.box{overflow-x:auto;border-block:1px solid var(--line);padding:18px 0 22px;-webkit-overflow-scrolling:touch}
+.tw{display:grid;grid-template-columns:118px max-content;column-gap:10px;width:max-content;margin:0 auto;padding:0 12px}
+.tree{padding:0 300px 0 300px}
+.rul{display:flex;flex-direction:column;justify-content:flex-end}
+.rg{height:150px;display:flex;flex-direction:column;justify-content:center;border-top:1px dashed var(--line);font-size:13px;line-height:1.25;color:var(--mut)}
+.rg b{color:var(--ink);font-size:14px}
+.rul.a .rg{height:150px;padding-bottom:26px}
+.rul.a .rg:last-child{height:124px;padding-bottom:0}
+.rul.d .rg{padding-top:26px}
+.n{display:flex;flex-direction:column;align-items:center}
+.par{display:flex;align-items:flex-end}
+.par>.n{position:relative;padding:0 5px 26px}
+.par>.n::after{content:"";position:absolute;left:calc(50% - 1px);bottom:0;height:26px;border-left:2px solid var(--wire)}
+.par>.n::before{content:"";position:absolute;left:0;right:0;bottom:13px;border-top:2px solid var(--wire)}
+.par>.n:first-child::before{left:50%}
+.par>.n:last-child::before{right:50%}
+.par>.n:only-child::before{display:none}
+.c{width:178px;height:124px;border:1px solid var(--line);border-radius:8px;background:var(--card);display:flex;flex-direction:column;overflow:hidden;position:relative}
+.c.one{justify-content:center}
+.p{all:unset;box-sizing:border-box;cursor:pointer;display:block;padding:6px 9px 5px;background:color-mix(in srgb,var(--c) 11%,var(--card));border-bottom:1px solid color-mix(in srgb,var(--c) 22%,var(--card))}
+.c.one .p{flex:1;display:flex;flex-direction:column;justify-content:center;border:0}
+.p:hover{background:color-mix(in srgb,var(--c) 20%,var(--card))}
+.nm{display:flex;align-items:center;gap:6px;font-size:15px;font-weight:700;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nm span{overflow:hidden;text-overflow:ellipsis}
+.p.uu .nm span{font-style:italic;font-weight:500}
+.dt{display:block;font-size:13px;line-height:1.3;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:16px}
+.m{margin-top:auto;padding:3px 9px 5px;font-size:13px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cw{position:relative}
+.sb{position:absolute;top:0;height:124px;width:270px;border:1px dashed color-mix(in srgb,var(--c) 55%,var(--line));border-radius:8px;background:color-mix(in srgb,var(--c) 6%,var(--card));padding:6px 10px;font-size:13px;line-height:1.3;overflow:hidden}
+.sb.L{right:calc(100% + 30px)}
+.sb.R{left:calc(100% + 30px)}
+.sb::before{content:"";position:absolute;top:var(--y);width:30px;border-top:2px dashed var(--wire)}
+.sb.L::before{left:100%}
+.sb.R::before{right:100%}
+.sb b{display:block;font:700 14px "Source Serif 4",Georgia,serif;margin-bottom:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sb ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--n,1),minmax(0,1fr));gap:1px 10px}
+.sb li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sb li i{font-style:normal;color:var(--mut)}
+.sb small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
+.desc{display:flex;flex-direction:column;align-items:center}
+.stem{height:13px;border-left:2px solid var(--wire)}
+.kids{display:flex}
+.k{position:relative;padding:13px 5px 0;display:flex;flex-direction:column;align-items:center}
+.k::after{content:"";position:absolute;left:calc(50% - 1px);top:0;height:13px;border-left:2px solid var(--wire)}
+.k::before{content:"";position:absolute;top:0;left:0;right:0;border-top:2px solid var(--wire)}
+.k:first-child::before{left:50%}
+.k:last-child::before{right:50%}
+.k:only-child::before{display:none}
+.k .k{padding-top:26px}
+.k .k::after{height:26px}
+.gk{margin-top:26px;width:178px;border:1px dashed var(--line);border-radius:8px;padding:8px 10px;font-size:13px;color:var(--mut);text-align:center;position:relative}
+.gk::before{content:"";position:absolute;left:calc(50% - 1px);top:-26px;height:26px;border-left:2px dashed var(--wire)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+#reg tbody tr[id]{cursor:pointer}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-size:14px;color:var(--mut);font-weight:600}
+tr.gen td{background:color-mix(in srgb,var(--ink) 5%,var(--bg));font:700 15px "Source Serif 4",serif;padding-top:14px}
+td.who{font-weight:600;width:24%}
+td.who .dot{margin-right:7px;vertical-align:-1px}
+td.st{white-space:nowrap;width:9em}
+td.sr{color:var(--mut);font-size:14px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.fam{border:1px solid var(--line);border-radius:8px;padding:14px 16px;background:var(--card)}
+.fam ul{margin:6px 0 0;padding-left:18px}
+.fam li{margin:3px 0}
+.fam p{margin:0;color:var(--mut);font-size:14px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+ol.leads{padding-left:20px;margin:0}
+ol.leads li{margin:0 0 8px}
+.foot{color:var(--mut);font-size:14px}
+@media(max-width:900px){.top,.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;width:auto}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mut);font:400 13px "Source Sans 3",sans-serif}.stack tr.gen td{padding-inline-start:0}.stack tr.gen td::before{display:none}}
+dialog.dr{padding:0;border:0;margin:0 0 0 auto;height:100dvh;max-height:100dvh;width:min(820px,100vw);max-width:100vw;background:var(--bg);color:var(--ink);box-shadow:-8px 0 32px rgb(0 0 0/.25)}
+dialog.dr::backdrop{background:rgb(0 0 0/.45)}
+.drh{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:16px 20px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:start}
+.drh h2{margin:0;font-size:26px}
+.drh p{margin:0;color:var(--mut);font-size:15px;grid-column:1}
+.x{font:600 15px "Source Sans 3",sans-serif;min-height:44px;min-width:44px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;grid-row:1/span 2;grid-column:2}
+.drb{padding:16px 20px 40px}
+.drb .lf{margin:0 0 6px}
+.drb .sr{color:var(--mut);font-size:14px;margin:0 0 18px}
+.none{border:1px dashed var(--line);border-radius:8px;padding:14px 16px;color:var(--mut)}
+.rc{border-top:2px solid color-mix(in srgb,var(--c) 45%,var(--line));padding:18px 0 8px}
+.rc h3{font-size:20px;margin:0}
+.rc .rel{display:inline-block;margin:4px 0 10px;font-size:14px;font-weight:600;color:var(--c)}
+.rc .nt{font-size:15px;margin:0 0 10px}
+.fig{position:relative;margin:0 0 10px;border:1px solid var(--line);border-radius:6px;overflow:hidden;cursor:zoom-in;background:#222}
+.fig img{display:block;width:100%;height:auto}
+.hb{position:absolute;border:3px solid #ffd60a;border-radius:4px;box-shadow:0 0 0 9999px rgb(0 0 0/.38);pointer-events:none}
+.fig .zm{position:absolute;right:8px;bottom:8px;background:rgb(0 0 0/.7);color:#fff;font-size:13px;padding:3px 9px;border-radius:12px;pointer-events:none}
+.tr{border-collapse:collapse;width:100%;font-size:15px;margin-top:4px}
+.tr caption{text-align:left;font-weight:700;font-family:"Source Serif 4",serif;font-size:16px;padding:6px 0}
+.tr th{width:8.5em;color:var(--mut);font-weight:600;font-size:14px}
+.tr th,.tr td{padding:6px 8px 6px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.mt{font-size:13px;color:var(--mut);margin:6px 0 0}
+dialog.lb{padding:0;border:0;width:100vw;height:100dvh;max-width:100vw;max-height:100dvh;margin:0;background:#111}
+dialog.lb::backdrop{background:#111}
+.lbw{position:absolute;inset:0;overflow:auto}
+.lbi{position:relative;display:inline-block}
+.lbi img{display:block;max-width:none}
+.lbx{position:fixed;top:12px;right:12px;z-index:3;display:flex;gap:8px}
+.lbx button{font:600 15px "Source Sans 3",sans-serif;min-height:44px;min-width:44px;padding:0 14px;border-radius:8px;border:1px solid #555;background:#222;color:#fff;cursor:pointer}
+.p .rcn{margin-left:auto;flex:none;font:600 11px "Source Sans 3",sans-serif;color:var(--c);border:1px solid color-mix(in srgb,var(--c) 50%,var(--card));border-radius:9px;padding:0 5px;line-height:16px}
+@media(max-width:600px){.drh h2{font-size:22px}.tr th{width:6.5em}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<style>.sitebar{background:#142842;color:#fff;font:600 15px/1.3 "Source Sans 3",system-ui,sans-serif;padding:0 max(5vw,14px);display:flex;gap:14px;align-items:center;min-height:44px}.sitebar a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.sitebar a:hover{text-decoration:underline}.sitebar span{opacity:.7;font-weight:400;margin-left:auto}</style><link rel="stylesheet" href="../theme.css"></head>
+<body><div class="sitebar"><a href="../home/index.html">&larr; Barnett family history</a><span>From the East End to Perth</span></div>
+<header class="band"><div class="wrap top">
+  <div>
+    <h1>Harry and Marie Barnett's family tree</h1>
+    <p class="lede">Harry was born Isidore Gourovitz in Whitechapel in 1908; Marie was born Marie Sackshiver in Poplar in 1915. They married in Stepney in 1934 and settled in Perth. This chart takes both of them back to their grandparents in London's Jewish East End. Tap any name to see the original records, with the part about the family boxed in yellow and a transcription. The small number on a name is how many records it has.</p>
+    <div class="links">
+      <a href="../harry/index.html">Harry's story</a> <a href="../marie/index.html">Marie's story</a> <a href="../how-they-met/index.html">How they met</a> <a href="../joseph/index.html">Joseph Sackshiver memorial</a> <a href="../east-end/index.html">Harry and Marie's East End</a> <a href="../mlawa/index.html">Jewish life around Mława</a>
+      <a href="../clippings/index.html">Clippings and documents</a>
+      <a href="https://jay-stein.github.io/finkelstein-lederer-family/">The Finkelstein and Lederer family history</a>
+    </div>
+  </div>
+  <div class="key">
+    <div class="sides">
+      <span class="sw" style="--c:var(--gv)"><i></i>Gourovitz (Barnett)</span>
+      <span class="sw" style="--c:var(--kp)"><i></i>Kaplovitz</span>
+      <span class="sw" style="--c:var(--sk)"><i></i>Sackshiver</span>
+      <span class="sw" style="--c:var(--jc)"><i></i>Jacobs</span>
+    </div>
+    <div class="sts">
+      <span class="sw"><span class="dot"></span>Found in a record</span>
+      <span class="sw"><span class="dot u"></span>Uncertain reading or identity</span>
+      <span class="sw"><span class="dot f"></span>Family knowledge</span>
+    </div>
+  </div>
+</div></header>
+
+<main>
+<section class="band" style="padding-top:0">
+  <div class="wrap bar">
+    <p id="hint">Earliest generation at the top. Scroll sideways to see every branch.</p>
+    <button class="tg" id="fitb" type="button">Show at full size</button>
+  </div>
+  <div class="box" id="box"><div class="tw" id="tw"></div></div>
+</section>
+
+<section class="band" id="register">
+  <div class="wrap">
+    <h2>Every person and where they were found</h2>
+    <table class="stack" id="reg"><thead><tr><th>Person</th><th>Life</th><th>Status</th><th>Source and notes</th></tr></thead><tbody></tbody></table>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Brothers and sisters found so far</h2>
+    <div class="grid2" id="sibs"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Possible links, not proven</h2>
+    <table class="stack" id="poss"><thead><tr><th>Possible link</th><th>How strong</th><th>Why</th></tr></thead><tbody></tbody></table>
+    <p class="foot">Polish records: certain genealogical information on this page is based on research performed on the website of Jewish Records Indexing-Poland, Inc., <a href="https://www.jri-poland.org">www.jri-poland.org</a>. The original pages, read by Claude and not yet checked by a Polish reader: <a href="https://legacy.jri-poland.org/imagedata/MLAWA_ARCHIVES/MLAWA_MOJ/1840/_M_0190.JPG">1840 marriage, Mława, no. 3</a>; <a href="https://legacy.jri-poland.org/imagedata/PULTUSK_ARCHIVES/PRZASNYSZ_MOJ/1854/_M_1481.JPG">1854 birth, Przasnysz, no. 86</a>; <a href="https://legacy.jri-poland.org/imagedata/PULTUSK_ARCHIVES/PRZASNYSZ_MOJ/1848/_M_1103.JPG">1848 death, Przasnysz, no. 115</a>; <a href="https://legacy.jri-poland.org/imagedata/PULTUSK_ARCHIVES/PRZASNYSZ_MOJ/1830/_M_0169.JPG">1830 birth, Przasnysz, no. 44</a>. Personal, non-commercial family use only. Keep this credit if the page is shared.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap cols">
+    <div>
+      <h2>Where the records disagree</h2>
+      <table class="stack" id="conf"><thead><tr><th>Question</th><th>What the records say</th></tr></thead><tbody></tbody></table>
+    </div>
+    <div>
+      <h2>Next records to look for</h2>
+      <ol class="leads" id="leads"></ol>
+    </div>
+  </div>
+</section>
+
+<dialog class="dr" id="dr" aria-labelledby="drt"><div class="drh"><h2 id="drt"></h2><p id="drd"></p><button class="x" id="drx" type="button" aria-label="Close">✕</button></div><div class="drb" id="drb"></div></dialog>
+<dialog class="lb" id="lb" aria-label="Record image, zoomed"><div class="lbx"><button type="button" id="lbz">Zoom out</button><button type="button" id="lbc" aria-label="Close">✕</button></div><div class="lbw" id="lbw"><div class="lbi" id="lbi"><img id="lbimg" alt=""><div class="hb" id="lbhb"></div></div></div></dialog>
+<footer class="band"><div class="wrap foot">
+  Sources: General Register Office certified copies (1903 marriage, 1908 birth, 1916 death); National Archives of Australia, A9301, 38011 (Harold Barnett's RAAF file); Daily News (Perth), 16 September 1946, via the National Library of Australia; 1957 Strathaden passenger list, Fremantle; FreeBMD index of England and Wales births, marriages and deaths; Jews in the First World War (jewsfww.uk) and the Commonwealth War Graves Commission; family notes; "Lost and Found" by Phyllis Schaer (Jack Fox's daughter), 2018. Built 19 December 2026 and reviewed 22 December 2026, with Golda Kriss's burial record (Springvale, no. 39958) added the same day; Harry and Marie's plaques at Karrakatta, Carol's confirmation of Golda Kriss, and the Kriss family's 1947 arrival on the Asturias (National Archives of Australia, K269, item 11616784) added 25 December 2026; Register of Soldiers' Effects, Rifle Brigade medal roll, 1934 marriage index page and 1938 London departure list, supplied by the family; family tree and research notes by Dave Harris; new finds will be added as the research continues.
+</div></footer>
+</main>
+
+<script>
+{
+const P={
+eli:{c:"Eleazer Gurevitch",n:"Eleazer Gurevitch",d:"named 1903 · dealer",s:"gv",st:"u",life:"Barnett's father. The 1903 marriage entry reads most like Eleazer (Eliezer) Gurevitch, a dealer. Family story: a wealthy Pole who owned dance halls and left to avoid army conscription (which generation is not certain). Jack's daughter Phyllis says the family came from Lithuania and Russia.",src:"1903 marriage certificate (father of the groom). Family notes. \"Lost and Found\" by Phyllis Schaer, 2018."},
+eliw:{n:"Wife not known",d:"not yet found",s:"gv",st:"u",life:"Barnett's mother has not been found in any record yet.",src:"Barnett's 1939 death certificate may not name her; a synagogue record might."},
+aar:{n:"Aaron Kapelus",d:"named 1903 · shoemaker",s:"kp",st:"u",life:"Mary's father, a shoemaker. The surname reads like Kapelus on the 1903 marriage entry, and the family later wrote it Kaplovitz, Kaplin, Kaplan or Caplin. He probably also had a son in London: the sister-in-law who reported Mary's death in 1916 was Sophia Caplin, of 1 London Road, Hackney, which would make her the wife of a brother who had shortened the name.",src:"1903 marriage certificate (father of the bride). 1908 birth, 1916 death; FreeBMD birth of Marks Gourovitch, 1913 (mother's maiden name Kaplin)."},
+aarw:{n:"Wife not known",d:"not yet found",s:"kp",st:"u",life:"Mary's mother has not been found yet. Her daughters included Mary (Miriam) and Mary's identical twin Malka, and another daughter, Annie. Malka and Annie were living in Brighton and Hove in the early 1960s.",src:"Family notes. \"Lost and Found\" by Phyllis Schaer, 2018."},
+sol:{n:"Solomon Sackshiver",d:"c.1853–1922",s:"sk",st:"r",life:"Joseph's father, a tailor born in Poland about 1853. The family reached London around 1870 to 1872: Fanny, the eldest, was born in Poland and the rest in London. In Spitalfields in 1891 and 1901, by then a widower and master tailor. He married twice more: in Mile End in late 1902, probably to Annie Ardbetsky, and in St George in the East in early 1920 to Fanny Kapel. Died in early 1922, aged 69, and was buried at East Ham on 8 January. A family tree by Dave Harris, a descendant of Harris Sackshiver, gives his father as Moses Sackshiver, born about 1821 in Ciechanów, Poland. No record of Moses has been found yet.",src:"Dave Harris's family tree, 2018 (father, not yet proven). 1891 census (as Slackshiver) and 1901 census. Jews in the First World War record for Joseph (parents). FreeBMD marriages Dec qtr 1902, Mile End 1c 926, and Mar qtr 1920, St Geo. East 1c 448; deaths Mar qtr 1922, St Geo. East 1c 424."},
+bes:{n:"Betsy Sackshiver",d:"c.1843–1899",s:"sk",st:"r",life:"Joseph's mother, born in Poland about 1843. Died on 12 February 1899, aged 56 on her gravestone (the death index says 54, but the 1891 census agrees with the stone). Buried the next day at Plashet Cemetery, East Ham, plot A-14-51. The worn Hebrew may read Beila, daughter of David. If so, that would explain the Davids among her descendants.",src:"Gravestone and JewishGen burial record. 1891 census. FreeBMD deaths Mar qtr 1899, Whitechapel 1c 189. Jews in the First World War record for Joseph."},
+jcf:{n:"Father not known",d:"Jacobs · not yet found",s:"jc",st:"u",life:"Betsy Jacobs's father. Her 1906 marriage certificate will name him.",src:"Not yet found."},
+jcm:{n:"Mother not known",d:"not yet found",s:"jc",st:"u",life:"Betsy Jacobs's mother.",src:"Not yet found."},
+bar:{c:"Barnett Gourovitz",n:"Barnett Gourovitz",d:"c.1877–1939 · musician",s:"gv",st:"r",life:"Also Gurevitch and Gourovitch. Born in Russia (his son's sworn statement); never naturalised. Musician of 13 Fieldgate Street, Whitechapel, at his marriage in 1903, aged 24; a hawker in 1908 and a fruiterer in 1916. Died in Poplar in early 1939, aged 62. Harry later took Barnett as his surname. His Hebrew name was a form of Ber: Harry's plaque at Karrakatta calls Harry Yisrael, son of Berush, and Golda's burial record calls her Golda bat Berel. Berush and Berel are both pet forms of Ber. Golda's record also gives her father as David Ber, which is probably a misreading of the common pairing Dov Ber. Family account: a gifted but frustrated musician who made his living with a stall at Spitalfields Market and an appetiser shop in Hanbury Street. He made peanut brittle with a secret ingredient, coconut, and Jack spent hours as a boy stirring the big copper vat. After Miriam died he would not keep the children. Four went to a Church of England orphanage, remembered as the Mile End Home for Scattered Children, and baby Alfred was adopted. He is remembered as having a violent temper, and some said a new girlfriend did not want another woman's children.",src:"1903 marriage certificate. 1908 birth certificate of Isidore. Harold Barnett's statutory declaration, 1941. FreeBMD deaths Mar qtr 1939, Poplar 1c 467. \"Lost and Found\" by Phyllis Schaer (Jack's daughter), 2018. Golda Kriss's burial record, Springvale, 1991. Harry's plaque, Karrakatta."},
+mir:{c:"Mary (Miriam)",n:"Mary (Miriam) Kaplovitz",d:"c.1884–1916",s:"kp",st:"r",life:"Mary Kapelus at her marriage, 8 February 1903, aged 19; Miriam Gourovitz, formerly Kaplovitz, on her son's birth entry, where she signed with her mark. Lived at 21 Old Montague Street, Whitechapel, in 1908 and Hanbury Street, Spitalfields, in 1916. Died of tuberculosis in Whitechapel Infirmary on 11 March 1916, aged 29. Family notes say she was an identical twin (Malka and Mirka). Jack's family say she caught TB working in a fur factory. Her twin Malka (Mary) and her sister Annie later lived in Brighton and Hove, where the family went for the Jewish holidays. In the early 1960s her son Jack found her unmarked grave and had a stone put up.",src:"1903 marriage certificate. 1908 birth certificate. 1916 death certificate (informant Sophia Caplin, sister-in-law, of London Road, Hackney). \"Lost and Found\" by Phyllis Schaer, 2018."},
+jos:{c:"Joseph",n:"Joseph Sackshiver",d:"1881–1917 · Rifleman",s:"sk",st:"r",life:"Born in Whitechapel in the spring or summer of 1881. Married Betsy Jacobs in Mile End in late 1906. Lived at 34 Merchant Street, Bow, in 1911. Rifleman S/24051, 9th Battalion, Rifle Brigade. Died in France on 26 March 1917 of natural causes, according to the army's effects register, so by illness and not in battle. He is buried in Faubourg d'Amiens Cemetery, Arras, grave II. L. 8. His headstone says 34, but he was 35.",src:"FreeBMD births Sep qtr 1881, Whitechapel 1c 298; marriages Dec qtr 1906, Mile End 1c 810. 1891 and 1901 censuses. Jews in the First World War record SAC3584. CWGC. Register of Soldiers' Effects, record 445615. Medal roll B.3030. Soldiers Died in the Great War entry, from Dave Harris."},
+bet:{c:"Betsy Jacobs",n:"Betsy (Betty) Jacobs",d:"c.1879–1917",s:"jc",st:"r",life:"Married Joseph Sackshiver in Mile End in late 1906. Mother of Florrie (1907), Sadie (1912) and Marie (1915). Widowed in March 1917, she died that October, aged 38, and was buried at East Ham on 16 October. She left a will, and her executors were Hyman Lewis and David Jacobs. Her best friend took in Marie; Florrie and Sadie went to an orphanage.",src:"FreeBMD marriages Dec qtr 1906, Mile End 1c 810; deaths Dec qtr 1917, Poplar 1c 465. Register of Soldiers' Effects, which shows Joseph's widow had died by June 1918. Jews in the First World War record (wife Betty Jacobs). Marie's interview."},
+har:{c:"Harry (Isidore)",n:"Harry Barnett, born Isidore Gourovitz",d:"1908–2003 · cook",s:"gv",st:"r",life:"Born at 21 Old Montague Street, Whitechapel. Lost his mother at seven. Apprentice cook at St John's Hotel, then the Regent Palace Hotel from 1926; head steward at the Hotel Tudor, Lancaster Gate; 12 months in the Royal Sussex Regiment. Married Marie in Stepney in 1934. Their last London address was 7 Bancroft Road, off Mile End Road. Arrived at Fremantle on the Orama on 22 November 1938, his 30th birthday, giving his trade as pastrycook; steward at the Hotel Australia, Perth. Licensed to change his name to Harold Barnett on 16 August 1940. RAAF cook 38011, February to May 1941. Teashop owner in Perth by 1946. Died on 12 June 2003, aged 94, and is buried at Karrakatta Cemetery, Perth, Lawn HA 247, beside Marie. His Hebrew name was Yisrael, son of Berush.",src:"GRO birth certificate. NAA A9301, 38011. Daily News, 16 Sep 1946. Plaque at Karrakatta, photographed by Jay, December 2026."},
+mar:{c:"Marie Sackshiver",n:"Marie Sackshiver",d:"1915–2005",s:"sk",st:"r",life:"Born on 21 June 1915 and registered in Poplar. Her father died in France when she was 21 months old, and her mother died that October, when she was two. Her mother's best friend brought her up. She married Isidore Gourovitz twice in 1934: at a registry office in May, and then at Great Philpot Street Synagogue on 21 June, her 19th birthday, the wedding they always counted. Next of kin on Harry's RAAF papers, 39 Elizabeth Street, North Perth. Died on 20 February 2005, aged 89, and is buried beside Harry at Karrakatta, Lawn HA 246. Her Hebrew name was Miriam, daughter of Yosef (Joseph). Family story: a relative close to the royal family, photographed in mayoral regalia in London.",src:"Family notes (dates of birth and death). FreeBMD births Sep qtr 1915, Poplar 1c 752 (mother's maiden name Jacobs); marriages Jun qtr 1934, Stepney 1c 485. Paul Stein's interviews. NAA A9301, 38011. Plaque at Karrakatta, photographed by Jay, December 2026."},
+san:{n:"Sandra Barbara Barnett",d:"Harry and Marie's elder daughter",s:"x",st:"r",life:"Born in Perth when Harry and Marie had been married sixteen and a half years, after they had almost given up hope of children. She became a gifted pianist, and played at concerts her parents were proud of. She travelled with her parents from London to Fremantle on the Strathaden, arriving 5 April 1957. She has three children: James, Jessica and Hannah.",src:"1957 Strathaden passenger list. Paul Stein's interviews with Harry and Marie. Family knowledge (Jay)."},
+car:{c:"Carol Barnett",n:"Carol Ann Barnett",d:"Jay's mother",s:"x",st:"r",life:"Harry and Marie's daughter, known as Carol (Ann is her middle name). On the 1957 Strathaden list with her parents and sister, bound for Fremantle. Married Paul Stein; mother of Jay and Romy.",src:"1957 Strathaden passenger list. Family knowledge (Jay)."},
+pau:{n:"Paul Stein",d:"Ralph and Eve's son",s:"x",st:"f",life:"Ralph Finkelstein and Eve Lederer's son; his own family is on Ralph Finkelstein's family tree page.",src:"Family knowledge (Jay)."},
+jay:{n:"Jay Stein",d:"Carol and Paul's child",s:"x",st:"f",life:"Gathered this family history.",src:"Family knowledge."},
+rom:{n:"Romy Stein",d:"Carol and Paul's child",s:"x",st:"f",life:"Jay's sister.",src:"Family knowledge (Jay)."}
+};
+const R={
+m1903:{t:"Marriage of Barnett Gurevitch and Mary Kapelus",y:"1903",img:["img/1903-barnett-mary-marriage.jpg"],lang:"English, handwritten",
+ src:"General Register Office, certified copy of an entry of marriage, Mile End Old Town, 1903, no. 414 (issued 10 January 2001)",b:[0,26,100,56],hb:{bar:[0,26,100,42],mir:[0,41,100,56],eli:[76,26,88,42],aar:[76,41,100,56]},
+ tr:[["Date","8 February 1903, at the East London Synagogue, according to the usages of the Jews"],["Groom","Barnett Gurevitch, 24, bachelor, musician, of 13 Fieldgate Street"],["Bride","Mary Kapelus (surname hard to read), 19, spinster, same address"],["Fathers","Eleazer Gurevitch, dealer; Aaron Kapelus, shoemaker"],["Signed","both made their mark; witnesses Louis Applebaum and another"],["Minister","Joseph F. Stern, minister and secretary"]]},
+b1908:{t:"Birth of Isidore Gourovitz",y:"1908",img:["img/1908-isidore-birth.jpg"],lang:"English, handwritten",
+ src:"General Register Office, certified copy of an entry of birth, Mile End New Town, Whitechapel, 1909, no. 174 (issued 10 January 2001)",
+ note:"Harry's own birth entry. The date matches the birth date on every one of his RAAF papers.",
+ tr:[["Born","22 November 1908, 21 Old Montague Street"],["Name","Isidore, boy"],["Father","Barnett Gourovitz, hawker"],["Mother","Miriam Gourovitz, formerly Kaplovitz"],["Informant","the mark of Miriam Gourovitz, mother, 21 Old Montague Street, Whitechapel"],["Registered","4 January 1909"]]},
+d1916:{t:"Death of Miriam Gourovitch",y:"1916",img:["img/1916-miriam-death.jpg"],lang:"English, handwritten",
+ src:"General Register Office, certified copy of an entry of death, Whitechapel, 1916, no. 291 (issued 10 January 2001)",
+ tr:[["Died","11 March 1916, Whitechapel Infirmary"],["Name","Miriam Gourovitch, female, 29"],["Of","F11 Hanbury Street, Spitalfields; wife of Barnett Gorovitch, a fruiterer"],["Cause","pulmonary tuberculosis, certified by a doctor"],["Informant","Sophia Caplin, sister-in-law, London Road, Hackney"],["Registered","14 March 1916"]]},
+sd1941:{t:"Harry's statutory declaration",y:"1941",img:["img/1941-harold-statutory-declaration.jpg"],lang:"English, typed",
+ src:"National Archives of Australia, A9301, 38011, page 11",b:[22,12,97,56],
+ note:"Harry's own sworn account of where he came from, made for the RAAF.",
+ tr:[["Declarant","Harold Barnett, cook, of 39 Elizabeth Street, North Perth"],["Parents","\"the son of Barnett and Mary Gourovitz\""],["Born","London, 22 November 1908"],["Father","\"died in England in 1939, was a native of Russia, and as far as I am aware was not a Naturalized British Subject\"; resided in London for twenty-six years"],["Brother","\"My eldest brother having been born in London in 1903\""],["In WA","two years and three months (so from about November 1938)"],["Career","twelve months a private in the Royal Sussex Regiment; apprentice cook at the Regents Palace Hotel from October 1926 until he left England"],["Name","licence to change his name from Isidore Gourovitz to Harold Barnett issued under the Change of Names Regulation Act, 1923, on 16 August 1940, file 3584/40"],["Declared","Perth, 3 February 1941"]]},
+ap1940:{t:"Harry's application to join the RAAF",y:"1940",img:["img/1940-harold-enlistment-application.jpg"],lang:"English, handwritten",
+ src:"National Archives of Australia, A9301, 38011, page 52",b:[0,8,100,62],
+ tr:[["Name","Barnett, Harold; margin: \"Licence no. 1002 to change name from Isidore Gourovitz to Harold Barnett dated 16/8/40 sighted\""],["Address","37 Hutt St, Mt Lawley (crossed out); now 39 Elizabeth St, North Perth"],["Born","November 22, 1908; married"],["Parents' nationality","Russian (British crossed out)"],["Experience","cook; head steward at Hotel Tudor, Lancaster Gate, Marble Arch, London W"],["Apprenticeship","three years, St John's Hotel, England; two years, Regent Palace Hotel, London W"],["Education","elementary, 7th standard"],["Signed","27 June 1940"]]},
+sr1941:{t:"Harry's RAAF service record",y:"1941",img:["img/1941-harold-service-record.jpg"],lang:"English, handwritten on a printed form",
+ src:"National Archives of Australia, A9301, 38011, page 23",
+ tr:[["Name","Barnett, Harold; \"Gourovitz, change of name (Names Reg Act)\""],["Number","38011"],["Born","22 November 1908; married"],["Next of kin","Marie Barnett, wife, 39 Elizabeth St, North Perth"],["Religion","Jewish; nationality British"],["Previous trade","steward and cook, Regent Palace Hotel, London; head steward, Hotel Tudor, Lancaster Gate, London"],["Service","enlisted 26 February 1941, aged 32, cook; previously Royal Sussex Regiment, 12 months; discharged 7 May 1941 as medically unfit"]]},
+ha1940:{t:"Reference from the Hotel Australia, Perth",y:"1940",img:["img/1940-hotel-australia-reference.jpg"],lang:"English, typed",
+ src:"National Archives of Australia, A9301, 38011, page 54",b:[20,25,90,62],
+ tr:[["Date","20 March 1940, Hotel Australia, Murray Street, Perth"],["Text","Mr Harry Barnett was in my employ in the capacity of steward for eleven months. He carried out his duties satisfactorily and is honest and sober in his habits. He left of his own accord."],["Signed","F. P. Guilfoyle, proprietor"]]},
+th1946:{t:"\"£600 North Perth theft\"",y:"1946",img:["img/1946-north-perth-theft.jpg"],lang:"English",
+ src:"Daily News (Perth), Monday 16 September 1946, p. 1 (National Library of Australia, nla.news-page7782858)",b:[0,30,100,100],
+ tr:[["What","a small tin holding £500 in notes and silver and £100 in war savings certificates was stolen on Saturday night"],["Owner","teashop proprietor Harold Barnett, of Elizabeth Street, North Perth"],["How","entrance through an unsecured front window while he was out between 7.30 and 11.25 pm"],["Also taken","some American dollar bills, value unknown"],["Where kept","in a wardrobe in the front bedroom"]]},
+st1957:{t:"Strathaden passenger list, Fremantle",y:"1957",img:["img/1957-strathaden-passengers.jpg"],lang:"English, typed",
+ src:"Commonwealth of Australia, Department of Health quarantine passenger list, ss Strathaden, London to Fremantle, 5 April 1957, page 7 (two parts of the page joined)",b:[0,82,100,100],hb:{har:[0,84,100,88],mar:[0,88,100,92],san:[0,92,100,96],car:[0,95.5,100,100]},
+ tr:[["Ship","ss Strathaden, master K. A. H. Cummins, from London; agents Macdonald, Hamilton & Co.; arrived Fremantle 5 April 1957"],["313–316","Barnett, Harold; Marie; Sandra Barbara; Carol Ann: tourist class, from Tilbury to Fremantle, for 39 Elizabeth Street, North Perth"],["Reading it","the lines slope upwards from left to right, so the Melbourne address level with Carol's name belongs to the next passenger"]]},
+gh2003:{t:"Harry's plaque at Karrakatta",y:"2003",img:["img/2003-harry-plaque.jpg"],lang:"English and Hebrew, cast in bronze",b:[54,29,84,38],
+ src:"Karrakatta Cemetery, Perth, Lawn HA 247. Photograph by Jay, December 2026",
+ note:"The Hebrew names Harry's father as Berush, a pet form of Ber. It fits the burial record of Golda, whose father is Berel, another pet form of the same name. The yellow box marks the names.",
+ tr:[["English","In loving memory of Harold Barnett, 22 November 1908 – 12 June 2003, 94 years young. Devoted husband, dad and much loved Poppy. \"Once a gentleman and always a gentleman\", Charles Dickens"],["Hebrew names","ישראל בן בירוש: Yisrael son of Berush"],["Hebrew date","נפטר י״ב סיון תשס״ג: died 12 Sivan 5763, which is 12 June 2003"],["Age","in the ninety-fourth year of his life"],["Last line","the usual abbreviation for \"May his soul be bound up in the bond of life\""]]},
+gm2005:{t:"Marie's plaque at Karrakatta",y:"2005",img:["img/2005-marie-plaque.jpg"],lang:"English and Hebrew, cast in bronze",
+ src:"Karrakatta Cemetery, Perth, Lawn HA 246. Photograph by Jay, December 2026",
+ note:"The Hebrew names Marie's father as Yosef, which is Joseph. It agrees with Joseph Sackshiver, who was matched to her through the birth and marriage indexes.",
+ tr:[["English","In loving memory of Marie Barnett, 21 June 1915 ~ 20 February 2005, aged 89 years. Selfless mother, devoted wife and loving Nanna. Re-united with her husband and soulmate Harry. In our hearts forever"],["Hebrew names","מרים בת יוסף: Miriam daughter of Yosef"],["Hebrew date","נפטרה י״א אדר א תשס״ה: died 11 Adar I 5765, which is 20 February 2005"],["Age","in the eighty-ninth year of her life"],["Last line","the usual abbreviation for \"May her soul be bound up in the bond of life\""]]},
+ww1917:{t:"Joseph's grave at Arras",y:"1917",img:["img/1917-joseph-headstone.jpg"],lang:"English, carved",
+ src:"Jews in the First World War (jewsfww.uk), record SAC3584; Commonwealth War Graves Commission, Faubourg d'Amiens Cemetery, Arras, grave II. L. 8",
+ note:"His headstone carries a Star of David. Marie was 21 months old.",
+ tr:[["Headstone","S/24051 Rifleman J. Sackshiver, The Rifle Brigade, 26th March 1917, age 34"],["Unit","9th Battalion, Rifle Brigade"],["Home","34 Merchant Street, London (1911)"],["Family","wife Betty Jacobs, married London 1906; parents Solomon and Betsy Sackshiver; brothers and sisters David, Jane, Moses, Zalic, Pizer, Rachael, Marks, Annie and Barnett"]]},
+ph1905:{t:"Miriam with her first baby, Jack",y:"about 1905",img:["img/c1905-miriam-and-jack.jpg"],lang:"a studio photograph",
+ src:"Family photograph kept by Jack Fox's daughter Phyllis Schaer in the United States, shared with Jay in 2026",
+ note:"The only picture of Miriam known to the family, and the only one of Jack's childhood. She is in a lace-yoked blouse with a locket, and Jack is in a long white baby dress. No photograph of Barnett is known.",
+ tr:[["Who","Miriam (Mary) Gourovitz, born Kaplovitz, and her eldest son Jacob (Jack), born 5 February 1905"],["When","about 1905 to 1906, judging by the baby's age"],["Where","probably a studio in the East End of London"]]},
+se1917:{t:"What the army owed Joseph, and who received it",y:"1917 to 1919",img:["img/1917-joseph-soldiers-effects.jpg"],lang:"English, handwritten",
+ src:"War Office, Register of Soldiers' Effects, record 445615 (the line is shown in two parts, left half above right half)",
+ note:"This is the record that says how Joseph died. It also shows that Betsy left a will.",
+ tr:[["Soldier","Joseph Sackshiver, 9th Battalion Rifle Brigade, Private, S.24051"],["Died","26.3.17, Natural Causes, France"],["10 June 1918","£2 17s 6d of his pay, to the executors Hyman Lewis and David Jacobs"],["11 October 1919","War gratuity of £3, to the \"Executors of Wid's Will: Hyman Lewis, David Jacobs\""],["Reading it","\"Wid's\" is short for widow's. Betsy had died in October 1917, so the money went to the executors of her will"]]},
+mr1920:{t:"Joseph on the medal roll",y:"1920",img:["img/1920-joseph-medal-roll.jpg"],lang:"English, typed",b:[0,32,100,56],
+ src:"War Office, roll of the Victory Medal and British War Medal, Rifle Brigade, page B.3030, stamped Rifles Record Office, Winchester, 1 May 1920",
+ tr:[["Line","S/24051, Pte., Sackshiver, Joseph, 9th Bn Rifle Brigade"],["Medals","British War Medal and Victory Medal"]]},
+dp1938:{t:"Leaving London for Fremantle",y:"1938",img:["img/1938-london-departure.jpg"],lang:"English, typed",hb:{har:[0,80.4,100,82.4],mar:[0,82.4,100,84.4]},
+ src:"Orient Line list of British passengers embarked at the port of London for Australia, from a screenshot supplied by the family",
+ note:"The ship's name is not on this part of the page. The names, ages and trade match their arrival on the Orama, an Orient Line ship, on 22 November 1938.",
+ tr:[["Ticket 1059","Gourovitz, Mr I., pastrycook, 29, and Mrs M., housewife, 23"],["Last address","7 Bancroft Rd., Cambridge Rd., E."],["Bound for","Fremantle"]]},
+i1934:{t:"Harry and Marie's marriage, in the national index",y:"1934",img:["img/1934-marriage-index.jpg"],lang:"English, typed",b:[0,40,100,58],
+ src:"General Register Office marriage index, April to June 1934, Stepney, volume 1c, page 485",
+ note:"No certificate yet. This is the line for Harry. The clerk typed Marie's surname as Sackshwir; her own entry has the same reference, which is how the couple is matched.",
+ tr:[["Groom","Isidore Gourovitz, spouse surname Sackshiver"],["Bride","Marie Sackshiver, spouse surname Gourovitz"],["Where","Stepney, April to June 1934"]]},
+i1915:{t:"Marie's birth, in the national index",y:"1915",img:[],lang:"English",
+ src:"FreeBMD, births, September quarter 1915, Poplar, volume 1c, page 752",
+ tr:[["Name","Marie Sackshiver"],["Mother's maiden name","Jacobs"],["Where","Poplar, July to September 1915"]]},
+i1906:{t:"Joseph and Betsy's marriage, in the national index",y:"1906",img:[],lang:"English",
+ src:"FreeBMD, marriages, December quarter 1906, Mile End, volume 1c, page 810",
+ tr:[["Names","Joseph Sackshiver and Betsy Jacobs, on the same page"],["Where","Mile End, October to December 1906"]]},
+i1917:{t:"Betsy's death, in the national index",y:"1917",img:[],lang:"English",
+ src:"FreeBMD, deaths, December quarter 1917, Poplar, volume 1c, page 465",
+ tr:[["Name","Betsy Sackshiver, aged 38"],["Where","Poplar, October to December 1917"]]},
+i1939:{t:"Barnett's death, in the national index",y:"1939",img:[],lang:"English",
+ src:"FreeBMD, deaths, March quarter 1939, Poplar, volume 1c, page 467",
+ tr:[["Name","Barnett Gourovitch, aged 62"],["Where","Poplar, January to March 1939"]]}
+};
+const PR={
+bar:[["m1903","His marriage"],["b1908","Named as Isidore's father"],["d1916","Named as Miriam's husband"],["sd1941","His son's account of him"],["i1939","His death"],["gh2003","Named as Harry's father, in Hebrew"]],
+mir:[["ph1905","Her only known photograph, with baby Jack"],["m1903","Her marriage"],["b1908","Her son's birth, which she registered"],["d1916","Her death"]],
+eli:[["m1903","Named as the groom's father"]],
+aar:[["m1903","Named as the bride's father"]],
+har:[["b1908","His birth"],["sd1941","His sworn account of his family"],["ap1940","His RAAF application and name change"],["sr1941","His RAAF service record"],["ha1940","His Perth employer's reference"],["th1946","The theft from his home"],["i1934","His marriage"],["dp1938","Leaving London with Marie"],["st1957","Back to Fremantle with Marie"],["gh2003","His grave"]],
+mar:[["i1915","Her birth"],["i1934","Her marriage"],["dp1938","Leaving London with Harry"],["sr1941","Named as Harry's next of kin"],["st1957","Back to Fremantle with Harry"],["gm2005","Her grave"],["ww1917","Her father's grave"]],
+jos:[["ww1917","His grave and war record"],["se1917","How he died, and who received his pay"],["mr1920","His medals"],["i1906","His marriage"],["gm2005","Named as Marie's father, in Hebrew"]],
+bet:[["i1906","Her marriage"],["i1917","Her death"],["se1917","Names the executors of her will"],["ww1917","Named as Joseph's wife"]],
+sol:[["ww1917","Named as Joseph's father"]],bes:[["ww1917","Named as Joseph's mother"]],
+san:[["st1957","On the 1957 passenger list"]],car:[["st1957","On the 1957 passenger list"]]
+};
+const C={
+eli:{h:"eli",w:"eliw",m:"Russia?",up:[]},
+aar:{h:"aar",w:"aarw",m:"",up:[]},
+sol:{h:"sol",w:"bes",m:"Whitechapel",up:[]},
+jcf:{h:"jcf",w:"jcm",m:"",up:[]},
+bar:{h:"bar",w:"mir",m:"m. 8 Feb 1903, Mile End",up:["eli","aar"]},
+jos:{h:"jos",w:"bet",m:"m. late 1906, Mile End",up:["sol","jcf"]},
+har:{h:"har",w:"mar",m:"m. May and 21 June 1934",up:["bar","jos"]}
+};
+const GEN=[["Great-great-grandparents","born c.1840s–1850s"],["Great-grandparents","born c.1877–1884"],["Harry and Marie","born 1908 and 1915"]];
+const LV={eli:2,eliw:2,aar:2,aarw:2,sol:2,bes:2,jcf:2,jcm:2,bar:1,mir:1,jos:1,bet:1,har:0,mar:0,san:-1,car:-1,pau:-1,jay:-2,rom:-2};
+const TOP=2;
+const STN={r:"Found in a record",u:"Uncertain reading or identity",f:"Family knowledge"};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const col=s=>`var(--${s})`;
+const per=id=>{const p=P[id],k=(PR[id]||[]).length;return `<button class="p${p.st==="u"?" uu":""}" style="--c:${col(p.s)}" data-id="${id}" type="button" title="${esc(p.n)}"><span class="nm"><span class="dot ${p.st==="r"?"":p.st}" style="--c:${col(p.s)}"></span><span>${esc(p.c||p.n)}</span>${k?`<span class="rcn" title="${k} records">${k}</span>`:""}</span><span class="dt">${esc(p.d)}</span></button>`};
+const SB={
+jos:[{d:"R",y:22,t:"Joseph's brothers and sisters",s:"sk",n:2,li:[["Fanny","b. c.1870"],["Moses","b. c.1872"],["Zalic","1873–1918"],["Pizer","b. c.1874"],["Rachael","b. c.1878"],["Marks","1880–1948"]],x:"Less certain: David, Jane, Annie, Barnett"}],
+har:[{d:"L",y:22,t:"Harry's brothers and sister",s:"gv",n:1,li:[["Jack (Jacob)","1905–1988 · Jack Fox, New York"],["Golda","1912–1991 · m. Harry Kriss, Melbourne"],["Mark","b. c.1913 · master carpenter, England"],["Alfred","b. c.1915 · adopted, never found"]],x:"Five children of Barnett and Mary"},{d:"R",y:84,t:"Marie's sisters",s:"sk",n:1,li:[["Florrie","b. 1907 · Narembeen and Perth, WA"],["Sadie","b. 1912"]],x:"Both sent to an orphanage in 1917"}]
+};
+const sb=id=>(SB[id]||[]).map(b=>`<div class="sb ${b.d}" style="--c:${col(b.s)};--y:${b.y}px;--n:${b.n}"><b>${esc(b.t)}</b><ul>${b.li.map(l=>`<li>${esc(l[0])}${l[1]?` <i>${esc(l[1])}</i>`:""}</li>`).join("")}</ul>${b.x?`<small>${esc(b.x)}</small>`:""}</div>`).join("");
+const card=(c,id)=>`<div class="cw"><div class="c">${per(c.h)}${per(c.w)}${c.m?`<div class="m">${esc(c.m)}</div>`:""}</div>${sb(id)}</div>`;
+const node=id=>{const c=C[id];return `<div class="n">${c.up.length?`<div class="par">${c.up.map(node).join("")}</div>`:""}${card(c,id)}</div>`};
+const one=id=>`<div class="c one">${per(id)}</div>`;
+const tw=document.getElementById("tw");
+tw.innerHTML=
+`<div class="rul a">${GEN.map(g=>`<div class="rg"><b>${esc(g[0])}</b>${esc(g[1])}</div>`).join("")}</div>`+
+`<div class="tree">${node("har")}</div>`+
+`<div class="rul d"><div class="rg"><b>Their daughters</b>Sandra and Carol</div><div class="rg"><b>Grandchildren</b>Jay and Romy, James, Jessica and Hannah</div></div>`+
+`<div class="desc"><div class="stem"></div><div class="kids"><div class="k">${one("san")}<div class="gk">James, Jessica and Hannah</div></div><div class="k"><div class="c">${per("car")}${per("pau")}</div><div class="kids"><div class="k">${one("jay")}</div><div class="k">${one("rom")}</div></div></div></div></div>`;
+
+const ORDER=[2,1,0,-1,-2];
+const GL={"-1":"Harry and Marie's daughters","-2":"Grandchildren"};
+document.querySelector("#reg tbody").innerHTML=ORDER.map(l=>{const ids=Object.keys(LV).filter(k=>LV[k]===l);const g=l>=0?GEN[TOP-l][0]:GL[l];
+return `<tr class="gen"><td colspan="4">${esc(g)}</td></tr>`+ids.map(id=>{const p=P[id];return `<tr id="r-${id}"><td class="who"><span class="dot ${p.st==="r"?"":p.st}" style="--c:${col(p.s)}"></span>${esc(p.n)}</td><td>${esc(p.life)}</td><td class="st">${esc(STN[p.st])}</td><td class="sr">${esc(p.src)}</td></tr>`}).join("")}).join("");
+
+const SIB=[
+{t:"Barnett and Mary's children",s:"gv",p:"Five children, split up when their mother died in 1916. Most of what we know comes from \"Lost and Found\", written in 2018 by Jack's daughter Phyllis.",li:["Jacob \"Jack\", born 5 February 1905, the eldest. He left the orphanage at about 14 and slept rough, and a bagel seller on the street fed him. He boxed as \"the Fox\", went to sea in the British merchant navy and jumped ship in San Francisco. His birth is probably the \"Jacob Goolvitch\" registered in Mile End in early 1905. He settled in New York as Jack Fox, married Sylvia Mann in 1942, served in the US Navy in the Second World War, and died in 1988. In 1960 he went back to London to look for his family and found Harry and Golda through a newspaper advertisement. His daughters include Phyllis and Marcia.","Isidore (Harry), born 22 November 1908.","Golda, the only sister, all 4 ft 10 in of her, born 2 April 1912 according to her burial record. Like Harry and Mark she used Barnett as a surname, and she married Harry Kriss in Willesden, London, in spring 1936. On 22 September 1947 they landed at Fremantle on the Asturias from Southampton with Maurice and Beryl: Harry Kriss, a cabinet maker, and Golda, a housewife. So Golda followed her brother to Western Australia, nine years after he came. The family later moved to Melbourne. Their children were Maurice, Beryl and David. A baby daughter, Jean, born in late 1941, died in Birmingham in early 1942. Golda died on 12 October 1991, aged 79, and is buried at Springvale, Melbourne (section 4, row F, grave 2). Three things tie her to this family: Harry's daughter Carol remembers a Golda Kriss in the family (told to Jay, December 2026), Phyllis's account has a sister Golda with children Maurice and Beryl, and Golda's burial record calls her father Berel, which matches Berush on Harry's plaque.","Mark, probably the Marks Gourovitch born in Whitechapel in 1913 (mother's maiden name Kaplin). He stayed in England as Mark Barnett, married Constance Flatters in 1935 and later had a wife named Rose. He met Jack again in the early 1960s. Jay's family say he was a master carpenter and furniture maker who specialised in antique reproductions, and he enjoyed passing a few off as originals to fool the experts from Christie's. His children: Irene Frith (born 1936), who lived at Birdsedge in Yorkshire and has a daughter, Toni, and Leon Barnett, who lives in Tasmania and organises squash tournaments. Leon once ran a well-known deli in the Blue Mountains, famous for its corned beef.","Alfred, the baby, about six months old when his mother died. He was adopted by a family in the neighbourhood and has never been traced.","Daniel Gourovitz, a real baby registered in Whitechapel within a few entries of Harry in early 1909. Whether he was Harry's twin or another family's child is not settled: see Possible links below."]},
+{t:"Joseph and Betsy's children",s:"sk",p:"Marie and her sisters, orphaned in 1917.",li:["Florrie, born Mile End late 1907; named as Joseph's child on his war record. She went from the orphanage to a farm at Narembeen, Western Australia, owned by the sister of Marie's foster mother. She married an Englishman, had three children and lived in William Street, Perth. It was Florrie who urged Harry and Marie to come out.","Sadie, born Poplar late 1912, mother's maiden name Jacobs","Marie, born 21 June 1915, mother's maiden name Jacobs","Miriam Sackshiver, born Mile End late 1908, was on this list before but is almost certainly Zalic's daughter. Hers is the only Miriam in the birth index, and Marie said she had just two sisters"]},
+{t:"Solomon and Betsy's children",s:"sk",p:"Joseph's brothers and sisters, Marie's aunts and uncles. Seven were at home in the 1891 census.",li:["Fanny, born in Poland about 1870; no later record found","Moses (Morris), born London about 1872","Zalic, also known as Alexander Solomons, born 17 January 1873, a tailor. He went to the Jews' Free School from 2 Whites Row, married Jeanie Freeman in 1899 and lived in Forest Gate in 1911. Died 11 February 1918. His gravestone names his children Edward, Beatrice and Miriam","Pizer, born about 1874, married Susannah Elizabeth Adshead in Whitechapel in 1895. She married again in 1920, so he had probably died by then","Rachael, born about 1878, probably the Ray who married Harry Nardell at Princelet Street Synagogue on 13 September 1903","Marks (Mark), born 15 May 1880, married Rachel Harris in Mile End in 1905, died Hackney 1948. Pauline (1913) and Sadie (1915) were theirs, and probably Dave (1906), Maurice (1908) and Beatrice (1909)","Joseph, born Whitechapel 1881","Barnett, born 15 June 1885, is less certain. The school register gives his parent or guardian as David, and he was not at home with Solomon and Betsy in 1891, when he was five","David, Jane and Annie are named only on Joseph's war record. Jane and Annie were also the names of women who married into the family"]},
+{t:"Other Sackshivers",s:"sk",p:"Cousins who may lead to the mayor.",li:["Blooma P. Sackshiver married Hyman Fox at St George in the East in 1924. This is a different Fox family: Jack Fox, Harry's brother, chose the name himself","Harris Sackshiver (about 1863 to 1923), a tailor, was Solomon's younger brother in Dave Harris's family tree. He and his wife Annie had Sarah, Abraham, David, Aaron, Blooma and Jacob","Marie's cousins married into the Krimholtz, Alexander, Isaacs, Harris, Berack and Fielder families in the 1920s and 1930s. Sadie Berack was Mark's daughter, not Marie's sister Sadie"]}
+];
+document.getElementById("sibs").innerHTML=SIB.map(f=>`<div class="fam"><h3><span class="dot" style="--c:${col(f.s)};margin-right:8px"></span>${esc(f.t)}</h3><p>${esc(f.p)}</p>${f.li.length?`<ul>${f.li.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}</div>`).join("");
+
+const CONF=[
+["Harry's mother's maiden name","Kapelus (hard to read) at her 1903 marriage; Kaplovitz on Isidore's 1908 birth entry. Kaplin on Marks's 1913 birth, and her sister-in-law in 1916 was Sophia Caplin. These look like one name, shortened over time."],
+["Harry's mother's first name","Mary at her marriage and in Harry's 1941 declaration; Miriam on the 1908 birth and 1916 death entries."],
+["Barnett's trade","Musician in 1903, hawker in 1908, fruiterer in 1916. The family remember a stall at Spitalfields Market and an appetiser shop in Hanbury Street."],
+["The family surname","Gurevitch (1903), Gourovitz (1908 and Harry's RAAF papers), Gorovitch (1916), Gourovitch (1939). Family notes add Gurevith and Gulevitch."],
+["Harry's apprenticeship","Three years at St John's Hotel then two or three years at the Regent Palace Hotel, by different forms in the same RAAF file."],
+["Harry's age in the army","He remembered joining at about 18. His sworn statement has him leaving the Royal Sussex Regiment in October 1926 after 12 months, so he joined at 16, and may have given an older age. That also fits three years at St John's Hotel first, from about 14."],
+["When Marie lost her mother","Marie remembered being 18 months old. The death index and the burial on 16 October 1917 make her two years and nearly four months."],
+["Joseph's birth year","Registered in Whitechapel in mid-1881, and aged 9 and 19 in the 1891 and 1901 censuses, which all agree on 1881. The headstone's 34 is a year out: he was 35."],
+["How Joseph died","The army's effects register says natural causes, in France. Earlier versions of these pages said he was killed near Arras, which was an assumption from where his battalion was. The illness is not named. A second listing, Soldiers Died in the Great War, agrees: it says \"Died\", not \"Killed in action\"."],
+["When Joseph died","26 March 1917 on his headstone, the army's effects register and the war graves record. The Soldiers Died in the Great War entry says 26 May 1917, which looks like a slip in the month."],
+["Solomon's birth year","About 1853, from his age in the 1891 and 1901 censuses and at his death. Dave Harris's tree says 1845."],
+["Barnett's Hebrew name","Berush on Harry's plaque; Berel, and David Ber, on Golda's burial record. Berush and Berel are both pet forms of Ber, so these agree. David is probably a misreading of Dov."],
+["Joseph's children","His war record names only Florrie. The birth index shows Sadie (1912) and Marie (1915) with mother's maiden name Jacobs."],
+["Harry's eldest brother","Harry's 1941 declaration says his eldest brother was born in London in 1903. Jack's family give Jack's birth as 5 February 1905 and call him the eldest of five, and the only likely birth entry is from early 1905. Harry was probably remembering 1903 as the year his parents married."],
+["Miriam's age","19 at her marriage in 1903 (born about 1884), but 29 at her death in 1916 (born about 1887). Harry thought she was 23 to 25 when she died."]
+];
+document.querySelector("#conf tbody").innerHTML=CONF.map(r=>`<tr><td class="who">${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join("");
+
+const POSS=[
+["The \"Kaplovitch\" household in Spitalfields in the 1911 census is Harry's family","Doubtful","For: Barnett, born in Russia, and Mary, under Mary's maiden name, with Yonkle, 6 (the Yiddish form of Jacob, and exactly Jack's age), and Iserid, 3 (Harry was 2). Against: the household also has a Golder aged 9, but Harry's sister Golda was not born until 2 April 1912, a year after the census, if her burial record is right. The page itself needs checking."],
+["Golda's birth was registered as Annie M. Gurovitch","Open","Annie M. was registered in Whitechapel in spring 1912, the right place and quarter, and her mother's maiden name was Kaplan. No Golda has been found under the family's surnames. But a baby Martha Gurovitch died in Whitechapel that summer, and she may have been the same child as Annie M."],
+["\"Jacob Goolvitch\", Mile End, early 1905, is Jack","Likely","Jack was born on 5 February 1905, and the family notes list Gulevitch as one of their spellings. No other Goolvitch appears in the index from 1900 to 1939. Phyllis has Jack's birth certificate, so she can confirm it."],
+["Daniel Gourovitz was Harry's twin","Open","For: Daniel and Isidore are two of the ten births on one register page (Whitechapel, early 1909, 1c 226), with the same rare spelling. Against: birth entries for twins normally give the time of birth and Harry's does not, nobody in the family ever mentioned a twin, and another Gourovitz family was living in Whitechapel, with children born in 1900 and 1901. No death for Daniel has been found. His mother's maiden name in the General Register Office index should settle it."],
+["Solomon's second wife was Annie Ardbetsky, who died in 1913","Likely","The 1902 index page offers two brides, Annie Ardbetsky or Golda Brandsteter. An Annie \"Sackesilver\", indexed as Hannah Sackshiver, 46, died in Edmonton in March 1913, which would leave Solomon free to marry again in 1920."],
+["The baby David Adolph, buried in October 1906, was Mark and Rachel's first child","Likely","A Dave Sackshiver was born in Mile End in spring 1906, a year after they married there. No parents are named on the burial record."],
+["David Jacobs, executor of Betsy's will, was her father or brother","Open","Betsy was born Jacobs, and a relative is a natural choice as executor. But Jacobs is a common surname and the register gives no relationship."],
+["Hyman Lewis, her other executor, was connected to the friend who raised Marie","Open","Someone Betsy trusted took Marie in, and she trusted Hyman Lewis with her will. That is only a guess: the foster family's surname has never been found."],
+["Harris Sackshiver was Solomon's brother, and their father was Moses","Likely","Dave Harris, a descendant of Harris, has them as brothers in the family tree they made: sons of Moses, born about 1821. They also share a rare surname, a trade and the same streets, and Solomon named a son Moses. The tree gives no sources, so a marriage certificate naming a father would settle it."],
+["Harris's sons Abraham and Alfred Joseph were the same person","Likely","Dave's tree has Harris's son Alfred Joseph born in 1887, the same year as the Abraham we have. The later family used the surname Harris, probably from his father's first name, just as Harry took Barnett from his."],
+["Solomon's third wife, Fanny Kapel, was related to Harry's mother","Open","Harry's mother married as Kapelus, and the family notes read her father's surname as Kapel. That would link Harry's and Marie's families 14 years before they married, but it is only a similar surname."],
+["The Sackshivers came from Ciechanów, or nearby Mława, north of Warsaw","Open","Dave Harris's tree gives Ciechanów as the birthplace of both Moses and Harris. Mława is only about 30 km away, and a family called Zakrzewer or Zakszewer lived there: Szaja, son of the late Boruch, married in 1860 and was a tailor. The surname fits well, but no record yet ties Solomon to either town."],
+["Moses Sackshiver was Mosiek Zakrzewer of Mława","Likely","Mosiek, 20, born in Mława to a tailoring family, married Szprynca Zalęska there in April 1840. In 1854 the same couple had a son, Boruch, in Żebry-Kordy, near Przasnysz, and Mosiek was 34. So he was born about 1820, and Dave Harris's tree has Moses born about 1821. The name and the area fit too. Against: no birth record for Solomon or Harris has been found, and nothing places this Mosiek in Ciechanów."],
+["If so, Moses's parents were Boruch and Sura Zakrzewer, and Boruch's parents were Berek and Basia","Likely, if the link above is right","Mosiek's 1840 marriage names his parents as Boruch and Sura. A Boruch Zakrzewer, a labourer aged 61 and son of Berek and Basia, died near Przasnysz in 1848. An 1830 birth calls Boruch's wife Chaja Sura, as does Szaja's 1860 marriage, so Szaja was probably Mosiek's brother or half-brother. The records disagree on whether her father was Dawid or Aron."]
+];
+document.querySelector("#poss tbody").innerHTML=POSS.map(r=>`<tr><td class="who">${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("");
+
+const LEADS=[
+"Daniel Gourovitz's mother's maiden name, in the General Register Office's online index (Whitechapel, Mar qtr 1909, 1c 226). Kaplovitz would make him Harry's twin.",
+"Jack's 1905 birth certificate, which Phyllis has: it will confirm the Goolvitch spelling and give the family's address.",
+"The 1911 census page for the \"Kaplovitch\" household (RG14/1454): the ages, and how many children Mary had had.",
+"Solomon's 1902 and 1920 marriage certificates (Mile End 1c 926; St Geo. East 1c 448): both should name his father, which would prove or disprove Moses.",
+"Sackshiver, Zakrzewer or Zakszewer births in Ciechanów, about 1845 to 1863, for Solomon and Harris, in the JRI-Poland index.",
+"The birth entry of Annie M. Gurovitch (Whitechapel, Jun qtr 1912, 1c 426): if she was born on 2 April 1912, she is Golda.",
+"The Hebrew on Barnett's own grave (East Ham, plot K 8 499), which should name his father and test the reading of Eleazer on his 1903 marriage entry.",
+"Harry and Marie's 1934 marriage certificate (Stepney, Jun qtr 1934, 1c 485): it names both fathers, and the witnesses may include Marie's foster parents.",
+"Joseph and Betsy's 1906 marriage certificate (Mile End, Dec qtr 1906, 1c 810), to name Betsy's father and start the Jacobs line.",
+"Betsy Sackshiver's will (died October 1917), through the government's Find a will search, 1917 to 1919. It may say who was to look after the three girls, and who Hyman Lewis and David Jacobs were.",
+"Joseph's service record (WO 363), which survives and may name the illness he died of.",
+"The 1911 census for the Sackshivers at 34 Merchant Street, and the 1921 census for whoever had taken in Marie.",
+"Harry's 1940 name-change file (State Records Office of WA, 3584/40).",
+"Jack Fox's US naturalisation papers, from his navy service, and his 1942 New York marriage record: both should give his birth date and parents.",
+"Alfred's birth, about September 1915, perhaps registered under another spelling; adoptions before 1927 were informal and rarely recorded.",
+"The mayor in Marie's story: any name, date or caption on the photograph, and the East End councils' mayoral lists."
+];
+document.getElementById("leads").innerHTML=LEADS.map(x=>`<li>${esc(x)}</li>`).join("");
+
+const box=document.getElementById("box"),fitb=document.getElementById("fitb"),hint=document.getElementById("hint");
+let mode="fit";
+const centre=()=>{const e=tw.querySelector('[data-id="har"]');if(e){const r=e.getBoundingClientRect(),b=box.getBoundingClientRect();box.scrollLeft+=r.left+r.width/2-(b.left+b.width/2)}};
+const apply=()=>{tw.style.zoom=1;const w=tw.offsetWidth,a=box.clientWidth-4;let z=Math.min(1,a/w);
+if(mode==="fit"&&z>=0.55){tw.style.zoom=z;fitb.textContent=z<1?"Show at full size":"";fitb.hidden=z>=1;hint.textContent="Earliest generation at the top. Tap any name for its original records. Dashed boxes are brothers and sisters."}
+else{tw.style.zoom=1;fitb.hidden=z>=1;fitb.textContent=z>=0.55?"Fit to width":"";if(z<0.55)fitb.hidden=true;hint.textContent="Earliest generation at the top. Scroll sideways to see every branch; tap any name for its original records. Dashed boxes are brothers and sisters.";centre()}};
+fitb.addEventListener("click",()=>{mode=mode==="fit"?"full":"fit";apply()});
+let lw=0;const ro=new ResizeObserver(()=>{if(box.clientWidth!==lw){lw=box.clientWidth;apply()}});ro.observe(box);
+
+const dr=document.getElementById("dr"),drb=document.getElementById("drb"),lb=document.getElementById("lb");
+const hbox=b=>b?`<div class="hb" style="left:${b[0]}%;top:${b[1]}%;width:${b[2]-b[0]}%;height:${b[3]-b[1]}%"></div>`:"";
+const recBox=(r,i,id)=>i===0?((r.hb&&r.hb[id])||r.b):r.b2;
+const openP=id=>{const p=P[id];if(!p)return;document.getElementById("drt").textContent=p.n;document.getElementById("drd").textContent=p.d;
+ const list=PR[id]||[];
+ drb.innerHTML=`<p class="lf">${esc(p.life)}</p><p class="sr">${esc(STN[p.st])}. ${esc(p.src)}</p>`+(list.length?list.map(([k,rel])=>{const r=R[k];return `<section class="rc" style="--c:${col(p.s)}"><h3>${esc(r.t)}, ${esc(r.y)}</h3><span class="rel">${esc(rel)}</span>${r.note?`<p class="nt">${esc(r.note)}</p>`:""}${r.img.map((src,i)=>{const b=recBox(r,i,id);return `<div class="fig" role="button" tabindex="0" data-src="${src}" data-b="${b?b.join(","):""}" aria-label="Zoom into ${esc(r.t)}"><img src="${src}" alt="${esc(r.t)}" loading="lazy">${hbox(b)}<span class="zm">Tap to zoom</span></div>`}).join("")}<table class="tr"><caption>What it says</caption>${r.tr.map(([a,b])=>`<tr><th scope="row">${esc(a)}</th><td>${esc(b)}</td></tr>`).join("")}</table><p class="mt">Original in ${esc(r.lang)}. ${r.img.some((_,i)=>recBox(r,i,id))?"The yellow box marks the part about this person. ":""}Source: ${esc(r.src)}.</p></section>`}).join(""):`<div class="none">No record for ${esc(p.n.split(" ")[0])} yet. The facts above come from the source named; a record will be added when one is found.</div>`);
+ drb.scrollTop=0;dr.scrollTop=0;if(!dr.open)dr.showModal();};
+document.getElementById("drx").onclick=()=>dr.close();
+dr.addEventListener("click",e=>{if(e.target===dr)dr.close()});
+let zoomed=true,curB=null;
+const lbimg=document.getElementById("lbimg"),lbhb=document.getElementById("lbhb"),lbw=document.getElementById("lbw"),lbz=document.getElementById("lbz");
+const fitLB=()=>{const W=lbw.clientWidth,H=lbw.clientHeight,nw=lbimg.naturalWidth,nh=lbimg.naturalHeight;if(!nw)return;
+ const fit=Math.min(W/nw,H/nh);const sc=zoomed?Math.max(fit,Math.min(1.4,Math.max(W/nw,1))):fit;lbimg.style.width=nw*sc+"px";
+ lbz.textContent=zoomed?"Zoom out":"Zoom in";
+ if(curB){Object.assign(lbhb.style,{display:"block",left:curB[0]+"%",top:curB[1]+"%",width:(curB[2]-curB[0])+"%",height:(curB[3]-curB[1])+"%"});
+  requestAnimationFrame(()=>{const iw=nw*sc,ih=nh*sc;lbw.scrollLeft=Math.max(0,(curB[0]+curB[2])/200*iw-W/2);lbw.scrollTop=Math.max(0,(curB[1]+curB[3])/200*ih-H/2)})}
+ else lbhb.style.display="none";};
+const openLB=f=>{curB=f.dataset.b?f.dataset.b.split(",").map(Number):null;zoomed=true;lbimg.onload=fitLB;lbimg.alt=f.querySelector("img").alt;lbimg.src=f.dataset.src;lb.showModal();if(lbimg.complete)fitLB();};
+drb.addEventListener("click",e=>{const f=e.target.closest(".fig");if(f)openLB(f)});
+drb.addEventListener("keydown",e=>{const f=e.target.closest(".fig");if(f&&(e.key==="Enter"||e.key===" ")){e.preventDefault();openLB(f)}});
+lbz.onclick=()=>{zoomed=!zoomed;fitLB()};
+document.getElementById("lbc").onclick=()=>lb.close();
+addEventListener("resize",()=>{if(lb.open)fitLB()});
+tw.addEventListener("click",e=>{const b=e.target.closest(".p");if(b)openP(b.dataset.id)});
+document.querySelector("#reg tbody").addEventListener("click",e=>{const r=e.target.closest("tr[id^=r-]");if(r)openP(r.id.slice(2))});
+}
+</script>
+</body>
+</html>

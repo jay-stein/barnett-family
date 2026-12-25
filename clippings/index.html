@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barnett Family Clippings and Documents</title>
+<meta name="claude:search" content="A chronological family scrapbook of certificates, army papers, newspaper clippings and a passenger list from 1903 to 1957, following a Jewish family from Whitechapel and Mile End in London's East End to North Perth, Western Australia. Each card shows the date, source, people, a transcript or quote, a line of context and a link to the free source where there is one. Looks like a dark green photo-album page with newsprint clippings held by paper corners, filterable by family branch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Same album design as Finkelstein Family Clippings: green board pages, newsprint cards with red paper corners. */
+:root{color-scheme:light dark;
+--board:light-dark(#21372f,#0f1c17);--board2:light-dark(#2a4439,#16261f);
+--paper:light-dark(#f6f2e7,#e9e3d3);--ink:#1d1d1b;--muted:#5d5a52;
+--chalk:light-dark(#eef0e6,#dfe5dc);--chalk2:light-dark(#b9c8bf,#9fb1a6);
+--red:#c8412d;--lon:#d9a441;--fr:#c79bd8;--per:#7fb3d5;--sea:#8fbf6f;--ny:#d98a8a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--board);color:var(--chalk);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip;
+background-image:radial-gradient(circle at 20% 0%,var(--board2),transparent 60%)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font:700 clamp(32px,5vw,52px)/1.05 "Old Standard TT",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+.lede{max-width:68ch;color:var(--chalk2);margin:0 0 24px;font-size:17px}
+.nav{margin:0 0 14px;font-size:15px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.nav a,.foot a{color:var(--chalk)}
+.tl{position:relative;margin-top:28px;padding:26px 0 8px}
+.tl .axis{position:absolute;left:0;right:0;top:44px;height:2px;background:var(--chalk2);opacity:.5}
+.tl .dots{position:relative;height:40px}
+.tl .d{position:absolute;top:10px;width:14px;height:14px;margin-left:-7px;border-radius:50%;border:2px solid var(--board);cursor:pointer;padding:0}
+.tl .d:focus-visible{outline:2px solid var(--chalk);outline-offset:2px}
+.tl .yrs{display:flex;justify-content:space-between;font-size:13px;color:var(--chalk2);margin-top:6px}
+.keys{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--chalk2);margin-top:12px}
+.keys i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--board) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid #ffffff1a}
+.bar .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px max(5vw,16px)}
+.chip{flex:none;font:600 15px "Source Sans 3",sans-serif;color:var(--chalk);background:transparent;border:1px solid var(--chalk2);border-radius:22px;padding:0 16px;min-height:44px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.chip:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.era{margin:40px 0 16px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.era h2{font:700 clamp(24px,3vw,32px)/1.1 "Old Standard TT",Georgia,serif;margin:0}
+.era p{margin:0;color:var(--chalk2)}
+.grid{columns:2 420px;column-gap:28px}
+.card{break-inside:avoid;margin:0 0 28px;background:var(--paper);color:var(--ink);padding:22px 22px 18px;position:relative;box-shadow:0 10px 24px #0006;border-radius:2px}
+.card:nth-child(3n+1){transform:rotate(-.4deg)}.card:nth-child(3n+2){transform:rotate(.35deg)}
+.card::before,.card::after{content:"";position:absolute;width:26px;height:26px;background:var(--red);opacity:.9}
+.card::before{top:-5px;left:-5px;clip-path:polygon(0 0,100% 0,0 100%)}
+.card::after{bottom:-5px;right:-5px;clip-path:polygon(100% 0,100% 100%,0 100%)}
+.card.hit{outline:3px solid var(--red);outline-offset:4px}
+.meta{font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:2px 10px}
+.meta b{color:var(--ink)}
+.card h3{font:700 22px/1.15 "Old Standard TT",Georgia,serif;margin:8px 0 6px;text-wrap:balance}
+.who{font-size:14px;margin:0 0 10px}
+.who span{display:inline-block;border:1px solid #0003;border-radius:12px;padding:0 8px;margin:2px 4px 2px 0}
+.card img{display:block;width:100%;height:auto;border:1px solid #0002;margin:10px 0;filter:sepia(.12)}
+blockquote{margin:10px 0;padding:0 0 0 14px;border-left:3px solid var(--red);font:400 17px/1.5 "Old Standard TT",Georgia,serif}
+.ctx{margin:10px 0 8px;font-size:15.5px}
+.src{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:14px;border-top:1px dashed #0003;padding-top:10px}
+.src a{color:#8d2a1b;font-weight:600}
+.tag{font-size:13px;font-weight:700;border-radius:3px;padding:1px 7px}
+.free{background:#dde9d4;color:#2c4a1d}.idx{background:#f3dcc2;color:#6b3a08}.own{background:#d9e4ee;color:#1f3c57}
+.foot{color:var(--chalk2);max-width:75ch;font-size:15px}
+.foot h2{font:700 24px "Old Standard TT",serif;color:var(--chalk)}
+.empty{color:var(--chalk2)}
+@media(max-width:600px){.card{padding:18px 16px 14px}.card:nth-child(n){transform:none}}
+@media(prefers-reduced-motion:no-preference){.card{transition:outline-color .3s}}
+</style>
+<style>.sitebar{background:#142842;color:#fff;font:600 15px/1.3 "Source Sans 3",system-ui,sans-serif;padding:0 max(5vw,14px);display:flex;gap:14px;align-items:center;min-height:44px}.sitebar a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.sitebar a:hover{text-decoration:underline}.sitebar span{opacity:.7;font-weight:400;margin-left:auto}</style><link rel="stylesheet" href="../theme.css"></head>
+<body><div class="sitebar"><a href="../home/index.html">&larr; Barnett family history</a><span>From the East End to Perth</span></div>
+<header class="band"><div class="wrap">
+<p class="nav"><a href="../tree/index.html">Family tree</a><a href="../east-end/index.html">Harry and Marie's East End</a><a href="../joseph/index.html">Joseph Sackshiver memorial</a></p>
+<h1>The Barnetts in the records, 1903–1957</h1>
+<p class="lede">Every document and press clipping found so far, pasted in date order. It opens with Harry's parents marrying at the East London Synagogue in 1903 and his birth in Old Montague Street. Then come his mother's death from TB, Marie's father's death in France and her mother's in the same year, and the couple's Stepney wedding. In Perth there are Harry's hotel reference, his name change and short RAAF service, his teashop days in the papers, and finally the whole family together on the Strathaden in 1957.</p>
+<div class="tl" aria-label="Timeline of records"><div class="axis"></div><div class="dots" id="dots"></div>
+<div class="yrs"><span>1903</span><span>1917</span><span>1930</span><span>1944</span><span>1957</span></div></div>
+<div class="keys"><span><i style="background:var(--lon)"></i>London</span><span><i style="background:var(--fr)"></i>France</span><span><i style="background:var(--per)"></i>Perth</span><span><i style="background:var(--sea)"></i>At sea</span><span><i style="background:var(--ny)"></i>New York</span></div>
+</div></header>
+<nav class="bar" aria-label="Filter by family branch"><div class="wrap" id="chips"></div></nav>
+<main class="band" style="padding-top:8px"><div class="wrap" id="book"></div>
+<p class="empty" id="empty" hidden>No records for this branch.</p>
+<section class="foot">
+<h2>Notes on the sources</h2>
+<p><b>Family copies</b> are the certificates, Harry's RAAF file (National Archives of Australia, A9301, 38011) and the passenger list from the family's own papers. The highlighted, fully transcribed versions are on the <a href="../tree/index.html">family tree</a>: tap a name there.</p>
+<p><b>Trove</b> (National Library of Australia) shows every Australian page in full for free. Transcripts here come from Trove's text, lightly cleaned of scanning errors. Perth's daily papers are only online up to 1954–55, so the 1957 arrival does not appear in the press there.</p>
+<p><b>FreeBMD</b> index entries give only the name, quarter, district and reference. A full certificate can be ordered from the General Register Office with those references.</p>
+<p>Searched and not found: Gourovitz and Sackshiver in any Australian paper; a press notice of Harry's 1940 change of name. Other Harold Barnetts in Perth (one at Double View, one in Barrack Street) are different men and are left out. Compiled 19 December 2026, with four records added on 22 December 2026.</p>
+</section>
+</main>
+<script>
+{
+const T='https://trove.nla.gov.au/newspaper/article/';
+const FB='https://www.freebmd.org.uk/cgi/search.pl';
+const BR=[['all','Everyone'],['gv','Gourovitz (Harry\u2019s parents)'],['sk','Sackshivers (Marie\u2019s parents)'],['hm','Harry and Marie']];
+const E=[
+{era:'Whitechapel, Mile End and Arras',from:1903,to:1917,blurb:'Harry\u2019s parents marry, Harry is born, and by the end of 1917 both he and Marie have lost their mothers, and Marie her father too.'},
+{era:'Between the wars',from:1918,to:1938,blurb:'Harry trains in London hotels, marries Marie in Stepney in 1934 and lands at Fremantle on the Orama in November 1938.'},
+{era:'North Perth',from:1939,to:1956,blurb:'A new name, a hotel job, a short time in the air force, and a teashop.'},
+{era:'The family together',from:1957,to:1957,blurb:'Harold, Marie and their daughters Sandra and Carol arrive at Fremantle.'}];
+const C=[
+{y:1903.1,date:'Sunday 8 February 1903',paper:'Marriage certificate, Mile End Old Town, no. 414',b:'gv',p:'lon',who:['Barnett Gurevitch, 24','Mary Kapelus, 19'],h:'Married at the East London Synagogue',img:'img/1903-barnett-mary-marriage.jpg',q:'Barnett Gurevitch, 24, bachelor, musician, of 13 Fieldgate Street \u2026 Mary Kapelus, 19, spinster, same address.',ctx:'Harry\u2019s parents. The fathers are given as Eleazer Gurevitch, dealer, and Aaron Kapelus, shoemaker. Both bride and groom signed with their mark. The minister was the Rev. Joseph F. Stern of the East London Synagogue, Stepney Green.',links:[['More about the synagogue','../east-end/']],tag:'own'},
+{y:1906.85,date:'October to December 1906',paper:'FreeBMD marriage index, Mile End, 1c 810',b:'sk',p:'lon',who:['Joseph Sackshiver','Betsy Jacobs'],h:'Joseph marries Betsy',q:null,sum:'Joseph Sackshiver and Betsy Jacobs are listed on the same page of the marriage index.',ctx:'Marie\u2019s parents. The Jewish soldiers\u2019 record gives his wife as Betty Jacobs, married in London in 1906.',links:[['FreeBMD (free index)',FB]],tag:'idx'},
+{y:1909.0,date:'Born 22 November 1908, registered 4 January 1909',paper:'Birth certificate, Mile End New Town',b:'gv',p:'lon',who:['Isidore (Harry)','Barnett Gourovitz','Miriam, formerly Kaplovitz'],h:'Isidore is born in Old Montague Street',img:'img/1908-isidore-birth.jpg',q:'Isidore, boy \u2026 Barnett Gourovitz, hawker \u2026 Miriam Gourovitz, formerly Kaplovitz.',ctx:'Harry was born at 21 Old Montague Street, Whitechapel. His mother registered the birth with her mark. A Daniel Gourovitz appears on the same page of the birth index, possibly a twin.',links:[['FreeBMD (free index)',FB]],tag:'own'},
+{y:1911.25,date:'2 April 1911',paper:'1911 census, as summarised by Jews in the First World War',b:'sk',p:'lon',who:['Joseph Sackshiver','Betsy'],h:'34 Merchant Street',q:null,sum:'Joseph and Betsy Sackshiver are living at 34 Merchant Street, Bow.',ctx:'Their daughter Sadie was born in Poplar the next year, and Marie in 1915.',links:[['jewsfww.uk record','https://www.jewsfww.uk/joseph-sackshiver-2344.php']],tag:'free'},
+{y:1915.6,date:'July to September 1915',paper:'FreeBMD birth index, Poplar, 1c 752',b:'sk',p:'lon',who:['Marie Sackshiver'],h:'Marie is born',q:null,sum:'Marie Sackshiver, mother\u2019s maiden name Jacobs.',ctx:'Marie was born in Poplar in the middle of the First World War.',links:[['FreeBMD (free index)',FB]],tag:'idx'},
+{y:1916.2,date:'Saturday 11 March 1916',paper:'Death certificate, Whitechapel',b:'gv',p:'lon',who:['Miriam Gourovitch, 29'],h:'Miriam dies of TB',img:'img/1916-miriam-death.jpg',q:'Miriam Gourovitch, female, 29 \u2026 of F11 Hanbury Street, Spitalfields, wife of Barnett Gorovitch a fruiterer \u2026 pulmonary tuberculosis.',ctx:'Harry\u2019s mother died in the Whitechapel Infirmary when he was seven. The second, clearer copy of this certificate gives Barnett as a FRUITERER, which fits the family story of his fruit and sweet stall at Spitalfields Market. Her sister-in-law Sophia Caplin of London Road, Hackney, registered the death. The family remembers that Miriam was an identical twin.',links:[],tag:'own'},
+{y:1916.51,date:'Thursday 6 July 1916',paper:'Army enrolment paper, Military Service Act 1916 (WO 363, fire-damaged)',b:'sk',p:'lon',who:['Joseph Sackshiver, 34'],h:'Called up: "Tailor\u2019s machinist, married"',img:'img/1916-joseph-enrolment.jpg',q:'Joseph Sackshiver \u2026 34 Merchant Street, Bow, E. \u2026 British subject: yes \u2026 34 years \u2026 Tailor\u2019s machinist \u2026 married: yes \u2026 Class A.',ctx:'Marie\u2019s father was conscripted, not a volunteer: the form is headed "For men deemed to be enlisted" under the 1916 Act. He signed it himself and was posted to the 5th (reserve) Battalion, Rifle Brigade, then sent to the 9th in France. The scorched edges are from the 1940 Blitz fire that destroyed most First World War service records.',links:[['Joseph\u2019s memorial page','../joseph/'],['jewsfww.uk record','https://www.jewsfww.uk/joseph-sackshiver.php']],tag:'free'},
+{y:1917.23,date:'Monday 26 March 1917',paper:'Headstone, Faubourg d\u2019Amiens Cemetery, Arras, II.L.8',b:'sk',p:'fr',who:['Rifleman Joseph Sackshiver, 34'],h:'Joseph dies in France',img:'img/1917-joseph-headstone.jpg',q:'S/24051 Rifleman J. Sackshiver, The Rifle Brigade, 26th March 1917, age 34.',ctx:'Marie\u2019s father served with the 9th Battalion, Rifle Brigade. The army\u2019s effects register says he died of natural causes, so not in battle (see the 1919 card). Soldiers Died in the Great War agrees, listing him as \u201cDied\u201d and not \u201cKilled in action\u201d. He was in fact 35. Marie was 21 months old.',links:[['Joseph\u2019s memorial page','../joseph/'],['jewsfww.uk record','https://www.jewsfww.uk/joseph-sackshiver.php']],tag:'own'},
+{y:1917.85,date:'October to December 1917',paper:'FreeBMD death index, Poplar, 1c 465',b:'sk',p:'lon',who:['Betsy Sackshiver, 38'],h:'Betsy dies the same year',q:null,sum:'Betsy Sackshiver, aged 38.',ctx:'Marie\u2019s mother. The army paid Joseph\u2019s money to the executors of his widow\u2019s will, which confirms she had died too. Marie lost both parents in 1917, at the age of two.',links:[['FreeBMD (free index)',FB]],tag:'idx'},
+{y:1919.78,date:'June 1918 and October 1919',paper:'War Office, Register of Soldiers\u2019 Effects, record 445615',b:'sk',p:'lon',who:['Joseph Sackshiver','Hyman Lewis, executor','David Jacobs, executor'],h:'Joseph\u2019s last pay, and Betsy\u2019s will',img:'img/1917-joseph-soldiers-effects.jpg',q:'Sackshiver, Joseph, 9th Bn Rifle Bde, Pte, S.24051. 26.3.17, Natural Causes, France \u2026 Executors of Wid\u2019s Will: Hyman Lewis, David Jacobs.',ctx:'This is the record that says how Joseph died: of illness, not in battle. The illness isn\u2019t named. His pay of \u00a32 17s 6d and a war gratuity of \u00a33 went to the executors of his widow\u2019s will. Betsy was born Jacobs, so David may be a relative, but that isn\u2019t proven. The line is shown here in two halves.',links:[['Joseph\u2019s memorial page','../joseph/']],tag:'own'},
+{y:1920.33,date:'Stamped Saturday 1 May 1920',paper:'Victory Medal and British War Medal roll, Rifle Brigade, p. B.3030',b:'sk',p:'lon',who:['Joseph Sackshiver'],h:'Two medals for Joseph',img:'img/1920-joseph-medal-roll.jpg',q:'S/24051, Pte., Sackshiver, Joseph, 9th Bn Rif Brig.',ctx:'The roll was drawn up at the Rifles Record Office in Winchester, three years after he died.',links:[],tag:'own'},
+{y:1934.4,date:'April to June 1934',paper:'National marriage index, Stepney, 1c 485',b:'hm',p:'lon',who:['Isidore Gourovitz','Marie Sackshiver'],h:'Harry marries Marie',img:'img/1934-marriage-index.jpg',q:null,sum:'Gourovitz, Isidore; spouse Sackshwir; Stepney, 1c 485.',ctx:'The clerk mistyped Sackshiver. Harry was 25 and Marie 18. Harry later listed head steward at the Hotel Tudor, Lancaster Gate, as his last London job.',links:[['FreeBMD (free index)',FB]],tag:'idx'},
+{y:1938.8,date:'Autumn 1938',paper:'Orient Line list of British passengers embarked at London for Australia',b:'hm',p:'lon',who:['Mr I. Gourovitz (Harry), 29','Mrs M. Gourovitz (Marie), 23'],h:'Leaving 7 Bancroft Road',img:'img/1938-london-departure.jpg',q:null,sum:'Ticket 1059: Gourovitz, Mr I., pastrycook, 29, and Mrs M., housewife, 23. Last address 7 Bancroft Rd., Cambridge Rd., E. Bound for Fremantle.',ctx:'Their last home in London, off Mile End Road. The part of the page we have doesn\u2019t name the ship or the date, but it matches their arrival on the Orama in the next card.',links:[],tag:'own'},
+{y:1938.89,date:'Tuesday 22 November 1938',paper:'Incoming passenger list, ss Orama, London to Fremantle (NAA: K269, 22 NOV 1938 ORAMA)',b:'hm',p:'sea',who:['Mr I. Gourovitz (Harry), 29','Mrs M. Gourovitz (Marie), 23'],h:'Landing at Fremantle on the Orama',img:'img/1938-orama-passengers.jpg',q:null,sum:'Lines 37 and 38: Mr I. Gourovitz, pastrycook, male, 29, married, last permanent residence England, British, race English, intending to live in Australia; and Mrs M. Gourovitz, home duties, female, 23, married, England. Both embarked in London.',ctx:'They landed on Harry\u2019s 30th birthday. He gave his trade as pastrycook, years before the Kentucky Cake Shop. They were still Gourovitz then: the change to Barnett came in 1940.',links:[['National Archives of Australia, item 12077946','https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/DetailsReports/ItemDetail.aspx?Barcode=12077946']],tag:'free'},
+{y:1939.1,date:'January to March 1939',paper:'FreeBMD death index, Poplar, 1c 467',b:'gv',p:'lon',who:['Barnett Gourovitch, 62'],h:'Harry\u2019s father dies in London',q:null,sum:'Barnett Gourovitch, aged 62.',ctx:'Harry had left for Australia only a few months earlier. In 1941 he wrote that his father "died in England in 1939, was a native of Russia" and was never naturalised.',links:[['FreeBMD (free index)',FB]],tag:'idx'},
+{y:1940.22,date:'Wednesday 20 March 1940',paper:'Reference, Hotel Australia, Murray Street, Perth (in Harry\u2019s RAAF file)',b:'hm',p:'per',who:['Harry Barnett'],h:'Honest and sober in his habits',img:'img/1940-hotel-australia-reference.jpg',q:'Mr Harry Barnett was in my employ in the capacity of steward for eleven months. He carried out his duties satisfactorily and is honest and sober in his habits.',ctx:'Signed by F. P. Guilfoyle, the proprietor. Already "Harry Barnett" five months before the name change was made official.',links:[],tag:'own'},
+{y:1940.49,date:'Thursday 27 June 1940',paper:'RAAF application to enlist (NAA A9301, 38011)',b:'hm',p:'per',who:['Harold Barnett'],h:'Licence no. 1002',img:'img/1940-harold-enlistment-application.jpg',q:'Licence no. 1002 to change name from Isidore Gourovitz to Harold Barnett dated 16/8/40 sighted.',ctx:'The margin note was added after the licence came through. The form lists his career: apprenticed at St John\u2019s Hotel and the Regent Palace, then head steward at the Hotel Tudor, Lancaster Gate. Address 37 Hutt Street, Mount Lawley, later 39 Elizabeth Street, North Perth.',links:[],tag:'own'},
+{y:1941.09,date:'Monday 3 February 1941',paper:'Statutory declaration (NAA A9301, 38011)',b:'hm',p:'per',who:['Harold Barnett'],h:'"The son of Barnett and Mary Gourovitz"',img:'img/1941-harold-statutory-declaration.jpg',q:'My eldest brother having been born in London in 1903.',ctx:'It sets out that he was born in London, although his parents were Russian. It says he had been in WA for two years and three months, served 12 months in the Royal Sussex Regiment, and changed his name on 16 August 1940 under the Change of Names Regulation Act 1923.',links:[],tag:'own'},
+{y:1941.3,date:'26 February to 7 May 1941',paper:'RAAF service record (NAA A9301, 38011)',b:'hm',p:'per',who:['Harold Barnett, 38011','Marie Barnett'],h:'Ten weeks as an air force cook',img:'img/1941-harold-service-record.jpg',q:'Next of kin: Marie Barnett, wife, 39 Elizabeth St, North Perth.',ctx:'Enlisted aged 32 as a cook and discharged as medically unfit. Religion: Jewish.',links:[],tag:'own'},
+{y:1944.09,date:'Thursday 3 February 1944',paper:'Wagin Argus (Dumbleyung News), p. 3',b:'hm',p:'per',who:['The Kentucky Cake Shop'],h:'A wedding cake iced as a destroyer',q:'The cake made by the bride\u2019s mother, was iced and decorated to represent a Destroyer, by the Proprietor of the Kentucky Cake Shop in Piccadilly Arcade, and was a work of art.',ctx:'A wartime wedding at St Mary\u2019s, Perth, in January 1944, with a navy bridegroom. The Kentucky, also called the Kentucky Tea Rooms, was in the Piccadilly Arcade between Hay and Murray Streets. Its job ads in the West Australian (1943 to 1947) ask for cake cooks, pie makers, counter hands and cleaners. The paper doesn\u2019t name the proprietor, and the shop was already trading in August 1938, before Harry arrived, so it isn\u2019t yet known when he took it over.',links:[['Trove 257838511',T+'257838511'],['Job ad 1947, 46279882',T+'46279882'],['1938 notice 42105641',T+'42105641']],tag:'free'},
+{y:1942.22,date:'Sunday 22 March 1942',paper:'Marriage certificate (ketubah), New York',b:'gv',p:'ny',who:['Jack Fox (Jacob Gourovitz)','Sylvia Mann'],h:'Harry’s eldest brother marries in Brooklyn',img:'img/1942-jack-fox-ketubah.jpg',q:'On the 1st day of the week, the 4 day of the month Nisan in the year 5702, corresponding to the 22 day of March 1942, the holy Covenant of Marriage was entered into at 1085 Willmohr St. between the Bridegroom JACK FOX and his Bride SYLVIA MANN.',ctx:'Harry’s eldest brother. Born Jacob in the East End in 1905, he went to sea, left his ship in San Francisco and settled in New York as Jack Fox, the name he had boxed under. Witnesses: William Willinsky and David Stein. In 1960 he came back to London to look for the family and found Harry and Golda through a newspaper advertisement.',links:[],tag:'own'},
+{y:1946.71,date:'Monday 16 September 1946',paper:'The Daily News (Perth), p. 1',b:'hm',p:'per',who:['Harold Barnett'],h:'\u00a3600 North Perth theft',img:'img/1946-north-perth-theft.jpg',q:'The owner is teashop proprietor Harold Barnett, of Elizabeth Street, North Perth.',ctx:'A tin holding \u00a3500 in notes and \u00a3100 in war savings certificates was taken from a wardrobe while he was out on Saturday night. The West Australian and the Kalgoorlie Miner ran the story the next day. The teashop was the Kentucky in the Piccadilly Arcade (see the next card).',links:[['Trove 78269791',T+'78269791'],['West Australian 46169946',T+'46169946'],['Kalgoorlie Miner 95555881',T+'95555881']],tag:'free'},
+{y:1946.8,date:'Saturday 19 October 1946',paper:'The Daily News (Perth), p. 6, advertisement for J. Lucas Ltd',b:'hm',p:'per',who:['Harry Barnett','Kentucky Tea Rooms'],h:'Mr. Barnett of Kentucky Tea Rooms',q:'Mr. Barnett of Kentucky Tea Rooms, Piccadilly Arcade is also another up to the minute business man who has changed over entirely to chrome furniture from J. Lucas Ltd.',ctx:'The proof that the Kentucky was Harry\u2019s: a furniture maker\u2019s advert names him as the owner, refitting the tea rooms in shiny chrome a month after the burglary. The same advert ran again on p. 27.',links:[['Trove 78258702',T+'78258702'],['p. 27, 78258588',T+'78258588']],tag:'free'},
+{y:1949.62,date:'Tuesday 16 August 1949',paper:'The West Australian, p. 17',b:'hm',p:'per',who:['Harold Barnett'],h:'Watches stolen from house',q:'A house in Elizabeth-street, North Perth, occupied by Harold Barnett, was ransacked on Saturday night and two watches valued at \u00a340, four 5/ pieces and some cigarettes were stolen.',ctx:'Unlucky twice. The family were still at Elizabeth Street, the address they gave again in 1957.',links:[['Trove 47742795',T+'47742795']],tag:'free'},
+{y:1957.26,date:'Friday 5 April 1957',paper:'Passenger list, ss Strathaden, London to Fremantle',b:'hm',p:'sea',who:['Harold','Marie','Sandra Barbara','Carol Ann'],h:'Home on the Strathaden',img:'img/1957-strathaden-passengers.jpg',q:null,sum:'Passengers 313 to 316: Harold, Marie, Sandra Barbara and Carol Ann, all for 39 Elizabeth Street, North Perth.',ctx:'Tourist class from Tilbury to Fremantle. The typed lines slope, so the Melbourne address level with Carol\u2019s name belongs to the next passenger.',links:[],tag:'own'}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const TAG={free:['free','Free full page'],idx:['idx','Free index entry'],own:['own','Family copy']};
+C.forEach((c,i)=>c.id='c'+i);
+const card=c=>`<article class="card" id="${c.id}" data-b="${c.b}"><div class="meta"><b>${esc(c.date)}</b><span>${esc(c.paper)}</span></div><h3>${esc(c.h)}</h3><p class="who">${c.who.map(w=>`<span>${esc(w)}</span>`).join('')}</p>${c.img?`<img src="${c.img}" alt="Record: ${esc(c.h)}" loading="lazy">`:''}${c.q?`<blockquote>\u201c${esc(c.q)}\u201d</blockquote>`:`<p class="ctx"><i>${esc(c.sum)}</i></p>`}<p class="ctx">${esc(c.ctx)}</p><div class="src"><span class="tag ${TAG[c.tag][0]}">${TAG[c.tag][1]}</span>${c.links.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${esc(l[0])}</a>`).join('')}</div></article>`;
+const book=document.getElementById('book'),dots=document.getElementById('dots'),chips=document.getElementById('chips'),empty=document.getElementById('empty');
+const Y0=1903,SPAN=54;
+let cur='all';
+function render(){
+ const vis=C.filter(c=>cur==='all'||c.b===cur);
+ book.innerHTML=E.map(e=>{const cs=vis.filter(c=>c.y>=e.from&&c.y<e.to+1);if(!cs.length)return'';return`<section><div class="era"><h2>${esc(e.era)}, ${e.from===e.to?e.from:e.from+'\u2013'+e.to}</h2><p>${esc(e.blurb)}</p></div><div class="grid">${cs.map(card).join('')}</div></section>`}).join('');
+ dots.innerHTML=vis.map(c=>`<button class="d" style="left:${Math.min(100,(c.y-Y0)/SPAN*100).toFixed(2)}%;background:var(--${c.p})" data-t="${c.id}" title="${esc(c.date+': '+c.h)}" aria-label="${esc(c.date+': '+c.h)}"></button>`).join('');
+ empty.hidden=vis.length>0;
+ chips.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.b===cur));
+}
+chips.innerHTML=BR.map(([k,l])=>`<button class="chip" data-b="${k}">${esc(l)}</button>`).join('');
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=b.dataset.b;try{localStorage.setItem('bn-branch',cur)}catch(_){}render()});
+dots.addEventListener('click',e=>{const d=e.target.closest('.d');if(!d)return;const el=document.getElementById(d.dataset.t);if(!el)return;el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});el.classList.add('hit');setTimeout(()=>el.classList.remove('hit'),1800)});
+try{const s=localStorage.getItem('bn-branch');if(s&&BR.some(b=>b[0]===s))cur=s}catch(_){}
+render();
+}
+</script>
+</body>
+</html>

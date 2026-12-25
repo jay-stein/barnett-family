@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap");
+/* Old-school British look: paper, ink, bottle green, burgundy and gold */
+:root{color-scheme:light;--bg:#f4ecd8;--card:#faf4e4;--ink:#2b2218;--mut:#6a5c47;--line:#cdbd98;--deep:#1b2a45;--gold:#b08d3c;--burg:#7a2232}
+body{background:var(--bg);background-image:radial-gradient(rgba(120,90,40,.05) 1px,transparent 1.4px);background-size:7px 7px}
+h1,h2,h3,.q,.kick{font-family:"Playfair Display","Source Serif 4",Georgia,serif}
+h1{font-weight:700;letter-spacing:0}
+a{color:var(--burg)}
+.sitebar{background:#2a1218!important;border-bottom:3px double var(--gold)}
+.hero,.band,.end{border-bottom:4px double var(--gold)}
+.hero img{filter:sepia(.6) grayscale(.25) brightness(.82)!important}
+figure img,.gal figure img,.ph img{filter:sepia(.28)!important}
+section{border-top:3px double var(--line)}
+section h2::after,.band h2::after{content:"\2766";display:block;color:var(--gold);font-size:.55em;line-height:1.2;margin-top:6px;letter-spacing:.2em}
+.prose>h2+p::first-letter{font-family:"Playfair Display",Georgia,serif;float:left;font-size:3.1em;line-height:.85;padding:4px 8px 0 0;color:var(--burg)}
+.who,.kick,.nav a{letter-spacing:.04em}
+.card,.tl li,.gal figure,.feat,.note,.txtcard,.cards a{border-radius:3px!important}
+.tea{border:1px solid var(--gold);outline:1px solid var(--line);outline-offset:4px;background:var(--card);padding:22px 24px;margin:8px 0;max-width:62ch}
+.tea h3{margin-top:0}
+.tea p:last-child{margin-bottom:0}
+footer{border-top:3px double var(--line)}

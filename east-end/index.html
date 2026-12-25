@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harry and Marie's East End</title>
+<meta name="claude:search" content="A visual history of the Jewish East End of London around 1900 to 1938, told through the streets where one family lived: Fieldgate Street, Old Montague Street, Hanbury Street and Spitalfields, Bow and Poplar. Covers the synagogues and their rabbis, Petticoat Lane and Spitalfields markets, poverty and charity, with old photographs, Charles Booth's poverty map and the family's own addresses. Also known as Whitechapel local history or immigrant neighbourhood background.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171b);--card:light-dark(#ffffff,#1d2026);--ink:light-dark(#1b1c20,#ebe8e2);--mut:light-dark(#5d5f66,#a4a6ad);--line:light-dark(#c9cbd1,#3b3f47);--gv:light-dark(#1d4f91,#86b4ee);--kp:light-dark(#a8441f,#ef9a74);--sk:light-dark(#11726a,#6fd0c4);--jc:light-dark(#76449a,#c39ae2)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3,.q{font-family:"Source Serif 4",Georgia,serif}
+h1{font-size:clamp(34px,5.5vw,56px);line-height:1.04;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:clamp(25px,3.2vw,32px);line-height:1.12;margin:0 0 12px;letter-spacing:-.01em;text-wrap:balance}
+h3{font-size:19px;margin:0 0 4px;line-height:1.25}
+a{color:var(--gv)}
+p{margin:0 0 12px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.hero{position:relative;margin:0}
+.hero img{display:block;width:100%;height:min(62vh,560px);object-fit:cover;object-position:50% 40%;filter:grayscale(1)}
+.hero figcaption{font-size:13px;color:var(--mut);padding:6px 22px 0;max-width:1120px;margin:0 auto}
+header.top{padding:34px 0 10px}
+.kick{font:600 14px "Source Sans 3",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--kp);margin:0 0 8px}
+.lede{font-size:19px;max-width:64ch}
+.links{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15px;margin-top:16px}
+section{padding:40px 0;border-top:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;align-items:start}
+.two.flip{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.prose{max-width:66ch}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line)}
+figure figcaption{font-size:14px;color:var(--mut);margin-top:6px;line-height:1.4}
+.fam{border-left:4px solid var(--c,var(--kp));background:color-mix(in srgb,var(--c,var(--kp)) 8%,var(--card));padding:12px 16px;border-radius:0 8px 8px 0;margin:16px 0;font-size:16px}
+.fam b{display:block;font:700 15px "Source Sans 3",sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--c,var(--kp));margin-bottom:2px}
+.fam p:last-child{margin:0}
+.tl{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.tl li{border:1px solid var(--line);border-top:4px solid var(--c);border-radius:8px;padding:12px 14px;background:var(--card)}
+.tl .y{font:700 22px "Source Serif 4",Georgia,serif;display:block;line-height:1.1}
+.tl .w{font-weight:600;display:block;margin:4px 0 2px}
+.tl small{color:var(--mut);font-size:14px;line-height:1.4;display:block}
+.key{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px 18px;font-size:15px;margin:14px 0 0;padding:0;list-style:none}
+.key li{display:flex;gap:10px;align-items:flex-start}
+.key i{flex:none;width:18px;height:18px;border-radius:3px;margin-top:3px;background:var(--s);border:1px solid rgb(0 0 0/.25)}
+.q{font-size:clamp(22px,2.6vw,28px);line-height:1.3;font-weight:500;border-left:4px solid var(--kp);padding:4px 0 4px 18px;margin:0 0 18px;max-width:40ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:18px}
+.card{border:1px solid var(--line);border-radius:8px;padding:16px 18px;background:var(--card)}
+.card p{font-size:16px}
+.card p:last-child{margin:0}
+.card .m{color:var(--mut);font-size:14px;margin:0 0 8px}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin:18px 0}
+.facts div{border-top:2px solid var(--line);padding-top:8px}
+.facts b{display:block;font:700 26px "Source Serif 4",Georgia,serif;line-height:1.1}
+.facts span{color:var(--mut);font-size:14px;line-height:1.35;display:block}
+.cred{font-size:14px;color:var(--mut)}
+.cred li{margin-bottom:4px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut);font-size:14px}
+@media(max-width:820px){.two,.two.flip{grid-template-columns:minmax(0,1fr);gap:20px}.hero img{height:42vh}}
+
+.map{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.mbg{fill:light-dark(#f4efe3,#232018)}
+.river{fill:none;stroke:light-dark(#a9c7e0,#35546e);stroke-width:30;stroke-linecap:round;stroke-linejoin:round;opacity:.95}
+.road{fill:none;stroke:light-dark(#fffdf7,#4a4538);stroke-linecap:round;stroke-linejoin:round}
+.road.r3{stroke-width:9}.road.r2{stroke-width:6}.road.r1{stroke-width:4}
+.ar{font:italic 600 15px "Source Serif 4",Georgia,serif;fill:light-dark(#8a826f,#8f8774);text-anchor:middle;letter-spacing:.08em;text-transform:uppercase;opacity:.9}
+.rl{font:600 12px "Source Sans 3",system-ui,sans-serif;fill:light-dark(#6b6558,#bdb6a4);text-anchor:middle;paint-order:stroke;stroke:light-dark(#f4efe3,#232018);stroke-width:4px;letter-spacing:.03em}
+.pin circle{fill:var(--c);stroke:#fff;stroke-width:2.5}
+.pin .pn{font:700 14px "Source Sans 3",system-ui,sans-serif;fill:#fff}
+.mlg{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:6px 22px;font-size:15px}
+.mlg li{display:flex;gap:10px;align-items:flex-start}
+.mlg .d{flex:none;width:24px;height:24px;border-radius:50%;background:var(--c);color:#fff;font:700 13px/24px "Source Sans 3",sans-serif;text-align:center}
+.mnote{font-size:14px;color:var(--mut);margin-top:10px}
+.pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;margin-top:20px}
+.pics figure img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:none}
+.pics figure.tall img{aspect-ratio:3/4}
+</style>
+<style>.sitebar{background:#142842;color:#fff;font:600 15px/1.3 "Source Sans 3",system-ui,sans-serif;padding:0 max(5vw,14px);display:flex;gap:14px;align-items:center;min-height:44px}.sitebar a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.sitebar a:hover{text-decoration:underline}.sitebar span{opacity:.7;font-weight:400;margin-left:auto}</style><link rel="stylesheet" href="../theme.css"></head>
+<body><div class="sitebar"><a href="../home/index.html">&larr; Barnett family history</a><span>From the East End to Perth</span></div>
+
+<figure class="hero">
+  <img src="img/petticoat-lane-1920s.jpg" alt="A dense crowd of men and boys in flat caps and bowler hats fills a narrow market street lined with clothes stalls and gas lamps.">
+  <figcaption>Petticoat Lane market, about 1920s. Library of Congress, Bain Collection (public domain).</figcaption>
+</figure>
+
+<header class="top"><div class="wrap">
+  <p class="kick">Barnett family history · the places</p>
+  <h1>Harry and Marie's East End</h1>
+  <p class="lede">Harry Barnett always said the East End of his childhood was "Dickensian". This page walks the streets where the Gourovitz and Sackshiver families lived between about 1900 and 1938: the synagogues, the rabbis, the markets, and the hard edges of life in Jewish Whitechapel.</p>
+  <div class="links">
+    <a href="../tree/index.html">Family tree</a>
+    <a href="../clippings/index.html">Clippings and documents</a>
+    <a href="#lives">Their lives</a>
+    <a href="#map">Booth's poverty map</a>
+    <a href="#shul">Synagogues and rabbis</a>
+    <a href="#markets">Markets</a>
+    <a href="#reading">Further reading</a>
+  </div>
+</div></header>
+
+<section><div class="wrap">
+  <h2>The family on the map</h2>
+  <p class="prose">Every address below comes from a certificate, a census or Harry's own army papers. Almost all of them sit within a 15-minute walk of Whitechapel High Street.</p>
+  <ul class="tl">
+    <li style="--c:var(--gv)"><span class="y">1903</span><span class="w">13 Fieldgate Street</span><small>Barnett Gurevitch, 24, musician, lives here when he marries.</small></li>
+    <li style="--c:var(--gv)"><span class="y">1903</span><span class="w">East London Synagogue, Stepney Green</span><small>Barnett marries Mary Kapelus, 8 February, before Rev. J. F. Stern.</small></li>
+    <li style="--c:var(--gv)"><span class="y">1908</span><span class="w">21 Old Montague Street</span><small>Isidore (Harry) is born, 22 November. Father now a hawker.</small></li>
+    <li style="--c:var(--sk)"><span class="y">1911</span><span class="w">34 Merchant Street, Bow</span><small>Joseph and Betsy Sackshiver, Marie's parents, in the census.</small></li>
+    <li style="--c:var(--sk)"><span class="y">1915</span><span class="w">Poplar</span><small>Marie Sackshiver is born.</small></li>
+    <li style="--c:var(--kp)"><span class="y">1916</span><span class="w">Hanbury Street, Spitalfields</span><small>Harry's mother Miriam dies of TB in the Whitechapel Infirmary, aged 29. Harry is seven.</small></li>
+    <li style="--c:var(--sk)"><span class="y">1917</span><span class="w">Arras and Poplar</span><small>Joseph dies in France in March; Betsy dies at the end of the year. Marie, two, is an orphan.</small></li>
+    <li style="--c:var(--jc)"><span class="y">1934</span><span class="w">Stepney</span><small>Isidore Gourovitz marries Marie Sackshiver.</small></li>
+    <li style="--c:var(--jc)"><span class="y">1938</span><span class="w">Leaving for Perth</span><small>Harry and Marie leave 7 Bancroft Road, off Mile End Road, and reach Fremantle on 22 November.</small></li>
+  </ul>
+</div></section>
+
+<section><div class="wrap two">
+  <div class="prose">
+    <h2>A Yiddish town inside London</h2>
+    <p>Between the 1880s and the First World War, well over 100,000 Jews from the Russian Empire, Poland and Romania settled in Britain, and most of them landed first in the few square miles around Whitechapel, Spitalfields and Stepney. They came to escape pogroms, poverty and, for many young men, long service in the Tsar's army.</p>
+    <p>That fits the family's own story: Barnett Gourovitz was a "native of Russia" who never naturalised, and the family remembered that he left to avoid conscription.</p>
+    <p>By 1900 whole streets were Jewish. Shop signs were in Hebrew letters, Yiddish was the language of the home and the workshop, and there were Yiddish newspapers and theatres. Men and women worked in small "sweatshops" making clothes, boots and slippers, cigarettes and furniture, or sold goods from barrows and trays in the street.</p>
+    <div class="fam" style="--c:var(--gv)"><b>Our family</b><p>Mary's father Aaron Kapelus was a shoe or slipper maker. Barnett was a musician in 1903 and a hawker by 1908: both very typical East End Jewish trades.</p></div>
+  </div>
+  <figure>
+    <img src="img/soup-kitchen-brune-street.jpg" alt="A red brick and terracotta facade with the words Soup Kitchen for the Jewish Poor carved above the doorway.">
+    <figcaption>The Soup Kitchen for the Jewish Poor in Brune Street, Spitalfields. This building opened in 1902, and in hard winters it fed thousands of families. Photo: Bobulous, 2018 (CC BY-SA 4.0).</figcaption>
+  </figure>
+</div></section>
+
+<section><div class="wrap two flip">
+  <figure>
+    <img src="img/fieldgate-synagogue.jpg" alt="Blue double doors under a stone lintel carved with 1899, Hebrew lettering and Fieldgate St Gt Synagogue, with Stars of David.">
+    <figcaption>The Fieldgate Street Great Synagogue, dated 1899 and in Hebrew 5659. Photo: Maggie Jones, 2008 (public domain).</figcaption>
+  </figure>
+  <div class="prose">
+    <h2>Fieldgate Street</h2>
+    <p>When Barnett lived at number 13 in 1903, Fieldgate Street was a short, crowded street running east from Whitechapel's main road, a few doors from the Whitechapel Bell Foundry.</p>
+    <p>Its brand-new <b>Great Synagogue</b> had been finished in 1899 for the Federation of Synagogues, the body that united the East End's many small immigrant congregations. It was formed by merging three of them and seated about 280 men downstairs and 240 women in the gallery. Lord Rothschild opened it. It was damaged in the Blitz, repaired after the war, held its last services in 2009 and is now part of the East London Mosque.</p>
+    <p>Further along stood <b>Rowton House</b>, opened in 1902: a huge lodging house for working men with 816 tiny cubicles, each about 5 feet by 7½ feet. In 1906 a bath cost a penny, a pint of tea a penny and a hot dinner fivepence. Joseph Stalin is said to have stayed there during the 1907 Russian Social Democratic congress in London. It is flats today.</p>
+  </div>
+</div></section>
+
+<section id="mapee"><div class="wrap">
+  <h2>Where it all happened</h2>
+  <p class="prose">A sketch map of the places in Harry and Marie's story. Blue pins are Harry's family, green are Marie's, purple are their life together, and orange are the markets. It is schematic: the main roads and the river are drawn roughly, so treat the distances as approximate. Whitechapel to Bow is a walk of about an hour.</p>
+  <svg viewBox="0 0 900 742" role="img" aria-label="Sketch map of the East End places in Harry and Marie’s lives" class="map">
+<rect width="900" height="742" class="mbg"/>
+<polyline points="115.2,630.2 204.0,622.5 348.0,655.3 480.0,645.6 588.0,578.2 660.0,549.3 762.0,626.4 780.0,742.0" class="river"/>
+<polyline points="90.0,462.5 192.0,424.0 285.6,366.2 480.0,314.1 621.6,258.3 768.0,221.6" class="road r3"/>
+<text x="336.0" y="323.8" class="rl" transform="rotate(-9 336.0 323.8)">Whitechapel Road · Mile End Road</text>
+<polyline points="168.0,481.8 300.0,472.2 480.0,491.5 648.0,506.9" class="road r3"/>
+<text x="516.0" y="479.9" class="rl" transform="rotate(1 516.0 479.9)">Commercial Road</text>
+<polyline points="180.0,549.3 348.0,541.6 492.0,533.9 588.0,530.0" class="road r2"/>
+<text x="456.0" y="557.0" class="rl" transform="rotate(0 456.0 557.0)">Cable Street</text>
+<polyline points="102.0,327.6 114.0,433.6 150.0,481.8" class="road r2"/>
+<polyline points="162.0,294.9 162.0,346.9 168.0,414.4" class="road r2"/>
+<text x="174.0" y="287.2" class="rl" transform="rotate(0 174.0 287.2)">Brick Lane</text>
+<polyline points="72.0,346.9 87.6,414.4 93.6,462.5" class="road r2"/>
+<polyline points="384.0,183.1 564.0,129.1 684.0,102.1 780.0,77.1" class="road r2"/>
+<text x="600.0" y="86.7" class="rl" transform="rotate(-5 600.0 86.7)">Roman Road</text>
+<polyline points="621.6,258.3 696.0,221.6" class="road r1"/>
+<text x="102.0" y="308.4" class="ar">Spitalfields</text>
+<text x="300.0" y="410.5" class="ar">Whitechapel</text>
+<text x="540.0" y="424.0" class="ar">Stepney</text>
+<text x="540.0" y="192.7" class="ar">Mile End</text>
+<text x="828.0" y="144.5" class="ar">Bow</text>
+<text x="828.0" y="664.9" class="ar">Poplar</text>
+<text x="252.0" y="674.5" class="ar">Wapping</text>
+<text x="72.0" y="495.3" class="ar">Aldgate</text>
+<text x="444.0" y="688.0" class="ar">River Thames</text>
+<g class="pin" style="--c:var(--gv)"><circle cx="252.0" cy="447.1" r="13"/><text x="252.0" y="452.1" text-anchor="middle" class="pn">1</text></g>
+<g class="pin" style="--c:var(--gv)"><circle cx="192.0" cy="414.4" r="13"/><text x="192.0" y="419.4" text-anchor="middle" class="pn">2</text></g>
+<g class="pin" style="--c:var(--gv)"><circle cx="162.0" cy="352.7" r="13"/><text x="162.0" y="357.7" text-anchor="middle" class="pn">3</text></g>
+<g class="pin" style="--c:var(--kp)"><circle cx="114.0" cy="366.2" r="13"/><text x="114.0" y="371.2" text-anchor="middle" class="pn">4</text></g>
+<g class="pin" style="--c:var(--kp)"><circle cx="87.6" cy="414.4" r="13"/><text x="87.6" y="419.4" text-anchor="middle" class="pn">5</text></g>
+<g class="pin" style="--c:var(--gv)"><circle cx="324.0" cy="366.2" r="13"/><text x="324.0" y="371.2" text-anchor="middle" class="pn">6</text></g>
+<g class="pin" style="--c:var(--gv)"><circle cx="448.8" cy="377.7" r="13"/><text x="448.8" y="382.7" text-anchor="middle" class="pn">7</text></g>
+<g class="pin" style="--c:var(--jc)"><circle cx="352.8" cy="452.9" r="13"/><text x="352.8" y="457.9" text-anchor="middle" class="pn">8</text></g>
+<g class="pin" style="--c:var(--gv)"><circle cx="516.0" cy="310.3" r="13"/><text x="516.0" y="315.3" text-anchor="middle" class="pn">9</text></g>
+<g class="pin" style="--c:var(--jc)"><circle cx="120.0" cy="472.2" r="13"/><text x="120.0" y="477.2" text-anchor="middle" class="pn">10</text></g>
+<g class="pin" style="--c:var(--jc)"><circle cx="360.0" cy="537.7" r="13"/><text x="360.0" y="542.7" text-anchor="middle" class="pn">11</text></g>
+<g class="pin" style="--c:var(--sk)"><circle cx="738.0" cy="167.7" r="13"/><text x="738.0" y="172.7" text-anchor="middle" class="pn">12</text></g>
+<g class="pin" style="--c:var(--sk)"><circle cx="810.0" cy="558.9" r="13"/><text x="810.0" y="563.9" text-anchor="middle" class="pn">13</text></g>
+<g class="pin" style="--c:var(--sk)"><circle cx="678.0" cy="106.0" r="13"/><text x="678.0" y="111.0" text-anchor="middle" class="pn">14</text></g>
+</svg>
+  <ol class="mlg"><li style="--c:var(--gv)"><span class="d">1</span><span>13 Fieldgate Street and the Great Synagogue (Barnett lived here in 1903)</span></li><li style="--c:var(--gv)"><span class="d">2</span><span>21 Old Montague Street, where Harry was born in 1908</span></li><li style="--c:var(--gv)"><span class="d">3</span><span>Hanbury Street, where Harry grew up and Miriam died in 1916</span></li><li style="--c:var(--kp)"><span class="d">4</span><span>Spitalfields Market</span></li><li style="--c:var(--kp)"><span class="d">5</span><span>Petticoat Lane (Middlesex Street)</span></li><li style="--c:var(--gv)"><span class="d">6</span><span>Whitechapel Infirmary, where Miriam died</span></li><li style="--c:var(--gv)"><span class="d">7</span><span>East London Synagogue, Stepney Green: Barnett and Mary marry, 1903</span></li><li style="--c:var(--jc)"><span class="d">8</span><span>Great Philpot Street Synagogue: Harry and Marie’s wedding, 1934</span></li><li style="--c:var(--gv)"><span class="d">9</span><span>Ben Jonson School, Harford Street (approximate)</span></li><li style="--c:var(--jc)"><span class="d">10</span><span>Aldgate: the stand against Mosley, October 1936</span></li><li style="--c:var(--jc)"><span class="d">11</span><span>St George’s Town Hall, Cable Street (the mural)</span></li><li style="--c:var(--sk)"><span class="d">12</span><span>34 Merchant Street, Bow: the Sackshivers in 1911</span></li><li style="--c:var(--sk)"><span class="d">13</span><span>Poplar: Marie is born in 1915</span></li><li style="--c:var(--sk)"><span class="d">14</span><span>Roman Road market, Bow (a guess for “the Old Road”)</span></li></ol>
+  <p class="mnote">Positions are approximate. The Ben Jonson School pin marks the present school site in Harford Street. The original building stood nearby in Emmott Street until it was bombed in the Second World War.</p>
+</div></section>
+
+<section><div class="wrap two">
+  <div class="prose">
+    <h2>Old Montague Street</h2>
+    <p>Harry was born at 21 Old Montague Street, a narrow street of old two- and three-storey houses between Whitechapel Road and Brick Lane. By 1900 it was almost entirely Jewish, and families were often packed one to a room.</p>
+    <p>It was a street of tiny prayer houses, called <i>chevras</i> or <i>shtiebls</i>. About a dozen synagogues stood within a few minutes' walk, including the Chevra Chass and Kehol Chasidim, both in Old Montague Street itself. Most were rooms over shops or in back yards, and men from the same town in Russia or Poland often prayed together.</p>
+    <p>Twenty years before Harry was born, the same few streets had been the scene of the 1888 Whitechapel murders, and the old parish mortuary stood at the end of Old Montague Street until 1898. That gives a sense of how the outside world saw the district.</p>
+  </div>
+  <figure id="map">
+    <img src="img/booth-map-whitechapel-1889.jpg" alt="Section of a coloured street map of Whitechapel with streets shaded black, dark and light blue, purple, pink and red.">
+    <figcaption>Charles Booth's poverty map of 1889, Whitechapel. Whitechapel High Street runs along the bottom and Christ Church Spitalfields is at top left. Fieldgate Street and Old Montague Street are just off this view to the east. Public domain.</figcaption>
+  </figure>
+</div>
+<div class="wrap">
+  <h3 style="margin-top:22px">How to read Booth's map</h3>
+  <p class="prose">In 1886 to 1903 the businessman Charles Booth sent investigators down every street in London and coloured each one by how its people lived. His original words were blunt:</p>
+  <ul class="key">
+    <li style="--s:#1a1a1a"><i></i>Black: lowest class, "vicious, semi-criminal"</li>
+    <li style="--s:#1f3f8a"><i></i>Dark blue: very poor, casual work, chronic want</li>
+    <li style="--s:#7fa6d8"><i></i>Light blue: poor, 18 to 21 shillings a week for a family</li>
+    <li style="--s:#8a5a8f"><i></i>Purple: mixed, some comfortable, others poor</li>
+    <li style="--s:#e7a1a1"><i></i>Pink: fairly comfortable, good ordinary earnings</li>
+    <li style="--s:#c62828"><i></i>Red: middle class, well-to-do</li>
+    <li style="--s:#f2d24b"><i></i>Yellow: upper-middle and upper class, wealthy</li>
+  </ul>
+</div></section>
+
+<section><div class="wrap two flip">
+  <figure>
+    <img src="img/greengrocer-commercial-road-1920s.jpg" alt="A woman in a patterned apron stands between baskets and heaped stalls of fruit and vegetables on a London street market in the 1920s.">
+    <figcaption>A greengrocer's stall in Commercial Road in the 1920s: the kind of fruit-and-veg trade Barnett Gourovitch was in. From <i>Wonderful London</i> (1926–27), photograph by Donald McLeish. CC0, via Wikimedia Commons.</figcaption>
+  </figure>
+  <div class="prose" id="markets">
+    <h2>The markets</h2>
+    <p><b>Petticoat Lane</b> (officially Middlesex Street) was the great Sunday market. It ran on Sundays because Jewish traders kept the Saturday Sabbath. Clothes, both new and second-hand, were the speciality, and stallholders were famous for their patter. Wentworth Street and Brick Lane around it were lined with stalls selling herrings, pickles, bagels, poultry and cloth.</p>
+    <p><b>Spitalfields Market</b> was London's big wholesale fruit, vegetable and flower market. The covered market halls were built by Robert Horner in 1885 to 1893, the City of London bought the market in 1920, and it was enlarged in the 1920s. Porters, carmen and traders started work in the small hours. Many Jewish families made a living as dealers, salesmen and barrow boys around it.</p>
+    <div class="fam" style="--c:var(--sk)"><b>Family tradition</b><p>The family remembers working in the Spitalfields markets. Harry's mother Miriam was living in Hanbury Street, which runs right past the market, when she died in 1916. Her death certificate calls her husband Barnett a <b>fruiterer</b>, and Jack Fox's daughter remembers hearing of his stall at Spitalfields Market, where he sold fruit and homemade peanut brittle.</p></div>
+  </div>
+</div></section>
+
+<section id="shul"><div class="wrap">
+  <h2>Synagogues and rabbis</h2>
+  <p class="prose">East End Jewish life ran along a scale. The Anglicised "cathedral" synagogues of the United Synagogue were run by ministers in clerical collars. The Federation's immigrant congregations were stricter, and the tiny shtiebls were the strictest of all.</p>
+  <div class="two" style="margin-top:20px">
+    <div class="cards" style="margin-top:0;grid-template-columns:minmax(0,1fr)">
+      <div class="card" style="border-top:4px solid var(--gv)">
+        <h3>East London Synagogue, Rectory Square, Stepney Green</h3>
+        <p class="m">Built 1876 to 1877 · where Harry's parents married</p>
+        <p>Designed by Davis and Emanuel and consecrated in March 1877 by the Chief Rabbi, Nathan Marcus Adler, it was the grandest synagogue in the East End, with a cost of nearly £10,000. It is now flats (Temple Court) and is a listed building.</p>
+        <p><b>Rev. Joseph Frederick Stern</b> was its minister from 1887 for about 40 years. He signed Barnett and Mary's marriage certificate in 1903. He was much loved in Stepney, worked among the poor and was active in local causes, which made him a well-known East End figure.</p>
+      </div>
+      <div class="card" style="border-top:4px solid var(--kp)">
+        <h3>Machzike Hadath, 59 Brick Lane</h3>
+        <p class="m">Synagogue 1898 to 1973 · the strictly Orthodox "Spitalfields Great Synagogue"</p>
+        <p>This building began in 1743 as a French Huguenot chapel, later became a Methodist chapel, then a synagogue, and since 1976 the Brick Lane Mosque. That one building tells the whole story of Spitalfields' immigrants.</p>
+        <p>Its congregation of Lithuanian Jews wanted stricter standards than the Chief Rabbi's. Its rabbis were <b>Rabbi Abraham Aba Werner</b> (1891 to 1912) and then <b>Rabbi Abraham Isaac Kook</b> (1916 to 1919). Rav Kook was stranded in London by the First World War and later became the first Ashkenazi Chief Rabbi of Palestine.</p>
+      </div>
+      <div class="card" style="border-top:4px solid var(--sk)">
+        <h3>The Federation and the Great Synagogue</h3>
+        <p class="m">Fieldgate Street, 1899</p>
+        <p>The Federation of Synagogues was founded in 1887 by the banker and MP Samuel Montagu, later Lord Swaythling, to bring the little immigrant congregations together. Montagu was honorary president of the Fieldgate Street Great Synagogue, around the corner from where Barnett lived.</p>
+      </div>
+    </div>
+    <figure>
+      <img src="img/east-london-synagogue.jpg" alt="The interior of a tall Victorian synagogue with arched windows, a gallery and a decorated ark.">
+      <figcaption>Inside the former East London Synagogue, where Barnett Gurevitch and Mary Kapelus married on 8 February 1903. Photo: Zeisterre, 2013 (CC BY-SA 3.0).</figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<section><div class="wrap two">
+  <div class="prose">
+    <h2>Was it really Dickensian?</h2>
+    <p class="q">For Harry's family, in many ways, yes.</p>
+    <p>Families lived in one or two rooms in houses that had been old in Dickens's time, with a shared tap and privy in the yard. Tuberculosis, "the consumption", spread fast in damp, crowded rooms. It killed Harry's mother Miriam in 1916 at 29, in the Whitechapel Infirmary on Baker's Row. That building had been the infirmary of the Whitechapel workhouse.</p>
+    <p>Charity filled the gaps. The Soup Kitchen for the Jewish Poor in Brune Street handed out soup and bread. The Poor Jews' Temporary Shelter in Leman Street took in new arrivals from the docks. The Jews' Free School in Bell Lane, with some 4,000 pupils, was said to be the largest school in the world, and it turned Yiddish-speaking children into Londoners.</p>
+    <p>Then came the war. Marie's father Joseph died on war service in France in March 1917, and her mother died later that year. Harry had lost his mother the year before. Both of them grew up in a world of relatives, landlords and charities, then went out to work young: Harry was apprenticed as a cook by the age of 17.</p>
+  </div>
+  <div>
+    <div class="facts">
+      <div><b>816</b><span>cubicles in Rowton House, Fieldgate Street, 1902</span></div>
+      <div><b>1d</b><span>a bath or a pint of tea there in 1906</span></div>
+      <div><b>~12</b><span>synagogues within a few minutes of Old Montague Street</span></div>
+      <div><b>29</b><span>Miriam's age when TB killed her in 1916</span></div>
+    </div>
+    <figure>
+      <img src="img/dorset-street-1902.jpg" alt="A cobbled street of tall dark brick houses in 1902, with a woman and a baby sitting on the kerb and a horse-drawn van in the distance.">
+      <figcaption>Dorset Street, Spitalfields, in 1902, a few minutes' walk from Hanbury Street. Photograph from Jack London's <i>The People of the Abyss</i>. Public domain, via Wikimedia Commons.</figcaption>
+    </figure>
+    <figure style="margin-top:18px">
+      <img src="img/hanbury-street.jpg" alt="A narrow street of tall red-brick Victorian buildings with shopfronts and parked cars.">
+      <figcaption>Hanbury Street today, where Miriam was living in 1916. Photo: Dr Neil Clifton, 2007 (CC BY-SA 2.0).</figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<section id="lives"><div class="wrap prose">
+  <p class="kick">Their lives</p>
+  <h2>Harry's childhood, 1908 to 1922</h2>
+  <p>Harry, then Isidore, was born into a Jewish town inside London. His mother Miriam registered his birth with a cross, because she couldn't write. Like most immigrant women of her generation, she spoke Yiddish and probably very little English. In families like theirs the whole household usually lived in one or two rented rooms. There was one tap and one toilet in the yard for the whole house, a coal range for cooking and heat, and children top-to-toe in one bed. Barnett earned a living as a musician and then a hawker, selling from a tray or barrow. That meant uncertain money, good weeks and bad.</p>
+  <p>The week turned on the Sabbath. On Friday afternoons the streets filled with the smell of baking and frying fish. Mothers cleaned, lit candles and laid a white cloth. As no cooking was allowed on Saturday, families carried a pot of <i>cholent</i> (meat, beans and potatoes) to the local baker on Friday. It cooked slowly in his oven overnight and was collected after synagogue. Memoir after memoir from these streets remembers that walk home with the hot pot.</p>
+  <p>Boys like Isidore went to an English elementary school during the day, where the teachers' job was to turn them into Londoners. Then, most evenings, they went to <i>cheder</i>, a Hebrew class often held in a back room, with a teacher who might use a cane. Harry's own army form says his schooling was "elementary, 7th standard". That was the top class, and it usually meant leaving at about 14 to go to work.</p>
+  <div class="fam" style="--c:var(--gv)"><b>The war years</b><p>Harry was five when war broke out. Zeppelins bombed the East End from 1915. In March 1916 his mother died of TB at 29, and he was seven. In 1917 the government told Russian-born men of military age to join the British army or be sent back to Russia. Thousands of East End families were caught up in it, and some men never came back. Barnett was Russian and never naturalised, so it touched him too, but we don't yet know what he did. Who cared for Harry after 1916 is also unknown. It may have been his father, an older brother (born in 1903) or the Kaplan relatives in Hackney.</p></div>
+</div></section>
+
+<section><div class="wrap prose">
+  <h2>Marie's childhood in Poplar, 1915 to 1934</h2>
+  <p>Marie grew up further east, in Poplar and Bow, among dockers, factory workers and a smaller Jewish community than in Whitechapel. In 1911 her parents lived at 34 Merchant Street, Bow. Her father Joseph joined the Rifle Brigade and died of natural causes in France in March 1917, when Marie was 21 months old.</p>
+  <p>Less than three months later, on 13 June 1917, a German Gotha bomber dropped a bomb on Upper North Street School in Poplar. It killed 18 children, most of them about five years old. It was the first daylight air raid on London, and the whole district went into mourning. Late that year Marie's mother Betsy died too, at 38.</p>
+  <p>So at two, Marie was an orphan with an older sister, Sadie. A war widow's children received a small army pension, and Jewish orphans were often taken in by grandparents, aunts and uncles. Some went to the Jewish orphanage at Norwood. We don't yet know which happened to Marie and Sadie. Her grandfather Solomon Sackshiver was alive until 1922, and uncles such as Marks were nearby. The 1921 census, which is now online, should show where the girls were living.</p>
+  <div class="pics">
+    <figure><img src="img/poplar-skipping-1927.jpg" alt="Children in a Poplar street dance in a ring while a man in a trilby watches, 1920s." loading="lazy"><figcaption>A skipping game in a Poplar street, about 1927: the streets Marie grew up in. From <i>Wonderful London</i>, photograph by Donald McLeish. CC0, via Wikimedia Commons.</figcaption></figure>
+    <figure><img src="img/poplar-cotton-street-1927.jpg" alt="Barefoot boys run through the spray from a street-cleaning water cart in Cotton Street, Poplar." loading="lazy"><figcaption>Boys running through the spray of a street-washing cart in Cotton Street, Poplar, about 1927. From <i>Wonderful London</i>. CC0, via Wikimedia Commons.</figcaption></figure>
+  </div>
+  <div class="fam" style="--c:var(--sk)"><b>A research lead</b><p>Finding Marie and Sadie in the 1921 census, which was released in 2022, would tell us who raised them.</p></div>
+</div></section>
+
+<section><div class="wrap two">
+  <div class="prose">
+    <h2>Growing up between the wars</h2>
+    <p>By the 1920s the children of the immigrants were speaking English and had become Londoners. Their parents still prayed in the little shuls. They themselves went to the <b>youth clubs</b>, like the Brady Boys' Club (founded 1896) and Basil Henriques' Oxford and St George's club, which ran boxing, football, camps and dances. On Saturday nights there were the cinemas and the great Yiddish stage at the <b>Pavilion Theatre</b> on Whitechapel Road. On Sundays it was <b>Petticoat Lane</b> for the patter and the bargains, with salt beef, pickled herring and bagels from Brick Lane.</p>
+    <p>Most boys left school at 14 for tailoring workshops, cabinet making, the markets or shops. Harry chose catering. He was apprenticed at St John's Hotel and then, from October 1926, at the Regent Palace near Piccadilly Circus, one of the biggest hotels in Europe. Every working day he crossed from the East End into the West End, a short ride on the bus or the Underground but a different world. By the time he left England he was head steward at the Hotel Tudor, Lancaster Gate. He was a Whitechapel boy who had learned to run a smart dining room.</p>
+    <p>That training explains the rest of his story. In Perth he worked as a steward at the Hotel Australia and then ran the Kentucky Cake Shop and tea rooms in the Piccadilly Arcade.</p>
+  </div>
+  <div class="prose">
+    <div class="fam" style="--c:var(--jc)"><b>Dance halls</b><p>The family remembers that Harry's father owned dance halls. No record of that has been found yet. But Barnett was a working musician in 1903, and music and dance halls were a real East End trade, so it's a thread worth following in the London trade directories.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap prose">
+  <h2>The 1930s and leaving</h2>
+  <p>By the time Harry and Marie married in Stepney in 1934, many Jewish families were moving out to Hackney, Stamford Hill and the suburbs. The East End was also becoming tense. In October 1936 Oswald Mosley's British Union of Fascists tried to march through Stepney, and East Enders blocked them in the Battle of Cable Street.</p>
+  <p>Harry and Marie's last London home was 7 Bancroft Road, off Mile End Road. They landed at Fremantle on 22 November 1938. In 1940 he changed his name from Isidore Gourovitz to Harold Barnett, and he took the memory of the old streets with him.</p>
+</div></section>
+
+<section id="mapwe"><div class="wrap">
+  <h2>The West End: Harry's work and Marie's nights out</h2>
+  <p class="prose">Harry crossed into the West End every working day from 1926. Marie went the other way round on her evenings off, by the threepenny bus. This sketch map shows the few streets around Piccadilly Circus where their two worlds touched. The Regent Palace was a short walk from the Corner House where Marie spent her evenings, and neither of them knew the other yet.</p>
+  <svg viewBox="0 0 900 514" role="img" aria-label="Sketch map of the West End places Harry and Marie knew" class="map">
+<rect width="900" height="514" class="mbg"/>
+<polyline points="428.0,504.4 478.0,353.4 564.0,237.7 690.0,192.8 800.0,176.7" class="river"/>
+<polyline points="216.0,196.0 130.0,112.4 80.0,0.0" class="road r3"/>
+<text x="90.0" y="80.3" class="rl" transform="rotate(-55 90.0 80.3)">Regent Street</text>
+<polyline points="216.0,196.0 120.0,240.9 20.0,289.1" class="road r3"/>
+<text x="60.0" y="263.4" class="rl" transform="rotate(-20 60.0 263.4)">Piccadilly</text>
+<polyline points="216.0,196.0 300.0,186.3 330.0,173.5" class="road r2"/>
+<polyline points="216.0,196.0 280.0,122.1 350.0,38.5" class="road r3"/>
+<text x="310.0" y="80.3" class="rl" transform="rotate(-42 310.0 80.3)">Shaftesbury Avenue</text>
+<polyline points="216.0,196.0 250.0,273.1 260.0,282.7" class="road r2"/>
+<polyline points="338.0,253.8 440.0,192.8 520.0,154.2 640.0,80.3" class="road r3"/>
+<text x="430.0" y="154.2" class="rl" transform="rotate(-18 430.0 154.2)">The Strand</text>
+<polyline points="368.0,173.5 350.0,240.9" class="road r2"/>
+<polyline points="560.0,237.7 650.0,314.8 726.0,395.1 780.0,481.9" class="road r3"/>
+<text x="670.0" y="321.2" class="rl" transform="rotate(40 670.0 321.2)">Waterloo Road</text>
+<polyline points="530.0,157.4 560.0,237.7" class="road r2"/>
+<polyline points="140.0,183.1 210.0,183.1" class="road r1"/>
+<text x="230.0" y="80.3" class="ar">Soho</text>
+<text x="460.0" y="112.4" class="ar">Covent Garden</text>
+<text x="90.0" y="327.7" class="ar">Mayfair</text>
+<text x="660.0" y="417.6" class="ar">Waterloo</text>
+<text x="470.0" y="417.6" class="ar">River Thames</text>
+<g class="pin" style="--c:var(--gv)"><circle cx="174.0" cy="183.1" r="13"/><text x="174.0" y="188.1" text-anchor="middle" class="pn">1</text></g>
+<g class="pin" style="--c:var(--sk)"><circle cx="256.0" cy="192.8" r="13"/><text x="256.0" y="197.8" text-anchor="middle" class="pn">2</text></g>
+<g class="pin" style="--c:var(--sk)"><circle cx="368.0" cy="173.5" r="13"/><text x="368.0" y="178.5" text-anchor="middle" class="pn">3</text></g>
+<g class="pin" style="--c:var(--sk)"><circle cx="726.0" cy="395.1" r="13"/><text x="726.0" y="400.1" text-anchor="middle" class="pn">4</text></g>
+<g class="pin" style="--c:var(--kp)"><circle cx="216.0" cy="196.0" r="13"/><text x="216.0" y="201.0" text-anchor="middle" class="pn">5</text></g>
+</svg>
+  <ol class="mlg"><li style="--c:var(--gv)"><span class="d">1</span><span>Regent Palace Hotel, Glasshouse Street: Harry’s apprenticeship from 1926</span></li><li style="--c:var(--sk)"><span class="d">2</span><span>Lyons Corner House, Coventry Street: Marie’s evenings out</span></li><li style="--c:var(--sk)"><span class="d">3</span><span>London Coliseum, St Martin’s Lane: where Marie queued for <i>White Horse Inn</i></span></li><li style="--c:var(--sk)"><span class="d">4</span><span>The Old Vic, Waterloo Road: opera from the gallery</span></li><li style="--c:var(--kp)"><span class="d">5</span><span>Piccadilly Circus</span></li></ol>
+  <div class="pics" style="max-width:420px"><figure class="tall"><img src="img/flower-sellers-piccadilly-1920s.jpg" alt="Two flower sellers in shawls and hats sit behind baskets of flowers at Piccadilly Circus in the 1920s while a woman in a long coat stands talking to them." loading="lazy"><figcaption>Flower sellers at Piccadilly Circus in the 1920s, the kind of scene Harry passed on his way to the Regent Palace. From <i>Wonderful London</i>. CC0, via Wikimedia Commons.</figcaption></figure></div>
+<p class="mnote">Positions are approximate. Harry also worked as head steward at the Hotel Tudor in Lancaster Gate, further west and off this map.</p>
+</div></section>
+
+<section id="reading"><div class="wrap">
+  <h2>Further reading</h2>
+  <div class="cards">
+    <div class="card"><h3>The Jewish East End</h3><p>Jerry White, <i>Rothschild Buildings: Life in an East End Tenement Block 1887–1920</i> (1980). Start here: an oral history of a block a few minutes from Old Montague Street.</p><p>William J. Fishman, <i>East End Jewish Radicals 1875–1914</i> and <i>East End 1888</i>.</p><p>Lloyd P. Gartner, <i>The Jewish Immigrant in England 1870–1914</i>.</p><p>David Feldman, <i>Englishmen and Jews</i>; Todd Endelman, <i>The Jews of Britain 1656–2000</i>.</p></div>
+    <div class="card"><h3>Memories and memoirs</h3><p>Emanuel Litvinoff, <i>Journey Through a Small Planet</i>: a 1920s childhood near Brick Lane, close to Harry's.</p><p>Willy Goldman, <i>East End My Cradle</i>.</p><p>Rachel Lichtenstein, <i>On Brick Lane</i>, and <i>Rodinsky's Room</i> (with Iain Sinclair).</p><p>Israel Zangwill, <i>Children of the Ghetto</i> (1892): the novel that made the Jewish East End famous.</p></div>
+    <div class="card"><h3>Spitalfields and the markets</h3><p><i>Survey of London</i>, vol. 27, <i>Spitalfields and Mile End New Town</i> (free on British History Online), and UCL's Survey of London Whitechapel project.</p><p>Anne Kershen, <i>Strangers, Aliens and Asians: Huguenots, Jews and Bangladeshis in Spitalfields 1660–2000</i>.</p><p>Dan Cruickshank, <i>Spitalfields: The History of a Nation in a Handful of Streets</i>.</p><p>The Gentle Author's <i>Spitalfields Life</i> blog, with its stories of market porters and traders.</p></div>
+    <div class="card"><h3>Free online sources</h3><p>Charles Booth's poverty notebooks (booth.lse.ac.uk): what his investigators wrote walking each street.</p><p>Jews in the First World War (jewsfww.uk), including Joseph Sackshiver's record and the 1917 "Russia or Britain" choice.</p><p>Tower Hamlets Local History Library and the Bishopsgate Institute: photos, directories and oral histories.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Pictures and sources</h2>
+  <ul class="cred">
+    <li>Petticoat Lane, about 1920s: George Grantham Bain Collection, Library of Congress, public domain, via Wikimedia Commons.</li>
+    <li>Charles Booth, Descriptive Map of London Poverty, 1889 (Whitechapel detail): public domain, via Wikimedia Commons.</li>
+    <li>Fieldgate Street Great Synagogue: Maggie Jones, 2008, public domain, via Wikimedia Commons.</li>
+    <li>East London Synagogue interior: Zeisterre, 2013, CC BY-SA 3.0, via Wikimedia Commons.</li>
+    <li>Soup Kitchen for the Jewish Poor, Brune Street: Bobulous, 2018, CC BY-SA 4.0, via Wikimedia Commons.</li>
+    <li>Hanbury Street: Dr Neil Clifton, 2007, CC BY-SA 2.0, via Wikimedia Commons.</li>
+    <li>Greengrocer in Commercial Road, skipping game and Cotton Street in Poplar, and flower sellers at Piccadilly Circus: Donald McLeish photographs from <i>Wonderful London</i>, ed. St John Adcock (1926–27), CC0, via Wikimedia Commons.</li>
+    <li>Dorset Street, Spitalfields, 1902: Jack London, <i>The People of the Abyss</i>, public domain, via Wikimedia Commons.</li>
+    <li>Facts: Survey of London (UCL) on Rowton House; JewishGen synagogue histories (East London Synagogue, Fieldgate Street); Wikipedia articles on the Fieldgate Street Great Synagogue, Machzike Hadath, Old Spitalfields Market and the Federation of Synagogues; Charles Booth's London (LSE). Family details come from the GRO certificates, the 1911 census, Harry's RAAF file (NAA A9301, 38011) and Joseph Sackshiver's war record.</li>
+  </ul>
+</div></section>
+
+<footer><div class="wrap">
+  Barnett family history. Part of the same set as the <a href="../tree/index.html">family tree</a> and the .
+</div></footer>
+</body>
+</html>
