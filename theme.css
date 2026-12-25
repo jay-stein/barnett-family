@@ -19,21 +19,3 @@ section h2::after,.band h2::after{content:"\2766";display:block;color:var(--gold
 .tea p:last-child{margin-bottom:0}
 footer{border-top:3px double var(--line)}
 
-/* Site navigation: fixed bottom bar with Home, Family tree and a menu of every page */
-body{padding-bottom:64px}
-.snav{position:fixed;left:0;right:0;bottom:0;z-index:1000;background:#2a1218;border-top:3px double var(--gold);font:600 16px/1.2 "Source Sans 3",system-ui,sans-serif}
-.snav .bar{display:flex;max-width:760px;margin:0 auto}
-.snav .bar>a,.snav summary{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;min-height:56px;color:#fff!important;text-decoration:none;cursor:pointer;list-style:none;padding:0 8px;text-align:center;border-right:1px solid rgba(255,255,255,.15)}
-.snav summary::-webkit-details-marker{display:none}
-.snav .bar>a:last-child,.snav details{border-right:0}
-.snav details{flex:1;position:static;display:flex}
-.snav details>summary{flex:1}
-.snav a[aria-current=page]{background:rgba(176,141,60,.35)}
-.snav .tree{background:#1f4a3a}
-.snav .panel{position:absolute;left:0;right:0;bottom:100%;max-height:75vh;overflow:auto;background:#2a1218;border-top:3px double var(--gold);padding:8px 0 12px}
-.snav .panel div{max-width:760px;margin:0 auto;padding:0 12px}
-.snav .panel h4{margin:12px 0 4px;color:var(--gold);font:700 13px "Source Sans 3",sans-serif;letter-spacing:.1em;text-transform:uppercase}
-.snav .panel a{display:block;color:#fff;text-decoration:none;padding:12px 6px;min-height:44px;border-bottom:1px solid rgba(255,255,255,.12);font-weight:600}
-.snav .panel a[aria-current=page]{color:#f0d58a}
-.snav details[open]>summary{background:rgba(176,141,60,.35)}
-.snav .bigtree{display:block;background:var(--gold);color:#2a1218!important;text-align:center;font:700 18px "Playfair Display",Georgia,serif;padding:14px;margin:10px 0 4px;border-radius:3px}
