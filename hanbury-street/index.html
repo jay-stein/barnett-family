@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hanbury Street, house by house</title>
+<meta name="description" content="The Spitalfields street where Harry Barnett spent his early childhood: a house-by-house map of the shops and neighbours around his father’s greengrocer’s at No. 11, from the London directories of 1911, 1915, 1918 and 1921.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171b);--card:light-dark(#f7f6f3,#1d2026);--ink:light-dark(#1b1c20,#ebe8e2);--mut:light-dark(#5d5f66,#a4a6ad);--line:light-dark(#cfd1d6,#3b3f47);--h:light-dark(#1d4f91,#86b4ee);--m:light-dark(#11726a,#6fd0c4);--t:light-dark(#a8441f,#ef9a74);--deep:#1c2a3f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.q{font-family:"Source Serif 4",Georgia,serif}
+h1{font-size:clamp(34px,5.6vw,56px);line-height:1.04;letter-spacing:-.015em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:clamp(26px,3.3vw,34px);line-height:1.12;margin:0 0 14px;text-wrap:balance}
+h3{font-size:20px;margin:22px 0 6px;line-height:1.25}
+a{color:var(--h)}
+p{margin:0 0 13px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.hero{position:relative;background:var(--deep);color:#f1efe9}
+.hero img{display:block;width:100%;height:min(58vh,520px);object-fit:cover;object-position:50% 45%;filter:grayscale(1) brightness(.8)}
+.hero .txt{padding:30px 22px 34px}
+.hero a{color:#b9d3f5}
+.hero figcaption{font-size:13px;color:#b8bcc6;padding:6px 22px 0;max-width:1140px;margin:0 auto}
+.lede{font-size:19px;max-width:64ch}
+.nav{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15px;margin-top:16px}
+section{padding:46px 0;border-top:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:start}
+.prose{max-width:66ch}
+.who{display:inline-block;font-weight:700;font-size:15px;color:#fff;background:var(--c);border-radius:4px;padding:2px 10px;margin:0 0 12px}
+.q{font-size:clamp(20px,2.4vw,25px);line-height:1.35;font-weight:500;font-style:italic;border-left:4px solid var(--c,var(--t));padding:2px 0 2px 18px;margin:18px 0;max-width:44ch}
+.q cite{display:block;font:400 15px "Source Sans 3",sans-serif;font-style:normal;color:var(--mut);margin-top:6px}
+aside .q{margin-top:0}
+figure{margin:0 0 22px}
+figure img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line);filter:grayscale(.2)}
+figcaption{font-size:14px;color:var(--mut);margin-top:6px;line-height:1.4}
+.note{font-size:15px;color:var(--mut);border:1px dashed var(--line);border-radius:8px;padding:10px 14px;margin:16px 0}
+.tl{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.tl li{border:1px solid var(--line);border-top:4px solid var(--c);border-radius:8px;padding:11px 13px;background:var(--card)}
+.tl .y{font:700 21px "Source Serif 4",Georgia,serif;display:block;line-height:1.1}
+.tl small{color:var(--mut);font-size:14.5px;line-height:1.4;display:block;margin-top:3px}
+.steps{list-style:none;padding:0;margin:18px 0;display:grid;gap:10px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px;align-items:start}
+.steps li::before{counter-increment:s;content:counter(s);font:700 18px "Source Serif 4",serif;width:1.9em;height:1.9em;border-radius:50%;display:grid;place-items:center;background:var(--t);color:#fff}
+.end{background:var(--deep);color:#f1efe9;border-top:0}
+.end .q{border-color:#ef9a74}
+.end .q cite{color:#b8bcc6}
+.end a{color:#b9d3f5}
+.cred{font-size:14px;color:var(--mut);padding-left:18px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut);font-size:14px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr);gap:20px}.hero img{height:40vh}}
+.nav a[aria-current]{font-weight:700;text-decoration:none}
+.band{background:var(--c);color:#fff;padding:54px 0 40px}.band .q{color:#fff;border-color:#fff;font-size:clamp(24px,3.4vw,36px);max-width:30ch}.band .q cite{color:#e6f1ef}.band a{color:#fff}
+.past{background:var(--card)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px;margin-top:20px}
+.gal figure{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.gal figure img{border:0;border-radius:0;aspect-ratio:4/3;object-fit:cover;filter:none}
+.gal figure.tall img{aspect-ratio:3/4}
+.gal figcaption{padding:10px 14px 14px;margin:0;font-size:14.5px;color:var(--ink)}
+.gal figcaption b{display:block;font:700 17px "Source Serif 4",Georgia,serif;margin-bottom:3px}
+.gal figcaption small{display:block;color:var(--mut);font-size:13px;margin-top:6px}
+.gal .txtcard{padding:16px 16px 18px;border-top:4px solid var(--c,var(--t))}
+.gal .txtcard ul{margin:8px 0 0;padding-left:18px}
+.gal .txtcard li{margin-bottom:6px}
+</style>
+<style>.sitebar{background:#142842;color:#fff;font:600 15px/1.3 "Source Sans 3",system-ui,sans-serif;padding:0 max(5vw,14px);display:flex;gap:14px;align-items:center;min-height:44px}.sitebar a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.sitebar a:hover{text-decoration:underline}.sitebar span{opacity:.7;font-weight:400;margin-left:auto}</style><link rel="stylesheet" href="../theme.css"><style id="snav-css">
+html{scroll-padding-top:60px}
+body{padding-top:52px!important}
+.sn{position:fixed;top:0;left:0;right:0;z-index:2000;background:#2a1218;border-bottom:3px double #b08d3c;font:600 15px/1.2 "Source Sans 3",system-ui,sans-serif;margin:0;letter-spacing:0}
+.sn,.sn *{box-sizing:border-box;white-space:nowrap}.sn-bar{display:flex;max-width:760px;margin:0 auto;height:49px}
+.sn-bar>a,.sn summary{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:49px;color:#fff!important;text-decoration:none;cursor:pointer;list-style:none;padding:0 6px;text-align:center;border-right:1px solid rgba(255,255,255,.15);background:none}
+.sn summary::-webkit-details-marker{display:none}
+.sn details{flex:1;display:flex;border:0}
+.sn details>summary{flex:1;border-right:0}
+.sn a[aria-current=page]{background:rgba(176,141,60,.4)}
+.sn-bar>a.sn-tree{background:#1f4a3a}
+.sn-bar>a.sn-tree[aria-current=page]{background:#2d6b55}
+.sn details[open]>summary{background:rgba(176,141,60,.4)}
+.sn-panel{position:absolute;left:0;right:0;top:100%;max-height:calc(100vh - 56px);overflow:auto;background:#2a1218;border-bottom:3px double #b08d3c;padding:4px 0 12px}
+.sn-panel>div{max-width:760px;margin:0 auto;padding:0 12px}
+.sn-panel h4{margin:12px 0 2px;color:#b08d3c;font:700 13px "Source Sans 3",sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.sn-panel a{white-space:normal;display:block;color:#fff!important;text-decoration:none;padding:12px 6px;min-height:44px;border-bottom:1px solid rgba(255,255,255,.12);font-weight:600;background:none}
+.sn-panel a[aria-current=page]{color:#f0d58a!important}
+.clip-fix{}
+</style><style>
+.jh{background:var(--deep);color:#f1efe9;border-bottom:4px double var(--gold);padding:38px 0}
+.jh .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:44px;align-items:center}
+.jh a{color:#b9d3f5}
+.jh figure{margin:0}.jh figure img{border:6px solid #faf4e4;border-radius:2px}
+.jh figcaption{color:#c9ccd4}
+.suits{background:var(--card);padding:46px 0}
+.tl li em{display:block;font-size:13px;color:var(--mut);margin-top:6px}
+.portrait{max-width:420px}
+@media(max-width:820px){.jh .wrap{grid-template-columns:minmax(0,1fr);gap:24px}.jh figure{max-width:340px}}
+</style><style>
+.yrs{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0 10px}
+.yrs button{font:700 18px "Playfair Display",Georgia,serif;min-height:46px;padding:6px 18px;border:1px solid var(--gold);border-radius:3px;background:var(--card);color:var(--ink);cursor:pointer}
+.yrs button[aria-pressed=true]{background:var(--burg);color:#fff;border-color:var(--burg)}
+.yrs button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.say{min-height:4.9em;max-width:66ch;margin:0 0 10px}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;margin:0 0 16px;padding:0;list-style:none}
+.key i{display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px;background:var(--k)}
+.food{--k:#b5532b}.cloth{--k:#33557f}.craft{--k:#8a6a1c}.serve{--k:#3c6b50}.none{--k:#b9ab8c}
+.st{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr);max-width:900px}
+.endcap{grid-column:1/-1;text-align:center;background:#8d8067;color:#fff;font-weight:700;padding:7px;letter-spacing:.04em}
+.rd{background:#8d8067;color:#fff;display:flex;justify-content:center;align-items:center}
+.rd span{writing-mode:vertical-rl;letter-spacing:.28em;font:600 15px "Playfair Display",Georgia,serif;position:sticky;top:42vh;padding:16px 0}
+.sidehd{font-weight:700;font-size:15px;padding:8px 4px;text-align:center}
+.row{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.row li{border:1px solid var(--line)}
+.hs{display:grid;grid-template-columns:2.5em minmax(0,1fr);background:var(--card);flex:1 1 auto;min-height:62px;margin-bottom:-1px}
+.hs .no{background:var(--k);color:#fff;display:grid;place-items:center;font-size:15px}
+.hs>span{padding:7px 9px;line-height:1.25;overflow-wrap:anywhere;font-size:16px}
+.hs small{display:block;color:var(--mut);font-size:14.5px}
+.hs a{display:inline-block;font-size:14.5px;padding:5px 0}
+.hs.none strong{font-weight:400;color:var(--mut)}
+.hs.us{outline:4px solid var(--gold);outline-offset:-1px;z-index:1;position:relative;background:#fff6d8}
+.row .lane{background:#8d8067;color:#fff;text-align:center;font-size:14.5px;font-style:italic;padding:7px 4px}
+.ppl h3{scroll-margin-top:70px}
+@media(max-width:520px){.st{grid-template-columns:minmax(0,1fr) 22px minmax(0,1fr);margin:0 -14px}.hs{grid-template-columns:2em minmax(0,1fr)}.hs .no{font-size:14px}.hs>span{font-size:15px;padding:6px}.hs small,.hs a{font-size:14px}}
+</style></head><body><nav class="sn" aria-label="Site"><div class="sn-bar"><a href="../home/index.html">&#8962; Home</a><a class="sn-tree" href="../tree/index.html">&#10049; Family tree</a><details><summary>&#9776; Menu</summary><div class="sn-panel"><div><h4>Start here</h4><a href="../home/index.html">Home page</a><a href="../tree/index.html">Family tree</a><a href="../clippings/index.html">Records and clippings</a><h4>Harry and Marie</h4><a href="../harry/index.html">Harry’s story</a><a href="../marie/index.html">Marie’s story</a><a href="../how-they-met/index.html">How they met</a><a href="../jack/index.html">Jack Fox, Harry’s brother</a><a href="../alfred/index.html">Alfred, the lost brother</a><a href="../fox-tree/index.html">The Fox family tree</a><a href="../boxers/index.html">Harry and the boxers</a><a href="../marie-shows/index.html">Marie’s nights out</a><h4>London then</h4><a href="../east-end/index.html">Their East End</a><a href="../hanbury-street/index.html" aria-current="page">Hanbury Street, house by house</a><a href="../london-walk/index.html">A walk through Harry’s London</a><a href="../scatter-map/index.html">How the family scattered</a><h4>Further back</h4><a href="../joseph/index.html">Joseph Sackshiver</a><a href="../mlawa/index.html">Jewish life around Mława</a></div></div></details></div></nav>
+<header class="hero" style="background:var(--deep)"><div class="wrap txt">
+<h1>Hanbury Street, house by house</h1>
+<p class="lede">Harry spent his early childhood at 11 Hanbury Street, Spitalfields, where his father Barnett kept a greengrocer’s shop. These are the people who lived and traded around him, taken from the London directories of the time.</p>
+<div class="nav"><a href="#map">The map</a><a href="#people">The neighbours</a><a href="#shop">Barnett’s shop</a><a href="../harry/index.html">Harry’s story</a></div>
+</div></header>
+<section id="map"><div class="wrap">
+<h2>The street, from Commercial Street to Brick Lane</h2>
+<p class="prose">Choose a year to see who was there. No. 11 is outlined in gold. It is a sketch to show who lived beside and opposite whom, not a map to scale.</p>
+<div class="yrs" role="group" aria-label="Directory year"><button type="button" data-y="0" aria-pressed="false">1911</button><button type="button" data-y="1" aria-pressed="true">1915</button><button type="button" data-y="2" aria-pressed="false">1918</button><button type="button" data-y="3" aria-pressed="false">1921</button></div>
+<p class="say" id="say" aria-live="polite"><b>1915 edition.</b> Barnett is at No. 11 as “Goolvitch Barnet, greengrocer”. Alfred was born here in June 1915.</p>
+<ul class="key"><li><i class="food"></i>Food, drink and tobacco</li><li><i class="cloth"></i>Clothes, cloth, fur and boots</li><li><i class="craft"></i>Workshops</li><li><i class="serve"></i>Other shops and services</li></ul>
+<div class="st">
+<div class="endcap">Commercial Street, by Spitalfields Market</div>
+<div class="sidehd">North side</div><div class="rd"></div><div class="sidehd">South side</div>
+<ol class="row" aria-label="North side">
+<li class="hs food" data-v="[[&quot;food&quot;, &quot;Harris Green&quot;, &quot;tobacconist&quot;], [&quot;food&quot;, &quot;Robart &amp; Levy&quot;, &quot;tobacconists&quot;], [&quot;food&quot;, &quot;Marks Segal&quot;, &quot;tobacconist&quot;], [&quot;food&quot;, &quot;Marks Segal&quot;, &quot;tobacconist&quot;]]"><b class="no">1</b><span><strong>Robart & Levy</strong><small>tobacconists</small></span></li>
+<li class="hs food" data-v="[[&quot;food&quot;, &quot;Max Herschthal&quot;, &quot;restaurant&quot;], [&quot;food&quot;, &quot;Mrs Kate Fleishiker&quot;, &quot;dining rooms&quot;], [&quot;food&quot;, &quot;Mrs Kate Fleishman&quot;, &quot;dining rooms&quot;], [&quot;food&quot;, &quot;Mrs Kate Fleishman&quot;, &quot;dining rooms&quot;]]"><b class="no">3</b><span><strong>Mrs Kate Fleishiker</strong><small>dining rooms</small></span></li>
+<li class="hs craft" data-v="[[&quot;craft&quot;, &quot;Abraham Libovitch&quot;, &quot;blacksmith&quot;], [&quot;craft&quot;, &quot;Abraham Libovitch&quot;, &quot;blacksmith&quot;], [&quot;craft&quot;, &quot;Abraham Libovitch&quot;, &quot;blacksmith&quot;], [&quot;craft&quot;, &quot;Abraham Libovitch&quot;, &quot;blacksmith&quot;]]"><b class="no">5</b><span><strong>Abraham Libovitch</strong><small>blacksmith</small><a href="#forge">story</a></span></li>
+<li class="hs craft" data-v="[[&quot;craft&quot;, &quot;Eli Olivenstein&quot;, &quot;umbrella maker&quot;], [&quot;craft&quot;, &quot;Eli Olivenstein&quot;, &quot;umbrella maker&quot;], [&quot;craft&quot;, &quot;Eli Olivenstein&quot;, &quot;umbrella maker&quot;], [&quot;craft&quot;, &quot;Eli Olivenstein&quot;, &quot;umbrella maker&quot;]]"><b class="no">7</b><span><strong>Eli Olivenstein</strong><small>umbrella maker</small><a href="#brolly">story</a></span></li>
+<li class="hs serve" data-v="[[&quot;cloth&quot;, &quot;Joseph Rubenstein&quot;, &quot;bootmaker&quot;], [&quot;serve&quot;, &quot;Jacob Wissenfeld&quot;, &quot;hairdresser&quot;], [&quot;serve&quot;, &quot;Davis Swade&quot;, &quot;bicycle agent&quot;], [&quot;cloth&quot;, &quot;Sussia Belikof&quot;, &quot;clothier&quot;]]"><b class="no">9</b><span><strong>Jacob Wissenfeld</strong><small>hairdresser</small></span></li>
+<li class="hs food us" data-v="[null, [&quot;food&quot;, &quot;Barnet Goolvitch&quot;, &quot;greengrocer&quot;], [&quot;food&quot;, &quot;Simon Rosenberg&quot;, &quot;greengrocer&quot;], [&quot;food&quot;, &quot;Simon Rosenberg&quot;, &quot;greengrocer&quot;]]"><b class="no">11</b><span><strong>Barnet Goolvitch</strong><small>greengrocer</small><a href="#home">story</a></span></li>
+<li class="lane">Bennett’s Place</li>
+<li class="hs food" data-v="[[&quot;food&quot;, &quot;Solomon Tash&quot;, &quot;confectioner&quot;], [&quot;food&quot;, &quot;Solomon Tash&quot;, &quot;confectioner&quot;], [&quot;food&quot;, &quot;Solomon Tash&quot;, &quot;confectioner&quot;], null]"><b class="no">13</b><span><strong>Solomon Tash</strong><small>confectioner</small><a href="#sweets">story</a></span></li>
+<li class="hs food" data-v="[[&quot;food&quot;, &quot;Joseph Solomons&quot;, &quot;chandler’s shop&quot;], [&quot;food&quot;, &quot;Philip Berman&quot;, &quot;chandler’s shop&quot;], [&quot;food&quot;, &quot;John Drapkin&quot;, &quot;chandler’s shop&quot;], [&quot;cloth&quot;, &quot;John Drapkin&quot;, &quot;trimming seller&quot;]]"><b class="no">15</b><span><strong>Philip Berman</strong><small>chandler’s shop</small></span></li>
+<li class="lane">Wilkes Street</li>
+<li class="hs food" data-v="[[&quot;food&quot;, &quot;Weavers’ Arms&quot;, &quot;pub, Mrs Elizabeth Cooney&quot;], [&quot;food&quot;, &quot;Weavers’ Arms&quot;, &quot;pub, Mrs Elizabeth Cooney&quot;], [&quot;food&quot;, &quot;Weavers’ Arms&quot;, &quot;pub, Mrs Elizabeth Cooney&quot;], [&quot;food&quot;, &quot;Weavers’ Arms&quot;, &quot;pub, Mrs Elizabeth Cooney&quot;]]"><b class="no">17</b><span><strong>Weavers’ Arms</strong><small>pub, Mrs Elizabeth Cooney</small><a href="#arms">story</a></span></li>
+<li class="hs food" data-v="[[&quot;serve&quot;, &quot;John Miller&quot;, &quot;cycle dealer&quot;], [&quot;food&quot;, &quot;Julius Steele&quot;, &quot;confectioner&quot;], [&quot;food&quot;, &quot;Julius Steele&quot;, &quot;confectioner&quot;], [&quot;food&quot;, &quot;Julius Steels&quot;, &quot;confectioner&quot;]]"><b class="no">19</b><span><strong>Julius Steele</strong><small>confectioner</small></span></li>
+<li class="hs craft" data-v="[[&quot;craft&quot;, &quot;Charles Barton &amp; Sons&quot;, &quot;cigar box makers&quot;], [&quot;craft&quot;, &quot;Charles Barton &amp; Sons&quot;, &quot;cigar box makers&quot;], [&quot;craft&quot;, &quot;Barton Bros&quot;, &quot;cigar box makers&quot;], [&quot;craft&quot;, &quot;Barton Bros&quot;, &quot;cigar box makers&quot;]]"><b class="no">21</b><span><strong>Charles Barton & Sons</strong><small>cigar box makers</small></span></li>
+<li class="hs cloth" data-v="[[&quot;cloth&quot;, &quot;Jacob Krieger&quot;, &quot;furriers’ trimmings&quot;], [&quot;cloth&quot;, &quot;Jacob Krieger&quot;, &quot;furriers’ trimmings&quot;], [&quot;cloth&quot;, &quot;Jacob Krieger&quot;, &quot;furriers’ trimmings&quot;], null]"><b class="no">23</b><span><strong>Jacob Krieger</strong><small>furriers’ trimmings</small></span></li>
+<li class="hs craft" data-v="[[&quot;craft&quot;, &quot;Toshinsky &amp; Ruchkovitch&quot;, &quot;saw mills&quot;], [&quot;craft&quot;, &quot;Toshinsky &amp; Ruchkovitch&quot;, &quot;saw mills&quot;], [&quot;craft&quot;, &quot;Moses &amp; Julius&quot;, &quot;fancy box makers&quot;], [&quot;craft&quot;, &quot;Moses &amp; Julius&quot;, &quot;fancy box makers&quot;]]"><b class="no">23A</b><span><strong>Toshinsky & Ruchkovitch</strong><small>saw mills</small></span></li>
+<li class="hs cloth" data-v="[[&quot;cloth&quot;, &quot;Marks Brav&quot;, &quot;skirt maker&quot;], [&quot;cloth&quot;, &quot;Marks Brav&quot;, &quot;skirt maker&quot;], null, null]"><b class="no">25</b><span><strong>Marks Brav</strong><small>skirt maker</small></span></li>
+<li class="hs cloth" data-v="[[&quot;cloth&quot;, &quot;Morris Abrahams &amp; Co&quot;, &quot;wholesale clothiers&quot;], [&quot;cloth&quot;, &quot;Morris Abrahams &amp; Co&quot;, &quot;wholesale clothiers&quot;], [&quot;cloth&quot;, &quot;Morris Abrahams &amp; Co&quot;, &quot;wholesale clothiers&quot;], [&quot;cloth&quot;, &quot;Morris Abrahams&quot;, &quot;wholesale clothier&quot;]]"><b class="no">27</b><span><strong>Morris Abrahams & Co</strong><small>wholesale clothiers</small></span></li>
+<li class="hs serve" data-v="[[&quot;serve&quot;, &quot;Nathan Brill&quot;, &quot;hairdresser&quot;], [&quot;serve&quot;, &quot;Nathan Brill&quot;, &quot;hairdresser&quot;], [&quot;serve&quot;, &quot;Nathan Brill&quot;, &quot;hairdresser&quot;], [&quot;serve&quot;, &quot;Nathan Brill&quot;, &quot;hairdresser&quot;]]"><b class="no">29</b><span><strong>Nathan Brill</strong><small>hairdresser</small></span></li>
+<li class="hs cloth" data-v="[[&quot;cloth&quot;, &quot;Isaac Lightstone&quot;, &quot;woollen warehouseman&quot;], [&quot;cloth&quot;, &quot;Isaac Lightstone&quot;, &quot;woollen warehouseman&quot;], [&quot;cloth&quot;, &quot;Isaac Lightstone&quot;, &quot;woollen warehouseman&quot;], [&quot;cloth&quot;, &quot;Isaac Lightstone&quot;, &quot;woollen warehouseman&quot;]]"><b class="no">31</b><span><strong>Isaac Lightstone</strong><small>woollen warehouseman</small></span></li>
+<li class="hs serve" data-v="[[&quot;serve&quot;, &quot;Saul Gordon&quot;, &quot;furniture dealer&quot;], [&quot;serve&quot;, &quot;Saul Gordon&quot;, &quot;furniture dealer&quot;], [&quot;food&quot;, &quot;Benjamin Simonotsky (?)&quot;, &quot;dining rooms&quot;], null]"><b class="no">33</b><span><strong>Saul Gordon</strong><small>furniture dealer</small></span></li>
+<li class="hs craft" data-v="[[&quot;craft&quot;, &quot;Motel Marco&quot;, &quot;gas fitter&quot;], [&quot;craft&quot;, &quot;Motel Marco&quot;, &quot;gas fitter&quot;], [&quot;craft&quot;, &quot;Motel Marco&quot;, &quot;gas fitter; also Abraham Cohen, cap maker&quot;], [&quot;craft&quot;, &quot;Motel Marco&quot;, &quot;gas fitter; also Abraham Cohen, cap maker&quot;]]"><b class="no">35</b><span><strong>Motel Marco</strong><small>gas fitter</small></span></li>
+<li class="hs food" data-v="[[&quot;food&quot;, &quot;Arthur John Pritchard&quot;, &quot;cowkeeper&quot;], [&quot;food&quot;, &quot;Arthur John Pritchard&quot;, &quot;cowkeeper&quot;], [&quot;food&quot;, &quot;Arthur John Pritchard&quot;, &quot;cowkeeper&quot;], [&quot;food&quot;, &quot;Rees Thomas Davies&quot;, &quot;cowkeeper&quot;]]"><b class="no">37</b><span><strong>Arthur John Pritchard</strong><small>cowkeeper</small></span></li>
+<li class="hs serve" data-v="[[&quot;serve&quot;, &quot;Reuben Waxman&quot;, &quot;tool dealer&quot;], [&quot;serve&quot;, &quot;Reuben Waxman&quot;, &quot;tool dealer&quot;], [&quot;serve&quot;, &quot;Reuben Waxman&quot;, &quot;tool dealer&quot;], [&quot;serve&quot;, &quot;Reuben Waxman&quot;, &quot;tool dealer&quot;]]"><b class="no">39</b><span><strong>Reuben Waxman</strong><small>tool dealer</small></span></li>
+<li class="hs cloth" data-v="[[&quot;serve&quot;, &quot;Isaac Werbner&quot;, &quot;newsagent&quot;], [&quot;cloth&quot;, &quot;Samuel Rubin&quot;, &quot;tailor&quot;], [&quot;cloth&quot;, &quot;Samuel Rubein&quot;, &quot;tailor&quot;], [&quot;cloth&quot;, &quot;Samuel Rubein&quot;, &quot;tailor&quot;]]"><b class="no">41</b><span><strong>Samuel Rubin</strong><small>tailor</small></span></li>
+<li class="hs food" data-v="[[&quot;food&quot;, &quot;Samuel Pearlman&quot;, &quot;tobacconist; at 43A Davis Silverstein, greengrocer&quot;], [&quot;food&quot;, &quot;Samuel Pearlman&quot;, &quot;tobacconist&quot;], [&quot;food&quot;, &quot;Samuel Pearlman&quot;, &quot;tobacconist&quot;], [&quot;food&quot;, &quot;Samuel Pearlman&quot;, &quot;tobacconist&quot;]]"><b class="no">43</b><span><strong>Samuel Pearlman</strong><small>tobacconist</small></span></li></ol>
+<div class="rd" aria-hidden="true"><span>HANBURY STREET</span></div>
+<ol class="row" aria-label="South side">
+<li class="hs food" data-v="[[&quot;food&quot;, &quot;Mrs Lucy Cox&quot;, &quot;coffee rooms&quot;], [&quot;food&quot;, &quot;Mrs Lucy Cox&quot;, &quot;coffee rooms&quot;], [&quot;food&quot;, &quot;Mrs Lettie Ward&quot;, &quot;dining rooms&quot;], [&quot;food&quot;, &quot;Mrs Lettie Fretton&quot;, &quot;dining rooms&quot;]]"><b class="no">2</b><span><strong>Mrs Lucy Cox</strong><small>coffee rooms</small></span></li>
+<li class="hs food" data-v="[[&quot;food&quot;, &quot;William Stephen Funnell&quot;, &quot;baker&quot;], [&quot;food&quot;, &quot;William Stephen Funnell&quot;, &quot;baker&quot;], [&quot;food&quot;, &quot;Mrs Eleanor Sarah Funnell&quot;, &quot;baker&quot;], [&quot;food&quot;, &quot;Mrs Eleanor Sarah Funnell&quot;, &quot;baker&quot;]]"><b class="no">4</b><span><strong>William Stephen Funnell</strong><small>baker</small></span></li>
+<li class="hs food" data-v="[[&quot;food&quot;, &quot;George Frederick Males&quot;, &quot;grocer&quot;], [&quot;food&quot;, &quot;George Frederick Males&quot;, &quot;grocer&quot;], [&quot;food&quot;, &quot;Mrs Emma Males&quot;, &quot;grocer&quot;], [&quot;food&quot;, &quot;Ernest Clark&quot;, &quot;grocer&quot;]]"><b class="no">6</b><span><strong>George Frederick Males</strong><small>grocer</small></span></li>
+<li class="hs food" data-v="[[&quot;food&quot;, &quot;George Henry Nalson&quot;, &quot;provision dealer&quot;], [&quot;food&quot;, &quot;George Henry Nalson&quot;, &quot;provision dealer&quot;], [&quot;food&quot;, &quot;George Henry Nalson&quot;, &quot;provision dealer&quot;], [&quot;food&quot;, &quot;George Henry Nalson&quot;, &quot;provision dealer&quot;]]"><b class="no">8</b><span><strong>George Henry Nalson</strong><small>provision dealer</small></span></li>
+<li class="hs serve" data-v="[[&quot;cloth&quot;, &quot;Samuel Zack&quot;, &quot;tailor&quot;], [&quot;serve&quot;, &quot;Aleck House&quot;, &quot;hairdresser; also Sam Smith, cycle dealer, and Samuel Zack, tailor&quot;], [&quot;serve&quot;, &quot;Morris Shief&quot;, &quot;hairdresser&quot;], [&quot;serve&quot;, &quot;Morris Shifren&quot;, &quot;hairdresser&quot;]]"><b class="no">10</b><span><strong>Aleck House</strong><small>hairdresser; also Sam Smith, cycle dealer, and Samuel Zack, tailor</small></span></li>
+<li class="hs food" data-v="[[&quot;food&quot;, &quot;Woolf Weintrop&quot;, &quot;fried fish shop&quot;], [&quot;food&quot;, &quot;Woolf Weintrop&quot;, &quot;fried fish shop&quot;], [&quot;food&quot;, &quot;Woolf Weintrop&quot;, &quot;fried fish shop&quot;], [&quot;food&quot;, &quot;Woolf Weintrop&quot;, &quot;fried fish shop&quot;]]"><b class="no">12</b><span><strong>Woolf Weintrop</strong><small>fried fish shop</small><a href="#fish">story</a></span></li>
+<li class="hs serve" data-v="[[&quot;serve&quot;, &quot;Barnett Rosenthal &amp; Sons&quot;, &quot;rag merchants; also Jacob Blasenstein, furrier, and Solomon Fink &amp; Co, loan office&quot;], [&quot;serve&quot;, &quot;Barnett Rosenthal &amp; Sons&quot;, &quot;rag merchants&quot;], [&quot;serve&quot;, &quot;Barnett Rosenthal &amp; Sons&quot;, &quot;rag merchants&quot;], [&quot;serve&quot;, &quot;Barnett Rosenthal &amp; Sons&quot;, &quot;rag merchants&quot;]]"><b class="no">14</b><span><strong>Barnett Rosenthal & Sons</strong><small>rag merchants</small></span></li>
+<li class="hs cloth" data-v="[[&quot;cloth&quot;, &quot;Bernard Freedman&quot;, &quot;furrier&quot;], [&quot;cloth&quot;, &quot;Herman Marchinski&quot;, &quot;second-hand army clothier&quot;], [&quot;cloth&quot;, &quot;Herman Marchinski&quot;, &quot;second-hand army clothier&quot;], [&quot;cloth&quot;, &quot;Herman Marchinski&quot;, &quot;second-hand army clothier&quot;]]"><b class="no">16</b><span><strong>Herman Marchinski</strong><small>second-hand army clothier</small></span></li>
+<li class="lane">Wilkes Street</li>
+<li class="hs food" data-v="[[&quot;food&quot;, &quot;Morris Crook&quot;, &quot;butcher&quot;], [&quot;food&quot;, &quot;Morris Crook&quot;, &quot;butcher&quot;], [&quot;food&quot;, &quot;Morris Crook&quot;, &quot;butcher&quot;], [&quot;food&quot;, &quot;Morris Freedman&quot;, &quot;dining rooms&quot;]]"><b class="no">18</b><span><strong>Morris Crook</strong><small>butcher</small></span></li>
+<li class="hs none" data-v="[[&quot;cloth&quot;, &quot;Blend, Ginsberg &amp; Co&quot;, &quot;fur and skin merchants&quot;], null, [&quot;cloth&quot;, &quot;Saul Solomon&quot;, &quot;fur and skin merchant&quot;], [&quot;cloth&quot;, &quot;Saul Solomon&quot;, &quot;fur and skin merchant&quot;]]"><b class="no">20</b><span><strong>Not listed</strong><small></small></span></li>
+<li class="hs craft" data-v="[[&quot;craft&quot;, &quot;Toshinsky &amp; Ruchkovitch&quot;, &quot;saw mills&quot;], [&quot;craft&quot;, &quot;Cohen &amp; Bremnick&quot;, &quot;paper bag makers&quot;], [&quot;craft&quot;, &quot;Isaac Wise&quot;, &quot;paper bag maker&quot;], [&quot;craft&quot;, &quot;Isaac Wise&quot;, &quot;paper bag maker&quot;]]"><b class="no">22</b><span><strong>Cohen & Bremnick</strong><small>paper bag makers</small></span></li>
+<li class="hs serve" data-v="[[&quot;serve&quot;, &quot;Christ Church Spitalfields&quot;, &quot;Working Men’s Club&quot;], [&quot;serve&quot;, &quot;Christ Church Spitalfields&quot;, &quot;Working Men’s Club&quot;], [&quot;serve&quot;, &quot;Christ Church Spitalfields&quot;, &quot;Working Men’s Club&quot;], [&quot;serve&quot;, &quot;Christ Church Spitalfields&quot;, &quot;Working Men’s Club&quot;]]"><b class="no">–</b><span><strong>Christ Church Spitalfields</strong><small>Working Men’s Club</small></span></li>
+<li class="hs cloth" data-v="[[&quot;cloth&quot;, &quot;Benjamin Goorwitch&quot;, &quot;tailor&quot;], [&quot;cloth&quot;, &quot;Benjamin Goorwitch&quot;, &quot;tailor&quot;], [&quot;cloth&quot;, &quot;Benjamin Goorwitch&quot;, &quot;tailor&quot;], [&quot;cloth&quot;, &quot;Benjamin Goorwitch&quot;, &quot;tailor; also Abraham Singer, milliner&quot;]]"><b class="no">24</b><span><strong>Benjamin Goorwitch</strong><small>tailor</small></span></li>
+<li class="hs craft" data-v="[[&quot;craft&quot;, &quot;Marks Leiderman&quot;, &quot;fancy cardboard box maker&quot;], [&quot;craft&quot;, &quot;Isaac Shlackman &amp; Co&quot;, &quot;cabinet makers&quot;], [&quot;craft&quot;, &quot;Lewis Tarnpolsk&quot;, &quot;fancy box maker; also Colman Gullertein, chandler’s shop&quot;], [&quot;craft&quot;, &quot;Lewis Tarnpolsk&quot;, &quot;fancy box maker; also Colman Gullertein, chandler’s shop&quot;]]"><b class="no">28</b><span><strong>Isaac Shlackman & Co</strong><small>cabinet makers</small></span></li>
+<li class="hs cloth" data-v="[[&quot;cloth&quot;, &quot;Harris Brockman&quot;, &quot;bootmaker; also Abraham Gordon, cabinet maker&quot;], [&quot;cloth&quot;, &quot;Harris Brockman&quot;, &quot;bootmaker; also Israel Tarnpolsky, fancy box maker&quot;], null, [&quot;craft&quot;, &quot;Jacob Billig&quot;, &quot;wholesale tinsmith&quot;]]"><b class="no">30</b><span><strong>Harris Brockman</strong><small>bootmaker; also Israel Tarnpolsky, fancy box maker</small></span></li>
+<li class="hs cloth" data-v="[[&quot;cloth&quot;, &quot;Mrs Dinah Gottlib&quot;, &quot;cap maker&quot;], [&quot;cloth&quot;, &quot;Mrs Dinah Gottlib&quot;, &quot;cap maker&quot;], [&quot;cloth&quot;, &quot;Mrs Dinah Gottlib&quot;, &quot;cap maker&quot;], [&quot;cloth&quot;, &quot;Mrs Dinah Gottlib&quot;, &quot;cap maker&quot;]]"><b class="no">32</b><span><strong>Mrs Dinah Gottlib</strong><small>cap maker</small></span></li>
+<li class="hs cloth" data-v="[[&quot;cloth&quot;, &quot;Lazarus Bernstein&quot;, &quot;furrier&quot;], [&quot;cloth&quot;, &quot;Nathan Kobrin &amp; Co&quot;, &quot;wholesale clothiers&quot;], null, [&quot;cloth&quot;, &quot;Temple &amp; Sons&quot;, &quot;wholesale clothiers&quot;]]"><b class="no">36</b><span><strong>Nathan Kobrin & Co</strong><small>wholesale clothiers</small></span></li>
+<li class="hs food" data-v="[[&quot;food&quot;, &quot;Jacob Bloom&quot;, &quot;greengrocer&quot;], [&quot;food&quot;, &quot;Woolf Bloom&quot;, &quot;greengrocer&quot;], null, [&quot;food&quot;, &quot;Mrs Leah Gobsweig&quot;, &quot;greengrocer&quot;]]"><b class="no">38</b><span><strong>Woolf Bloom</strong><small>greengrocer</small></span></li></ol>
+<div class="endcap">Brick Lane</div>
+</div>
+<p class="note">“Not listed” means the directory gives no one at that number that year. The house may have been empty, or a home rather than a business. Directories were put together before the year on the cover, so each one runs a little behind. The street carried on past Brick Lane as far as Vallance Road.</p>
+</div></section>
+<section class="past" id="people"><div class="wrap prose ppl">
+<h2>The neighbours</h2>
+<p>The best description of the street comes from the comedian <b>Bud Flanagan</b>, born Chaim Reuben Weintrop in 1896, whose parents kept the fried fish shop at No. 12. His memoir describes it up to 1910, just before Harry’s family appears. He remembered a narrow, badly lit street of small shops, pubs, workshops and doss houses, with tailors sewing by gaslight and the market at one end. You can <a href="https://spitalfieldslife.com/2022/03/17/bud-flanagan-in-spitalfields-o/">read his chapter at Spitalfields Life</a>.</p>
+<h3 id="forge">No. 5: the blacksmith</h3><p>Abraham Libovitch shod the horses from the Truman, Hanbury and Buxton brewery. Flanagan says the hammering went on from seven in the morning until seven at night, every day except Saturday. He was three doors from Barnett’s shop.</p>
+<h3 id="brolly">No. 7: the umbrella maker</h3><p>Eli Olivenstein was here in all four directories, and Flanagan remembered him too. Beyond Brick Lane, at No. 45, Juda and Malka Fisher also made umbrellas. They were <a href="https://spitalfieldslife.com/2017/02/18/at-45-hanbury-st/">photographed outside their shop in November 1919</a>, the closest we have come to seeing the street in Harry’s childhood.</p>
+<h3 id="fish">No. 12: the fried fish shop</h3><p>Woolf Weintrop, Bud Flanagan’s father, was across the road the whole time Harry’s family was here. The blue plaque to his son is on the building.</p>
+<h3 id="sweets">No. 13: the sweet shop</h3><p>Solomon Tash, confectioner, was next door to No. 11, on the other side of the little opening called Bennett’s Place.</p>
+<h3 id="arms">No. 17: the Weavers’ Arms</h3><p>The pub on the corner of Wilkes Street, kept by Mrs Elizabeth Cooney. Flanagan remembered her as Sarah.</p>
+<h3>No. 22: Christ Church Hall</h3><p>A meeting place for Jewish working people. Striking Jewish tailors <a href="https://libcom.org/history/street-where-god-did-not-strike-down-feigenbaum">met here in 1912</a>, when Harry was three.</p>
+<h3>Further along</h3><p>Dr Hannah Billig, the East End doctor, <a href="https://en.wikipedia.org/wiki/Hannah_Billig">was born at No. 41</a> in 1901. At No. 71, past Brick Lane, Barnett and Rose Ruderman ran a newsagent’s and bookshop where Jewish anarchists met.</p>
+</div></section>
+<section id="shop"><div class="wrap prose">
+<h2 id="home">Barnett’s shop at No. 11</h2>
+<figure><a href="img/directory-1915-hanbury-street.jpg"><img src="img/directory-1915-hanbury-street.jpg" alt="Part of a printed 1915 street directory. The north side of Hanbury Street includes 11 Goolvitch Barnet, greengrocer, and 13 Tash Solomon, confectioner. The south side includes 12 Weintrop Woolf, fried fish shop." loading="lazy"></a><figcaption>The Post Office London Directory for 1915, with “Goolvitch Barnet, greengrocer” at No. 11 on the left and “Weintrop Woolf, fried fish shop” opposite on the right. Digitised by the University of Leicester.</figcaption></figure>
+<p>The 1911 census finds the family at No. 11, with Barnett a fruit dealer and his wife Miriam helping in the business. Four years later the directory has him there as a greengrocer. Miriam’s death certificate gives the same address in March 1916. By the 1918 directory he had gone.</p>
+<h3>A puzzle we haven’t solved</h3>
+<p>Years later, Golda and Jack <a href="../jack/index.html">showed Jack’s daughter Phyllis</a> a shop in Hanbury Street that they said had been their father’s, where he sold his sweets and his coconut peanut brittle after having a stall at Spitalfields Market. That may be a memory of No. 11, or he may have had a second shop in the street after 1921. We haven’t yet checked the directories for the years after that.</p>
+<p>No. 11 itself has gone. The north side of the street was <a href="https://wiki.casebook.org/29_hanbury_street.html">pulled down in March 1970</a> so that the brewery could expand. Several of the old houses on the south side are still there.</p>
+<p class="note"><b>Do you know more?</b> If you have a photograph of the north side of Hanbury Street, or a family story about one of these shops, please write to Jay Stein at <a class="em" data-u="email.jstein" data-d="gmail.com" href="#">email.jstein [at] gmail.com</a>.</p>
+</div></section>
+<section><div class="wrap prose"><h3 style="margin-top:0">Where this comes from</h3>
+<ul class="cred"><li>Post Office London Directory: <a href="https://archive.org/details/dli.ministry.04880">1911</a> and <a href="https://archive.org/details/dli.ministry.05318">1918</a> (Internet Archive), <a href="https://leicester.contentdm.oclc.org/digital/collection/p16445coll4/id/36435">1915</a> (University of Leicester). The 1921 list is a <a href="https://londonwiki.co.uk/streets/Hanburystreet.shtml">transcript at London Wiki</a>. Names are as printed, apart from putting first names first. The surname at No. 33 in 1918 is hard to read.</li>
+<li>Bud Flanagan’s memoir, <i>My Crazy Life</i>, as reproduced at Spitalfields Life.</li>
+<li>Family records: the 1911 census, Alfred’s birth entry (1915), Miriam’s death certificate (1916) and Phyllis Schaer’s memories.</li></ul></div></section>
+<footer><div class="wrap">Part of the Barnett family history: <a href="../harry/index.html">Harry’s story</a> · <a href="../east-end/index.html">their East End</a> · <a href="../tree/index.html">family tree</a> · <a href="../home/index.html">home</a></div></footer>
+<script>
+const N=["<b>1911 edition.</b> There is no entry for No. 11. The family was living there by the census on 2 April 1911, so they had probably only just come.", "<b>1915 edition.</b> Barnett is at No. 11 as “Goolvitch Barnet, greengrocer”. Alfred was born here in June 1915.", "<b>1918 edition.</b> No. 11 is still a greengrocer’s, but it now belongs to Simon Rosenberg. Miriam had died in March 1916 and the family had broken up.", "<b>1921 edition.</b> Simon Rosenberg is still at No. 11. Many of the neighbours from Harry’s childhood are still trading."];
+document.querySelectorAll('.yrs button').forEach(b=>b.onclick=()=>{const y=+b.dataset.y;
+document.querySelectorAll('.yrs button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+document.getElementById('say').innerHTML=N[y];
+document.querySelectorAll('.hs').forEach(h=>{const v=JSON.parse(h.dataset.v)[y]||['none','Not listed',''];
+h.classList.remove('food','cloth','craft','serve','none');h.classList.add(v[0]);
+h.querySelector('strong').textContent=v[1];h.querySelector('small').textContent=v[2]})});
+document.querySelectorAll("a.em").forEach(a=>{const m=a.dataset.u+"@"+a.dataset.d;a.href="mai"+"lto:"+m;a.textContent=m});
+</script></body></html>
